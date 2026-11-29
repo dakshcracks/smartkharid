@@ -84,6 +84,14 @@ class Category:
         if s["better"] == "low": return a if va < vb else b
         return a if va > vb else b
 
+    def position(self, p, s):
+        """1-based rank of p on spec s among products that list it (ties share a rank)."""
+        vals = [num(x["specs"].get(s["key"])) for x in self.products]
+        vals = [v for v in vals if v is not None]
+        v = num(p["specs"].get(s["key"]))
+        better = sum(1 for x in vals if (x < v if s["better"] == "low" else x > v))
+        return better + 1, len(vals)
+
     def strengths(self, p):
         pros, cons = [], []
         for s in self.specs:
@@ -91,8 +99,10 @@ class Category:
             v = num(p["specs"].get(s["key"]))
             if v is None: continue
             n = self.norm(p, s["key"])
-            if n >= 0.75: pros.append(f"{s['label']}: {fmt(s, p['specs'][s['key']])}, one of the best in this group")
-            elif n <= 0.2: cons.append(f"{s['label']}: {fmt(s, p['specs'][s['key']])}, weaker than most rivals")
+            pos, tot = self.position(p, s)
+            val = fmt(s, p['specs'][s['key']])
+            if n >= 0.75: pros.append(f"{s['label']}: {val} ({'best' if pos == 1 else ordinal(pos)})")
+            elif n <= 0.2: cons.append(f"{s['label']}: {val} ({'weakest' if pos == tot else ordinal(pos)})")
         pn = self.norm(p, "price")
         if pn >= 0.7: pros.append(f"Among the most affordable at around {inr(p['price'])}")
         elif pn <= 0.2: cons.append(f"Pricier than most alternatives (around {inr(p['price'])})")
@@ -102,15 +112,26 @@ class Category:
         if not cons: cons.append("No major spec weakness against this group. Check reviews for build and sound/feel")
         return pros, cons
 
+def ordinal(n):
+    return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
+
 def aff(cfg, p):
     from urllib.parse import quote_plus
     url = "https://www.amazon.in/s?k=" + quote_plus(p["name"])
     if cfg.get("amazon_tag"): url += "&tag=" + cfg["amazon_tag"]
     return url
 
+ARROW = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18"><path d="M3 9h11M10 4.5 14.5 9 10 13.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></svg>'
+
 def btn(cfg, p, label=None):
     return (f'<a class="buy" rel="sponsored nofollow noopener" target="_blank" href="{e(aff(cfg,p))}">'
-            f'{e(label or "Check today’s price on Amazon")}</a>')
+            f'<span>{e(label or "Check price on Amazon")}</span>{ARROW}</a>')
+
+def verdict(cfg, p, why, rank="1"):
+    """The #1 slab that sits right under the page opener."""
+    return (f'<section class="verdict"><div class="v-rank" aria-label="Rank {e(rank)}">{e(rank)}</div>'
+            f'<div class="v-body"><h2 class="v-name">{e(p["name"])}</h2><p class="v-price">~{inr(p["price"])}<span>approx.</span></p>'
+            f'<p class="v-why">{why}</p>{btn(cfg, p)}</div></section>')
 
 def spec_table(cat, prods, highlight=True):
     h = ['<div class="tbl"><table><thead><tr><th>Spec</th>' + "".join(f"<th>{e(p['name'])}</th>" for p in prods) + "</tr></thead><tbody>"]
@@ -156,12 +177,12 @@ def vs_page(cfg, cat, a, b):
         f"The <b>{e(a['name'])}</b> and <b>{e(b['name'])}</b> show up side by side in almost every {e(cat.singular)} search. Here is how they compare on paper.",
         f"Looking at the <b>{e(a['name'])}</b> vs <b>{e(b['name'])}</b>? We put their official specs head-to-head so you don't have to open ten tabs.",
     ])
-    verdict = (f"<p><b>Quick verdict:</b> On listed specs, the <b>{e(overall['name'])}</b> comes out ahead overall"
+    verdict_html = (f"<p><b>Quick verdict:</b> On listed specs, the <b>{e(overall['name'])}</b> comes out ahead overall"
                + (f", winning on {e(andjoin(wins[overall['id']]))}" if wins[overall['id']] else "")
                + f". The <b>{e(other['name'])}</b> still makes sense for {e(other['best_for'])}"
                + (f", and it wins on {e(andjoin(wins[other['id']]))}." if wins[other['id']] else ".") + "</p>")
     if diff:
-        verdict += f"<p>The price gap is roughly <b>{inr(diff)}</b>, with the {e(cheaper['name'])} being cheaper. Prices change daily, so check before buying.</p>"
+        verdict_html += f"<p>The price gap is roughly <b>{inr(diff)}</b>, with the {e(cheaper['name'])} being cheaper. Prices change daily, so check before buying.</p>"
     secs = []
     for s in cat.specs:
         va, vb = fmt(s, a["specs"].get(s["key"])), fmt(s, b["specs"].get(s["key"]))
@@ -184,7 +205,7 @@ def vs_page(cfg, cat, a, b):
     if num_specs:
         s = num_specs[0]; w = cat.winner(s["key"], a, b)
         faqs.append((f"Which has better {s['label'].lower()}?", f"{e(w['name'])} ({e(fmt(s, w['specs'][s['key']]))})." if w else "They're listed the same, or one brand doesn't publish the figure."))
-    body = (f"<p>{intro}</p>{verdict}<h2>Specs side by side</h2>{spec_table(cat, [a, b])}"
+    body = (f"<div class='say'>{verdict_html}</div><p>{intro}</p><h2>Specs side by side</h2>{spec_table(cat, [a, b])}"
             f"<div class=ctas>{btn(cfg, a, 'Check ' + a['name'] + ' price')}{btn(cfg, b, 'Check ' + b['name'] + ' price')}</div>"
             f"<h2>Spec-by-spec breakdown</h2>{''.join(secs)}"
             f"<h2>Who should buy which?</h2><ul><li>Buy the <b>{e(a['name'])}</b> for {e(a['best_for'])}.</li>"
@@ -198,16 +219,20 @@ def list_body(cfg, cat, items, lead, weights=None):
     rows = []
     for i, p in enumerate(items, 1):
         pros, cons = cat.strengths(p)
-        rows.append(f'<section class=pick><h3>{i}. {e(p["name"])} <span class=price>~{inr(p["price"])}</span></h3>'
+        rows.append(f'<section class=pick id="pick-{i}"><div class=pk-head><span class=pk-n>{i}</span><h3>{e(p["name"])}</h3><span class=price>~{inr(p["price"])}</span></div>'
                     f'<p><b>Best for:</b> {e(p["best_for"])}.</p>'
-                    f'<div class=pc><div><b>Pros</b><ul>{"".join("<li>"+e(x)+"</li>" for x in pros)}</ul></div>'
-                    f'<div><b>Cons</b><ul>{"".join("<li>"+e(x)+"</li>" for x in cons)}</ul></div></div>'
-                    f'{btn(cfg, p)} <a class=more href="../{cat.slug}-{p["id"]}/">Full specs →</a></section>')
+                    f'<div class=pc><div><b>Pros, ranked of {len(cat.products)}</b><ul>{"".join("<li>"+e(x)+"</li>" for x in pros)}</ul></div>'
+                    f'<div><b>Cons, ranked of {len(cat.products)}</b><ul>{"".join("<li>"+e(x)+"</li>" for x in cons)}</ul></div></div>'
+                    f'{btn(cfg, p)} <a class=more href="../{cat.slug}-{p["id"]}/">Full specs</a></section>')
     ld = {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
         {"@type": "ListItem", "position": i, "name": p["name"]} for i, p in enumerate(items, 1)]}
     pairs = list(itertools.combinations(items[:4], 2))[:4]
     vs_links = "".join(f'<li><a href="../{a["id"]}-vs-{b["id"]}/">{e(a["name"])} vs {e(b["name"])}</a></li>' for a, b in pairs)
-    return (f"<p>{lead}</p><h2>Quick comparison</h2>{spec_table(cat, items[:6])}<h2>Our picks</h2>{''.join(rows)}"
+    top = items[0]; tp, _ = cat.strengths(top)
+    why = f"Best for {e(top['best_for'])}. " + (e(tp[0].replace(")", f" of {len(cat.products)})", 1)) + "." if tp else "")
+    ranks = "".join(f'<li><a href="#pick-{i}"><span class=r-n>{i}</span><span class=r-name>{e(p["name"])}</span><span class=r-p>~{inr(p["price"])}</span></a></li>' for i, p in enumerate(items[1:], 2))
+    ranks = f'<ol class="ranks" aria-label="The rest of the ranking">{ranks}</ol>' if ranks else ""
+    return (verdict(cfg, top, why) + ranks + f"<p>{lead}</p><h2>Quick comparison</h2>{spec_table(cat, items[:6])}<h2>Our picks</h2>{''.join(rows)}"
             f"<h2>Head-to-head comparisons</h2><ul>{vs_links}</ul>"
             f'<p>New to buying {e(cat.lname)}? Read our <a href="../{cat.slug}-buying-guide/">{e(cat.name)} buying guide</a>.</p>'
             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>')

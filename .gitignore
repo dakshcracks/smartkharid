@@ -1,3 +1,7 @@
 public/
 __pycache__/
 .claude/
+.impeccable/review/
+.impeccable/tmp/
+.impeccable/mocks/
+.impeccable/questions/

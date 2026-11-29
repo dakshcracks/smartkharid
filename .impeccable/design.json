@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-29T22:00:00+05:30",
+  "title": "Design System: SmartKharid",
+  "extensions": {
+    "colorMeta": {
+      "signal-red": { "role": "primary", "displayName": "Signal Red", "canonical": "#e4002b", "tonalRamp": ["#3d000b", "#6b0014", "#99001d", "#c40025", "#e4002b", "#f2546b", "#f8a0ad", "#fde3e7"] },
+      "signal-red-pressed": { "role": "primary", "displayName": "Pressed Red", "canonical": "#b80023" },
+      "ink": { "role": "neutral", "displayName": "Press Ink", "canonical": "#111111", "tonalRamp": ["#111111", "#26272b", "#3b3d43", "#4a4d55", "#6e717a", "#9a9da5", "#c8cad0", "#f1f1f3"] },
+      "ground": { "role": "neutral", "displayName": "Sheet White", "canonical": "#ffffff" },
+      "muted-ink": { "role": "neutral", "displayName": "Graphite", "canonical": "#4a4d55" },
+      "construction-blue": { "role": "neutral", "displayName": "Construction Blue", "canonical": "#c9d3e6", "tonalRamp": ["#141a26", "#1f2633", "#38445c", "#56688a", "#7d8fb0", "#a3b2cc", "#c9d3e6", "#eef2f9"] },
+      "hairline": { "role": "neutral", "displayName": "Hairline Grey", "canonical": "#d9dce3" },
+      "slab-muted": { "role": "neutral", "displayName": "Slab Graphite", "canonical": "#b9bcc4" },
+      "night-ground": { "role": "neutral", "displayName": "Night Ground", "canonical": "#0d0e10" },
+      "night-ink": { "role": "neutral", "displayName": "Night Ink", "canonical": "#f1f1f3" },
+      "night-muted-ink": { "role": "neutral", "displayName": "Night Graphite", "canonical": "#a6a9b1" },
+      "night-red": { "role": "primary", "displayName": "Night Red", "canonical": "#ff2d4f" },
+      "night-red-on-light": { "role": "primary", "displayName": "Night Red on Light", "canonical": "#c8002a" },
+      "night-red-pressed": { "role": "primary", "displayName": "Night Red Pressed", "canonical": "#a30022" },
+      "night-construction": { "role": "neutral", "displayName": "Night Construction", "canonical": "#1f2633" },
+      "night-hairline": { "role": "neutral", "displayName": "Night Hairline", "canonical": "#2a2d34" }
+    },
+    "typographyMeta": {
+      "figure": { "displayName": "Figure", "purpose": "The page's defining number in the opener, the #1 rank numeral and the home budget board. Always red." },
+      "headline": { "displayName": "Headline", "purpose": "H1 under the figure, max 24ch, balanced." },
+      "title": { "displayName": "Title", "purpose": "H2 section heads, always on a 2px ink rule." },
+      "subtitle": { "displayName": "Subtitle", "purpose": "H3 and pick names; 16px/800 on buttons." },
+      "body": { "displayName": "Body", "purpose": "Reading text, max 68ch, tabular lining figures." },
+      "label": { "displayName": "Label", "purpose": "Breadcrumb, meta, disclosure and nav on a 24px line." },
+      "label-caps": { "displayName": "Label Caps", "purpose": "Pros / Cons column heads only; the only uppercase in the system." },
+      "wordmark": { "displayName": "Wordmark", "purpose": "SMARTKHARID masthead and footer mark, 'Kharid' in red." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "button-press", "value": "background 0.15s ease-out", "purpose": "Buy-button hover color shift; the only transition in the system." }
+    ],
+    "breakpoints": [
+      { "name": "narrow", "value": "400px" },
+      { "name": "phone", "value": "620px" },
+      { "name": "container", "value": "1080px" }
+    ],
+    "darkMode": {
+      "trigger": "prefers-color-scheme: dark",
+      "map": {
+        "--ground": "#0d0e10", "--ink": "#f1f1f3", "--mut": "#a6a9b1", "--red": "#ff2d4f", "--grid": "#1f2633",
+        "--rule": "#f1f1f3", "--hair": "#2a2d34", "--slab": "#f1f1f3", "--slab-ink": "#0d0e10", "--slab-mut": "#4a4d55",
+        "--slab-red": "#c8002a", "--btn": "#c8002a", "--btn-h": "#a30022"
+      }
+    },
+    "focus": { "value": "outline: 3px solid var(--red); outline-offset: 2px", "purpose": "Global :focus-visible ring." },
+    "fonts": {
+      "source": "Google Fonts css2, Archivo 400/600/800/900, display=swap",
+      "fallback": "@font-face 'Archivo Fallback' src local(Arial), size-adjust 104%, ascent-override 88%, descent-override 21%",
+      "openItem": "Self-hosting Archivo awaits user approval."
+    }
+  },
+  "components": [
+    {
+      "name": "Buy Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The only filled control: red rectangle, label left, arrow right.",
+      "html": "<a class=\"ds-buy\" href=\"#\"><span>Check price on Amazon</span><svg width=\"18\" height=\"18\" viewBox=\"0 0 18 18\" aria-hidden=\"true\"><path d=\"M3 9h11M10 4.5 14.5 9 10 13.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\"/></svg></a>",
+      "css": ".ds-buy{display:inline-flex;align-items:center;justify-content:space-between;gap:14px;background:#e4002b;color:#fff;font:800 16px/1 Archivo,Arial,sans-serif;padding:14px 16px;min-height:48px;text-decoration:none;border-radius:0;transition:background .15s ease-out}.ds-buy:hover{background:#b80023;color:#fff}.ds-buy:focus-visible{outline:3px solid #e4002b;outline-offset:2px}.ds-buy svg{flex:none}"
+    },
+    {
+      "name": "Verdict Slab",
+      "kind": "card",
+      "refersTo": "verdict-slab",
+      "description": "The #1 pick as the one solid ink block on the page, directly under the opener.",
+      "html": "<section class=\"ds-verdict\"><div class=\"ds-v-rank\">1</div><div><h2 class=\"ds-v-name\">realme Buds T310</h2><p class=\"ds-v-price\">~₹1,999<span>approx.</span></p><p class=\"ds-v-why\">Best for strong ANC on a tight budget.</p><a class=\"ds-v-buy\" href=\"#\">Check price on Amazon</a></div></section>",
+      "css": ".ds-verdict{display:grid;grid-template-columns:auto 1fr;gap:0 18px;background:#111;color:#fff;padding:18px 18px 20px;font-family:Archivo,Arial,sans-serif;font-feature-settings:\"tnum\" 1,\"lnum\" 1}.ds-v-rank{font:900 96px/.8 Archivo,Arial,sans-serif;color:#e4002b;letter-spacing:-.04em}.ds-v-name{font:900 26px/1.12 Archivo,Arial,sans-serif;margin:0}.ds-v-price{font:900 24px/1 Archivo,Arial,sans-serif;margin:8px 0 0}.ds-v-price span{font:600 12px Archivo,Arial,sans-serif;color:#b9bcc4;margin-left:6px;letter-spacing:.04em}.ds-v-why{font-size:15.5px;line-height:1.5;color:#b9bcc4;margin:10px 0 0}.ds-v-buy{display:inline-flex;margin-top:14px;background:#e4002b;color:#fff;font:800 16px/1 Archivo,Arial,sans-serif;padding:14px 16px;min-height:48px;align-items:center;text-decoration:none;transition:background .15s ease-out}.ds-v-buy:hover{background:#b80023}.ds-v-buy:focus-visible{outline:3px solid #e4002b;outline-offset:2px}"
+    },
+    {
+      "name": "Opener Figure",
+      "kind": "custom",
+      "refersTo": "figure",
+      "description": "The page's defining number built huge in red on the 24px construction grid, H1 on a white knockout beneath.",
+      "html": "<section class=\"ds-opener\"><span class=\"ds-fig\">₹2,000</span><h1 class=\"ds-h1\">6 Best TWS Earbuds Under ₹2,000</h1></section>",
+      "css": ".ds-opener{background-color:#fff;background-image:linear-gradient(#c9d3e6 1px,transparent 1px),linear-gradient(90deg,#c9d3e6 1px,transparent 1px);background-size:24px 24px;padding:24px 16px;border-bottom:2px solid #111;font-family:Archivo,Arial,sans-serif}.ds-fig{display:block;font:900 120px/.86 Archivo,Arial,sans-serif;letter-spacing:-.04em;color:#e4002b;margin:0 0 12px;white-space:nowrap;font-feature-settings:\"tnum\" 1,\"lnum\" 1}.ds-h1{font:900 36px/1.08 Archivo,Arial,sans-serif;letter-spacing:-.02em;margin:0;display:inline;background:#fff;padding-right:6px;color:#111}"
+    },
+    {
+      "name": "Rank Row",
+      "kind": "custom",
+      "refersTo": "rank-row",
+      "description": "The rest of the ranking under the slab: red numeral, name, price on hairlines.",
+      "html": "<ol class=\"ds-ranks\"><li><a href=\"#\"><span class=\"ds-r-n\">2</span><span class=\"ds-r-name\">Boult Z40</span><span class=\"ds-r-p\">~₹999</span></a></li><li><a href=\"#\"><span class=\"ds-r-n\">3</span><span class=\"ds-r-name\">boAt Airdopes 141</span><span class=\"ds-r-p\">~₹1,099</span></a></li></ol>",
+      "css": ".ds-ranks{list-style:none;padding:0;margin:0;font:400 17px/1.6 Archivo,Arial,sans-serif;font-feature-settings:\"tnum\" 1,\"lnum\" 1}.ds-ranks li{border-bottom:1px solid #d9dce3}.ds-ranks a{display:grid;grid-template-columns:2.2ch 1fr auto;gap:12px;align-items:baseline;padding:10px 0;text-decoration:none;color:#111}.ds-ranks a:hover{color:#e4002b}.ds-ranks a:focus-visible{outline:3px solid #e4002b;outline-offset:2px}.ds-r-n{font:900 22px/1 Archivo,Arial,sans-serif;color:#e4002b}.ds-r-name{font-weight:600}.ds-r-p{font-weight:900;white-space:nowrap}"
+    },
+    {
+      "name": "Spec Table",
+      "kind": "custom",
+      "refersTo": "spec-table",
+      "description": "Ruled, tabular spec comparison; winner marked with a red square and 900 weight.",
+      "html": "<div class=\"ds-tbl\"><table><thead><tr><th>Spec</th><th>Buds T310</th><th>Z40</th></tr></thead><tbody><tr><td>Approx. price*</td><td>₹1,999</td><td class=\"ds-win\">₹999</td></tr><tr><td>ANC</td><td class=\"ds-win\">46 dB</td><td>None</td></tr></tbody></table></div>",
+      "css": ".ds-tbl{overflow-x:auto;border-top:2px solid #111;border-bottom:2px solid #111;padding:4px 0;font-family:Archivo,Arial,sans-serif;font-feature-settings:\"tnum\" 1,\"lnum\" 1}.ds-tbl table{border-collapse:collapse;width:100%;font-size:15px}.ds-tbl th,.ds-tbl td{padding:10px 14px 10px 0;text-align:left;border-bottom:1px solid #d9dce3;white-space:nowrap}.ds-tbl thead th{font-weight:900;font-size:14px;border-bottom:2px solid #111}.ds-tbl tbody td:first-child{font-weight:600;color:#4a4d55}.ds-tbl tbody tr:last-child td{border-bottom:0}.ds-win{font-weight:900}.ds-win::before{content:\"\";display:inline-block;width:.62em;height:.62em;background:#e4002b;margin-right:6px}"
+    },
+    {
+      "name": "Masthead",
+      "kind": "nav",
+      "refersTo": "masthead",
+      "description": "Wordmark left, two text links right, closed by a 2px ink rule.",
+      "html": "<header class=\"ds-mast\"><a class=\"ds-wm\" href=\"#\">SMART<b>KHARID</b></a><nav><a href=\"#\">Categories</a><a href=\"#\">About</a></nav></header>",
+      "css": ".ds-mast{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 16px;min-height:56px;padding:8px 16px;border-bottom:2px solid #111;background:#fff;font-family:Archivo,Arial,sans-serif}.ds-wm{font:900 19px/1 Archivo,Arial,sans-serif;letter-spacing:.06em;text-decoration:none;color:#111}.ds-wm b{color:#e4002b;font-weight:900}.ds-mast nav{display:flex;gap:16px}.ds-mast nav a{font-weight:600;font-size:15px;text-decoration:none;color:#111}.ds-mast nav a:hover{color:#e4002b}.ds-mast a:focus-visible{outline:3px solid #e4002b;outline-offset:2px}"
+    },
+    {
+      "name": "FAQ Item",
+      "kind": "custom",
+      "refersTo": "faq-item",
+      "description": "Details row on hairlines with a red plus/minus toggle.",
+      "html": "<details class=\"ds-faq\"><summary>Is ANC worth it under ₹2,000?</summary><p>Yes, if you commute. The table above lists the rated depth for each pick.</p></details>",
+      "css": ".ds-faq{border-top:1px solid #d9dce3;border-bottom:1px solid #d9dce3;padding:12px 0;font:400 17px/1.6 Archivo,Arial,sans-serif;color:#111}.ds-faq summary{font-weight:800;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}.ds-faq summary::-webkit-details-marker{display:none}.ds-faq summary::after{content:\"\";flex:none;width:16px;height:16px;margin-top:4px;background:#e4002b;-webkit-mask:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 2v12M2 8h12' stroke='%23000' stroke-width='2.4'/%3E%3C/svg%3E\") center/contain no-repeat;mask:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 2v12M2 8h12' stroke='%23000' stroke-width='2.4'/%3E%3C/svg%3E\") center/contain no-repeat}.ds-faq[open] summary::after{-webkit-mask-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 8h12' stroke='%23000' stroke-width='2.4'/%3E%3C/svg%3E\");mask-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 8h12' stroke='%23000' stroke-width='2.4'/%3E%3C/svg%3E\")}.ds-faq summary:focus-visible{outline:3px solid #e4002b;outline-offset:2px}.ds-faq p{margin:8px 0 0;max-width:68ch}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Grid Specimen",
+    "overview": "Every page is a type specimen pinned to a construction grid, in the line of Crouwel's grid-built posters. The defining number of the page (the budget, the price, \"VS\") is set huge in red on a visible 24px grid, the title sits under it, and the #1 verdict follows directly in a solid black slab. The reader sees their budget, the pick, its price and the reason inside one phone screen, then finds every spec ruled into tables below.\n\nThe system is flat, square and typographic. There are no photographs, no shadows, no rounded corners and no card borders: structure comes from 2px black rules, 1px hairlines, one red, and one heavy grotesque at two extremes of weight. Density is that of a printed price list: tight vertical rhythm, tabular figures everywhere, reading lines capped at 68ch. The world refuses the review-site template of rounded white cards, star badges and blue pill buttons.\n\nDark mode follows the OS setting. The ground goes near-black, the grid dims to a blue-black, and the #1 slab inverts to a light panel so it still reads as the one solid block on the page.",
+    "keyCharacteristics": [
+      "One red, used for numbers, ranks, winner marks, link underlines and the buy button.",
+      "Archivo throughout: 900 for figures and headings, 400/600 for reading, tabular lining figures on.",
+      "The construction grid is visible only inside the opener frame.",
+      "Square corners on everything; rules, not boxes, divide content.",
+      "One solid slab per page: the #1 verdict."
+    ],
+    "rules": [
+      { "name": "The One Red Rule", "body": "There is exactly one chromatic color. Red marks what is a number, a rank, a winner, or an action; it is never a fill for decoration or a tint for a background.", "section": "colors" },
+      { "name": "The Blueprint Stays Home Rule", "body": "Construction Blue appears only as the opener grid. It never becomes a text, border or fill color elsewhere.", "section": "colors" },
+      { "name": "The Number Is The Headline Rule", "body": "On any page with a defining figure, that figure is the largest thing on screen and sits above the H1. Headings never outsize it.", "section": "typography" },
+      { "name": "The Tabular Rule", "body": "Every number is set with tabular lining figures. Prices are prefixed \"~\" and labelled approximate.", "section": "typography" },
+      { "name": "The Flat Sheet Rule", "body": "Nothing floats. No box-shadow, no blur, no layered cards; if something needs emphasis it gets ink mass or a heavier rule.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do open every page on the 24px construction grid with its defining figure in Signal Red above the H1.",
+      "Do put the #1 pick in the one ink slab directly under the opener, with price and reason visible in the first phone screen.",
+      "Do divide content with rules: 2px ink for structure, 1px hairline for rows.",
+      "Do mark table winners with the red square and 900 weight.",
+      "Do keep tabular lining figures on and label prices approximate with a \"~\".",
+      "Do keep every corner square and every button rectangular and red."
+    ],
+    "donts": [
+      "Don't use rounded corners, card borders, drop shadows or stacked white cards.",
+      "Don't add star ratings, badges or rating meters; the system shows numbers, not scores.",
+      "Don't introduce a second accent color or tint backgrounds to mark winners.",
+      "Don't let Construction Blue leave the opener grid.",
+      "Don't use photographs or product imagery; the figure is the image.",
+      "Don't add small uppercase labels above headings; uppercase is reserved for the Pros / Cons column heads."
+    ]
+  }
+}

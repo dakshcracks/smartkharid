@@ -52,41 +52,131 @@ def make_schedule(pages, cfg):
     for p in pages: p["date"] = sched[p["slug"]]
     return sched
 
-CSS = """
-:root{--bg:#fbfaf7;--fg:#1b1b1f;--mut:#5d5f66;--card:#fff;--line:#e6e3dc;--acc:#0b6e4f;--acc2:#ffb703;--win:#e6f4ee}
-@media (prefers-color-scheme:dark){:root{--bg:#121214;--fg:#ececf0;--mut:#a3a6ad;--card:#1b1b1f;--line:#2c2c31;--acc:#3ccf91;--acc2:#ffc94d;--win:#163a2c}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-a{color:var(--acc)}header,main,footer{max-width:860px;margin:auto;padding:0 16px}
-header{display:flex;flex-wrap:wrap;gap:6px;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px;border-bottom:1px solid var(--line)}
-.logo{font-weight:800;font-size:20px;text-decoration:none;color:var(--fg)}.logo span{color:var(--acc)}
-nav a{margin-left:12px;font-size:15px;color:var(--mut);text-decoration:none}
-h1{font-size:clamp(26px,5vw,36px);line-height:1.2;margin:28px 0 8px}h2{margin-top:36px}
-.meta,.disc{color:var(--mut);font-size:14px}.disc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:14px 0}
-.tbl{overflow-x:auto;margin:12px 0}table{border-collapse:collapse;width:100%;font-size:15px;background:var(--card)}
-th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--bg)}td.win{background:var(--win);font-weight:600}
-.buy{display:inline-block;background:var(--acc2);color:#111;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none;margin:6px 8px 6px 0}
-.ctas{margin:12px 0}.pick{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 18px 14px;margin:16px 0}
-.price{color:var(--mut);font-weight:500;font-size:16px}.pc{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:600px){.pc{grid-template-columns:1fr}}
-details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}summary{font-weight:600;cursor:pointer}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;padding:0;list-style:none}
-.grid li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}.grid a{text-decoration:none;font-weight:600}
-footer{border-top:1px solid var(--line);margin-top:48px;padding-top:16px;padding-bottom:40px;color:var(--mut);font-size:14px}
+FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap">'
+
+CSS = r"""
+@font-face{font-family:"Archivo Fallback";src:local("Arial");size-adjust:104%;ascent-override:88%;descent-override:21%}
+:root{--ground:#fff;--ink:#111;--mut:#4a4d55;--red:#e4002b;--grid:#c9d3e6;--rule:#111;--hair:#d9dce3;--slab:#111;--slab-ink:#fff;--slab-mut:#b9bcc4;--slab-red:#e4002b;--btn:#e4002b;--btn-h:#b80023;
+--f:Archivo,"Archivo Fallback","Helvetica Neue",Arial,sans-serif;--w:1080px;--g:24px;--plus:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 2v12M2 8h12' stroke='%23000' stroke-width='2.4'/%3E%3C/svg%3E");--minus:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 8h12' stroke='%23000' stroke-width='2.4'/%3E%3C/svg%3E")}
+@media (prefers-color-scheme:dark){:root{--ground:#0d0e10;--ink:#f1f1f3;--mut:#a6a9b1;--red:#ff2d4f;--grid:#1f2633;--rule:#f1f1f3;--hair:#2a2d34;--slab:#f1f1f3;--slab-ink:#0d0e10;--slab-mut:#4a4d55;--slab-red:#c8002a;--btn:#c8002a;--btn-h:#a30022}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scrollbar-color:var(--ink) var(--ground)}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 17px/1.6 var(--f);font-feature-settings:"tnum" 1,"lnum" 1}
+::selection{background:var(--red);color:#fff}
+a{color:var(--ink);text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:3px}
+a:hover{color:var(--red)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 16px}
+/* masthead */
+.mast{border-bottom:2px solid var(--rule)}
+.mast .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 16px;min-height:56px;padding-top:8px;padding-bottom:8px}
+.wm{font:900 clamp(16px,4.8vw,19px)/1 var(--f);letter-spacing:.06em;text-decoration:none;color:var(--ink)}
+.wm b{color:var(--red);font-weight:900}
+.mast nav{display:flex;gap:16px}.mast nav a{font-weight:600;font-size:15px;text-decoration:none}
+/* opener: the construction grid, the figure, the title */
+.opener{background-color:var(--ground);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:var(--g) var(--g);background-position:calc(max(0px,(100vw - var(--w)) / 2) + 16px) 0;border-bottom:2px solid var(--rule)}
+.opener .wrap{padding-top:24px;padding-bottom:24px}
+.crumb{font-size:14px;line-height:24px;font-weight:600;margin:0 0 12px;color:var(--mut)}.crumb a{color:var(--mut);text-decoration:none}.crumb a:hover{color:var(--red)}
+.fig{display:block;font:900 clamp(64px,23vw,168px)/.86 var(--f);letter-spacing:-.04em;color:var(--red);margin:0 0 12px;white-space:nowrap}
+.fig.long{font-size:clamp(44px,13vw,104px);white-space:normal;line-height:.9}
+h1{font:900 clamp(27px,6.4vw,46px)/1.08 var(--f);letter-spacing:-.02em;margin:0;max-width:24ch;text-wrap:balance}
+.opener h1{background:var(--ground);display:inline;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:0 6px 0 0}
+.meta{font-size:14px;line-height:24px;color:var(--mut);margin:12px 0 0}
+.disc{font-size:13.5px;line-height:24px;color:var(--mut);margin:12px 0 0;max-width:68ch}
+.opener .meta,.opener .disc{background:var(--ground);display:table;padding-right:6px}
+/* reading column */
+main .col{padding-top:8px;padding-bottom:40px}
+.col>p,.col>ul,.col>ol,.col li,.say p{max-width:68ch}
+h2{font:900 clamp(23px,4.6vw,30px)/1.15 var(--f);letter-spacing:-.015em;margin:44px 0 12px;padding-top:12px;border-top:2px solid var(--rule)}
+h3{font:800 20px/1.25 var(--f);margin:28px 0 6px}
+ul{padding-left:20px}li{margin:4px 0}li::marker{color:var(--red)}
+/* #1 verdict slab */
+.verdict{display:grid;grid-template-columns:auto 1fr;gap:0 18px;background:var(--slab);color:var(--slab-ink);padding:18px 18px 20px;margin:20px 0 8px}
+.v-rank{font:900 clamp(64px,18vw,112px)/.8 var(--f);color:var(--slab-red);letter-spacing:-.04em}
+.v-name{font:900 clamp(22px,5vw,30px)/1.12 var(--f);margin:0;padding:0;border:0;color:var(--slab-ink)}
+.v-price{font:900 24px/1 var(--f);margin:8px 0 0}.v-price span{font:600 12px var(--f);color:var(--slab-mut);margin-left:6px;letter-spacing:.04em}
+.v-why{font-size:15.5px;line-height:1.5;color:var(--slab-mut);margin:10px 0 0}
+.verdict .buy{margin-top:14px}@media(max-width:620px){.verdict{grid-template-columns:1fr;gap:6px}.verdict .buy{display:flex;width:100%;margin-right:0}}
+/* buttons */
+.buy{display:inline-flex;align-items:center;justify-content:space-between;gap:14px;background:var(--btn);color:#fff;font:800 16px/1 var(--f);padding:14px 16px;text-decoration:none;min-height:48px;margin:6px 8px 6px 0;transition:background .15s ease-out}
+.buy:hover{background:var(--btn-h);color:#fff}.buy svg{flex:none}
+.ctas{display:flex;flex-wrap:wrap}
+.ranks{list-style:none;padding:0;margin:0 0 8px;max-width:none!important}.ranks li{max-width:none!important;margin:0;border-bottom:1px solid var(--hair)}
+.ranks a{display:grid;grid-template-columns:2.2ch 1fr auto;gap:12px;align-items:baseline;padding:10px 0;text-decoration:none}
+.r-n{font:900 22px/1 var(--f);color:var(--red)}.r-name{font-weight:600}.r-p{font-weight:900;white-space:nowrap}
+.budgets{list-style:none;padding:0;margin:0 0 12px;display:grid;font-size:clamp(34px,9vw,56px);grid-template-columns:repeat(auto-fill,minmax(4.4em,1fr));gap:0 24px}
+.budgets li{margin:0;line-height:1}.budgets a{display:block;text-decoration:none;padding:6px 0 12px}
+.budgets .b-fig{display:block;font:900 1em/1 var(--f);letter-spacing:-.03em;color:var(--red)}
+.budgets .b-cat{display:inline-block;font-weight:600;font-size:15px;line-height:24px;margin-top:4px;background:var(--ground);padding-right:6px}
+.budgets a:hover .b-cat{color:var(--red)}
+/* vs quick verdict */
+.say{border-top:6px solid var(--red);padding:14px 0 2px;margin:20px 0 0}.say p{margin:0 0 10px}
+/* ranked picks */
+.pick{border-top:2px solid var(--rule);padding:14px 0 18px;margin:0}
+.pk-head{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:baseline}
+.pk-n{font:900 44px/.8 var(--f);color:var(--red);letter-spacing:-.04em;min-width:1.1ch}
+.pk-head h3{margin:0}.price{font:900 19px var(--f);white-space:nowrap}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}.pc b{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-top:10px}
+.pc ul{margin:4px 0 0}
+.more{font-weight:600;font-size:15px}
+@media(max-width:620px){.pc{grid-template-columns:1fr}}@media(max-width:400px){.pk-head{grid-template-columns:auto 1fr}.pk-head .price{grid-column:2}}
+/* tables: ruled, tabular, winner marked */
+.tbl{overflow-x:auto;margin:14px 0 6px;-webkit-overflow-scrolling:touch;border-top:2px solid var(--rule);border-bottom:2px solid var(--rule);padding:4px 0}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:480px}
+th,td{padding:10px 14px 10px 0;text-align:left;vertical-align:top;border-bottom:1px solid var(--hair)}td{white-space:nowrap}thead th{min-width:7.5em}
+thead th{font-weight:900;font-size:14px;border-bottom:2px solid var(--rule)}
+tbody td:first-child{font-weight:600;color:var(--mut);white-space:nowrap;position:sticky;left:0;background:var(--ground)}
+td.win{font-weight:900}td.win::before{content:"";display:inline-block;width:.62em;height:.62em;background:var(--red);margin-right:6px;vertical-align:.02em}
+tbody tr:last-child td{border-bottom:0}
+/* faq */
+details{border-top:1px solid var(--hair);padding:12px 0}details:last-of-type{border-bottom:1px solid var(--hair)}
+summary{font-weight:800;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}summary::after{content:"";flex:none;width:16px;height:16px;margin-top:4px;background:var(--red);-webkit-mask:var(--plus) center/contain no-repeat;mask:var(--plus) center/contain no-repeat}
+details[open] summary::after{-webkit-mask-image:var(--minus);mask-image:var(--minus)}details p{margin:8px 0 0;max-width:68ch}
+/* index lists (home, hub) */
+.idx{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));column-gap:28px}
+.idx li{margin:0;border-top:1px solid var(--hair)}
+.idx a{display:flex;justify-content:space-between;gap:12px;padding:12px 0;text-decoration:none;font-weight:600;line-height:1.35}
+.idx a::after{content:"";flex:none;width:16px;height:16px;margin-top:3px;background:var(--red);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M3 9h11M10 4.5 14.5 9 10 13.5' fill='none' stroke='%23000' stroke-width='2.4'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M3 9h11M10 4.5 14.5 9 10 13.5' fill='none' stroke='%23000' stroke-width='2.4'/%3E%3C/svg%3E") center/contain no-repeat}
+.cat-n{color:var(--red);margin-right:10px}
+.note{font-size:13.5px;color:var(--mut);margin-top:36px;max-width:68ch}
+/* footer */
+footer{background:var(--slab);color:var(--slab-mut);font-size:14px}
+footer .wrap{padding-top:22px;padding-bottom:40px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline}
+footer a{color:var(--slab-ink)}footer .wm{color:var(--slab-ink);margin-right:auto}footer .wm b{color:var(--slab-red)}
 """
 
-def layout(cfg, title, desc, body, url, depth, image=None, date=None, crumbs=""):
+def figure(p, cats):
+    """The opener's defining figure: the budget, the price, VS."""
+    import re as _re
+    from content import inr
+    m = _re.search(r"-under-(\d+)$", p["slug"])
+    if p["kind"] in ("list", "usecase") and m: return inr(int(m.group(1))), False
+    cat = next((c for c in cats if c.slug == p["category"]), None)
+    if p["kind"] == "vs": return "VS", False
+    if p["kind"] == "product" and cat: return "~" + inr(cat.by_id[p["products"][0]]["price"]), False
+    if p["kind"] == "usecase": return f"Top {len(p['products'])}", False
+    if p["kind"] == "brand": return p["title"].split(" ")[1], True
+    if p["kind"] == "alternatives": return f"{len(p['products']) - 1} options", True
+    if p["kind"] == "guide": return "How to choose", True
+    return None, False
+
+def layout(cfg, title, desc, body, url, depth, image=None, date=None, crumbs="", fig=None, long=False, h1=None, board="", meta=None):
     root = "../" * depth
     og = f'<meta property="og:image" content="{e(cfg["site_url"])}/img/{e(image)}.jpg">' if image else ""
+    figh = f'<span class="fig{" long" if long else ""}" aria-hidden="true">{e(fig)}</span>' if fig else ""
+    name = e(cfg["site_name"]); wm = name.replace("Kharid", "<b>Kharid</b>") if "Kharid" in name else name
     return f"""<!doctype html><html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{e(url)}"><meta name="robots" content="max-image-preview:large">
-<link rel="icon" href="{root}logo.png"><meta property="og:url" content="{e(url)}"><meta property="og:site_name" content="{e(cfg["site_name"])}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="article">{og}
+<meta name="theme-color" content="#111111"><link rel="icon" href="{root}logo.png"><meta property="og:url" content="{e(url)}"><meta property="og:site_name" content="{name}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="article">{og}
 <meta name="twitter:card" content="summary_large_image"><link rel="alternate" type="application/rss+xml" href="{root}rss.xml">
-<link rel="stylesheet" href="{root}style.css"></head><body>
-<header><a class="logo" href="{root}">Smart<span>Kharid</span></a><nav><a href="{root}categories/">Categories</a><a href="{root}about/">About</a></nav></header>
-<main>{crumbs}<h1>{e(title)}</h1>{f'<p class=meta>Updated {e(date)} · Specs checked {e(cfg["month_label"])}</p>' if date else ''}
-<p class="disc">We may earn a commission when you buy through links on this page, at no extra cost to you. As an Amazon Associate we earn from qualifying purchases. <a href="{root}disclosure/">How we compare</a>.</p>
-{body}
-<p class=meta>*Prices are approximate street prices at the time of our last check and change often. Specs are as listed by the brand. Always confirm on the product page before buying.</p>
-</main><footer>© {cfg['year']} {e(cfg['site_name'])} · {e(cfg['tagline'])} · <a href="{root}disclosure/">Affiliate disclosure</a> · <a href="{root}privacy/">Privacy</a> · <a href="{root}rss.xml">RSS</a></footer></body></html>"""
+{FONTS}<link rel="stylesheet" href="{root}style.css"></head><body>
+<header class="mast"><div class="wrap"><a class="wm" href="{root}">{wm.upper().replace("<B>", "<b>").replace("</B>", "</b>")}</a><nav><a href="{root}categories/">Categories</a><a href="{root}about/">About</a></nav></div></header>
+<main><section class="opener"><div class="wrap">{crumbs}{figh}{board}<h1>{e(h1 or title)}</h1>
+{f'<p class=meta>Updated {e(dt.date.fromisoformat(date).strftime("%d %b %Y").lstrip("0"))} · Specs checked {e(cfg["month_label"])}</p>' if date else (f'<p class=meta>{e(meta)}</p>' if meta else '')}<p class="disc">We may earn a commission when you buy through our links, at no extra cost to you. Rankings never change for it. <a href="{root}disclosure/">How we compare</a></p></div></section>
+<div class="wrap col">{body}
+<p class="note">*Prices are approximate street prices from our last check and change often. Specs are as listed by the brand. Always confirm on the product page before buying.</p></div></main>
+<footer><div class="wrap"><span class="wm">{wm.upper().replace("<B>", "<b>").replace("</B>", "</b>")}</span><span>{e(cfg['tagline'])} · © {cfg['year']}</span><a href="{root}disclosure/">Affiliate disclosure</a><a href="{root}privacy/">Privacy</a><a href="{root}rss.xml">RSS</a></div></footer></body></html>"""
 
 STATIC = {
  "about": ("About SmartKharid", "<p>SmartKharid helps Indian shoppers compare gadgets and home appliances on their <b>official specifications</b>, side by side, without the hype. Every comparison shows the exact spec values we used, so you can check our reasoning.</p><p>We don't claim hands-on testing of every product. Our rankings weigh the listed specs against price, and our buying guides explain which specs actually matter. Always read user reviews for build quality and real-world experience.</p>"),
@@ -121,10 +211,11 @@ def build(include_all=False):
     for p in live:
         d = OUT / p["slug"]; d.mkdir()
         url = f"{cfg['site_url']}/{p['slug']}/"
-        crumbs = f'<p class=meta><a href="../">Home</a> › <a href="../categories/#{p["category"]}">{e(p["category_name"])}</a></p>'
+        crumbs = f'<p class=crumb><a href="../">Home</a> / <a href="../categories/#{p["category"]}">{e(p["category_name"])}</a></p>'
         has_img = (img_src / f"{p['slug']}.jpg").exists()
-        story = f'<p class=meta>Short on time? <a href="../stories/{p["slug"]}/">See the top picks as a Web Story</a>.</p>' if p["kind"] in ("list", "usecase") and has_img and len(p["products"]) >= 3 else ""
-        (d / "index.html").write_text(layout(cfg, p["title"], p["desc"], story + prune_links(p["body"]), url, 1, p["slug"] if has_img else None, p["date"], crumbs), encoding="utf-8")
+        story = f'<p class=meta>Short on time? <a href="../stories/{p["slug"]}/">Tap through the top picks as a Web Story</a>.</p>' if p["kind"] in ("list", "usecase") and has_img and len(p["products"]) >= 3 else ""
+        fig, long = figure(p, cats)
+        (d / "index.html").write_text(layout(cfg, p["title"], p["desc"], prune_links(p["body"]) + story, url, 1, p["slug"] if has_img else None, p["date"], crumbs, fig, long), encoding="utf-8")
     stories = traffic.write_stories(cfg, cats, live)
     # reels are served from the site so Instagram / Facebook can fetch them (only those already due)
     if (ROOT / "reels/schedule.csv").exists():
@@ -144,16 +235,30 @@ def build(include_all=False):
         if not items: continue
         order = {"guide": 0, "list": 1, "usecase": 2, "brand": 3, "product": 4, "alternatives": 5, "vs": 6}
         items.sort(key=lambda p: (order[p["kind"]], p["title"]))
-        hub.append(f'<h2 id="{c.slug}">{e(c.name)}</h2><ul class=grid>' + "".join(f'<li><a href="../{p["slug"]}/">{e(p["title"])}</a></li>' for p in items) + "</ul>")
+        hub.append(f'<h2 id="{c.slug}">{e(c.name)} <span class=cat-n>{len(items)}</span></h2><ul class=idx>' + "".join(f'<li><a href="../{p["slug"]}/">{e(p["title"])}</a></li>' for p in items) + "</ul>")
     d = OUT / "categories"; d.mkdir()
-    (d / "index.html").write_text(layout(cfg, "All categories", "Browse every comparison and buying guide.", "".join(hub), f"{cfg['site_url']}/categories/", 1), encoding="utf-8")
+    (d / "index.html").write_text(layout(cfg, "All comparisons and buying guides by category", "Browse every comparison and buying guide.", "".join(hub), f"{cfg['site_url']}/categories/", 1, fig=str(len(live)), h1="comparisons and buying guides, by category", crumbs='<p class=crumb><a href="../">Home</a></p>'), encoding="utf-8")
     # home
     latest = sorted(live, key=lambda p: (p["date"], -p["priority"]), reverse=True)[:30]
-    featured = [p for p in live if p["kind"] in ("guide", "list")][:20]
-    home = (f"<p>{e(cfg['tagline'])}. We line up official specs and prices so you can pick the right gadget in two minutes.</p>"
-            "<h2>Top buying guides & lists</h2><ul class=grid>" + "".join(f'<li><a href="{p["slug"]}/">{e(p["title"])}</a></li>' for p in featured) + "</ul>"
-            "<h2>Latest</h2><ul class=grid>" + "".join(f'<li><a href="{p["slug"]}/">{e(p["title"])}</a></li>' for p in latest) + "</ul>")
-    (OUT / "index.html").write_text(layout(cfg, f"{cfg['site_name']}: Compare gadgets by specs & price", cfg["tagline"], home, cfg["site_url"] + "/", 0).replace('href="../', 'href="'), encoding="utf-8")
+    nprod = sum(len(c.products) for c in cats)
+    blocks = []
+    for c in cats:
+        top = [p for p in live if p["category"] == c.slug and p["kind"] in ("guide", "list")]
+        top.sort(key=lambda p: (p["kind"] != "guide", p["slug"]))
+        if top: blocks.append(f'<h2>{e(c.name)}</h2><ul class=idx>' + "".join(f'<li><a href="{p["slug"]}/">{e(p["title"])}</a></li>' for p in top[:6]) + "</ul>")
+    home = (f"<p>Every ranking is worked out the same way from official specs and price across {nprod} products, and every number we used is in the tables.</p>"
+            + "".join(blocks)
+            + "<h2>Latest</h2><ul class=idx>" + "".join(f'<li><a href="{p["slug"]}/">{e(p["title"])}</a></li>' for p in latest[:12]) + "</ul>"
+            + '<p><a href="categories/">See every comparison by category</a></p>')
+    cells = []
+    for c in cats:
+        tiers = sorted((int(p["slug"].rsplit("-", 1)[1]), p["slug"]) for p in live if p["category"] == c.slug and p["kind"] == "list")
+        if not tiers: continue
+        t, slug = tiers[len(tiers) // 2]
+        cells.append(f'<li><a href="{slug}/"><span class=b-fig>{content.inr(t)}</span><span class=b-cat>{e(c.name)}</span></a></li>')
+    board = f'<ul class="budgets" aria-label="Best picks by budget">{"".join(cells)}</ul>' if cells else ""
+    (OUT / "index.html").write_text(layout(cfg, f"{cfg['site_name']}: Gadget comparisons by specs and price", cfg["tagline"], home, cfg["site_url"] + "/", 0,
+        meta=f"{nprod} products compared on official specs and price", board=board, h1="Pick your budget. See the winner.").replace('href="../', 'href="'), encoding="utf-8")
     # sitemap, robots, rss
     sm = "".join(f"<url><loc>{cfg['site_url']}/{p['slug']}/</loc><lastmod>{p['date']}</lastmod></url>" for p in live)
     dates = {p["slug"]: p["date"] for p in live}
