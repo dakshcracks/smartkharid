@@ -50,9 +50,9 @@
     },
     "focus": { "value": "outline: 3px solid var(--red); outline-offset: 2px", "purpose": "Global :focus-visible ring." },
     "fonts": {
-      "source": "Google Fonts css2, Archivo 400/600/800/900, display=swap",
+      "source": "Self-hosted variable Archivo (400-900) woff2, latin + latin-ext subsets, assets/fonts -> public/fonts, preloaded, display=swap",
       "fallback": "@font-face 'Archivo Fallback' src local(Arial), size-adjust 104%, ascent-override 88%, descent-override 21%",
-      "openItem": "Self-hosting Archivo awaits user approval."
+      "openItem": null
     }
   },
   "components": [

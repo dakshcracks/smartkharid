@@ -52,9 +52,12 @@ def make_schedule(pages, cfg):
     for p in pages: p["date"] = sched[p["slug"]]
     return sched
 
-FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap">'
+# Archivo (variable, 400-900) is self-hosted from assets/fonts; files from Google Fonts, SIL Open Font License
+FONT_FILES = ["archivo-latin.woff2", "archivo-latin-ext.woff2"]
 
 CSS = r"""
+@font-face{font-family:Archivo;font-style:normal;font-weight:400 900;font-display:swap;src:url(fonts/archivo-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Archivo;font-style:normal;font-weight:400 900;font-display:swap;src:url(fonts/archivo-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C4,U+2113,U+A720-A7FF}
 @font-face{font-family:"Archivo Fallback";src:local("Arial");size-adjust:104%;ascent-override:88%;descent-override:21%}
 :root{--ground:#fff;--ink:#111;--mut:#4a4d55;--red:#e4002b;--grid:#c9d3e6;--rule:#111;--hair:#d9dce3;--slab:#111;--slab-ink:#fff;--slab-mut:#b9bcc4;--slab-red:#e4002b;--btn:#e4002b;--btn-h:#b80023;
 --f:Archivo,"Archivo Fallback","Helvetica Neue",Arial,sans-serif;--w:1080px;--g:24px;--plus:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 2v12M2 8h12' stroke='%23000' stroke-width='2.4'/%3E%3C/svg%3E");--minus:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 8h12' stroke='%23000' stroke-width='2.4'/%3E%3C/svg%3E")}
@@ -170,7 +173,7 @@ def layout(cfg, title, desc, body, url, depth, image=None, date=None, crumbs="",
 <title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{e(url)}"><meta name="robots" content="max-image-preview:large">
 <meta name="theme-color" content="#111111"><link rel="icon" href="{root}logo.png"><meta property="og:url" content="{e(url)}"><meta property="og:site_name" content="{name}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="article">{og}
 <meta name="twitter:card" content="summary_large_image"><link rel="alternate" type="application/rss+xml" href="{root}rss.xml">
-{FONTS}<link rel="stylesheet" href="{root}style.css"></head><body>
+<link rel="preload" href="{root}fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="{root}fonts/archivo-latin-ext.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{root}style.css"></head><body>
 <header class="mast"><div class="wrap"><a class="wm" href="{root}">{wm.upper().replace("<B>", "<b>").replace("</B>", "</b>")}</a><nav><a href="{root}categories/">Categories</a><a href="{root}about/">About</a></nav></div></header>
 <main><section class="opener"><div class="wrap">{crumbs}{figh}{board}<h1>{e(h1 or title)}</h1>
 {f'<p class=meta>Updated {e(dt.date.fromisoformat(date).strftime("%d %b %Y").lstrip("0"))} · Specs checked {e(cfg["month_label"])}</p>' if date else (f'<p class=meta>{e(meta)}</p>' if meta else '')}<p class="disc">We may earn a commission when you buy through our links, at no extra cost to you. Rankings never change for it. <a href="{root}disclosure/">How we compare</a></p></div></section>
@@ -194,6 +197,8 @@ def build(include_all=False):
     OUT.mkdir()
     (OUT / "style.css").write_text(CSS, encoding="utf-8")
     (OUT / ".nojekyll").write_text("")
+    (OUT / "fonts").mkdir()
+    for f in FONT_FILES: shutil.copy(ROOT / "assets/fonts" / f, OUT / "fonts" / f)
     key = traffic.indexnow_key(cfg)
     (OUT / f"{key}.txt").write_text(key, encoding="utf-8")
     traffic.write_logo()
