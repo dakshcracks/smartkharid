@@ -1,0 +1,100 @@
+# 4 Best Mixer Grinders Under ₹4,000 in India (November 2026)
+
+*Top 4 mixer grinders under ₹4,000 in India, ranked by specs and value. Comparison table, pros and cons.*
+
+> Disclosure: this post contains affiliate links; I may earn a commission at no extra cost to you. It was drafted with AI assistance. Specs are as listed by brands. Prices are approximate as of November 2026.
+
+We compared 6 popular mixer grinders on their official specs and shortlisted the 4 that make the most sense under ₹4,000. Rankings weigh motor power, jars against price.
+
+## Quick comparison
+
+Spec | Butterfly Smart 750W (4 jars) | Prestige Iris 750W | Philips HL7756/01 750W | Bajaj Rex 500W
+
+Approx. price* | ₹3,189 | ₹3,299 | ₹3,999 | ₹1,799
+Motor power | 750 W | 750 W | 750 W | 500 W
+Jars | 4 | 4 | 3 | 3
+Motor warranty | Not listed | Not listed | 5 years | Not listed
+
+## Our picks
+
+### 1. Butterfly Smart 750W (4 jars) ~₹3,189
+
+**Best for:** an extra jar at a low price.
+
+**Pros**
+
+- Among the most affordable at around ₹3,189
+
+**Cons**
+
+- The brand doesn't clearly list: Motor warranty
+
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Butterfly+Smart+750W+%284+jars%29) Full specs →
+
+### 2. Prestige Iris 750W ~₹3,299
+
+**Best for:** a juicer jar included at a mid price.
+
+**Pros**
+
+- Among the most affordable at around ₹3,299
+
+**Cons**
+
+- The brand doesn't clearly list: Motor warranty
+
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Prestige+Iris+750W) Full specs →
+
+### 3. Philips HL7756/01 750W ~₹3,999
+
+**Best for:** the best all-rounder for most homes.
+
+**Pros**
+
+- Among the most affordable at around ₹3,999
+
+**Cons**
+
+- Jars: 3, weaker than most rivals
+- Motor warranty: 5 years, weaker than most rivals
+
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Philips+HL7756%2F01+750W) Full specs →
+
+### 4. Bajaj Rex 500W ~₹1,799
+
+**Best for:** small families on a tight budget.
+
+**Pros**
+
+- Among the most affordable at around ₹1,799
+
+**Cons**
+
+- Motor power: 500 W, weaker than most rivals
+- Jars: 3, weaker than most rivals
+- The brand doesn't clearly list: Motor warranty
+
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Bajaj+Rex+500W) Full specs →
+
+## Head-to-head comparisons
+
+- Butterfly Smart 750W (4 jars) vs Prestige Iris 750W
+- Butterfly Smart 750W (4 jars) vs Philips HL7756/01 750W
+- Butterfly Smart 750W (4 jars) vs Bajaj Rex 500W
+- Prestige Iris 750W vs Philips HL7756/01 750W
+
+New to buying mixer grinders? Read our Mixer Grinders buying guide.
+
+## FAQ
+
+**Which is the best mixer grinder under ₹4,000?**
+
+On specs-per-rupee, the **Butterfly Smart 750W (4 jars)** tops our list. It's ideal for an extra jar at a low price.
+
+**What is the cheapest good mixer grinder under ₹4,000?**
+
+The **Bajaj Rex 500W** was the most affordable pick at the last check.
+
+---
+
+*Originally published at [SmartKharid](https://example.github.io/smartkharid/best-mixer-grinders-under-4000/), where the comparison tables stay updated.*

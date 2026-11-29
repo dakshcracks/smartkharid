@@ -1,0 +1,41 @@
+name: Daily publish
+on:
+  schedule:
+    - cron: "45 0 * * *"   # 06:15 IST every day
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency: { group: pages, cancel-in-progress: false }
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Build today's site
+        env:
+          SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
+          AMAZON_TAG: ${{ vars.AMAZON_TAG }}
+          TZ: Asia/Kolkata
+        run: python engine/build.py
+      - name: Save schedule if new products were added
+        run: |
+          git config user.name "publish-bot"; git config user.email "publish-bot@users.noreply.github.com"
+          git add data/schedule.json; git diff --cached --quiet || (git commit -m "Update publish schedule" && git push)
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: public }
+      - id: deploy
+        uses: actions/deploy-pages@v4
+      - name: Post today's articles to Telegram
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python engine/social.py telegram

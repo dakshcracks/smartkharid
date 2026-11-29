@@ -1,0 +1,1922 @@
+{
+ "checked": "November 2026",
+ "categories": [
+  {
+   "slug": "earbuds",
+   "name": "TWS Earbuds",
+   "singular": "earbuds",
+   "tiers": [
+    1500,
+    2000,
+    2500,
+    3500
+   ],
+   "specs": [
+    {
+     "key": "anc_db",
+     "label": "Noise cancellation",
+     "unit": "dB",
+     "better": "high",
+     "why": "Higher dB ANC blocks more bus, metro and fan noise. 0 means no ANC (only call-noise reduction)."
+    },
+    {
+     "key": "battery_h",
+     "label": "Total battery (with case)",
+     "unit": "h",
+     "better": "high",
+     "why": "Claimed total playtime with the case, usually with ANC off. Expect 20-30% less with ANC on."
+    },
+    {
+     "key": "driver_mm",
+     "label": "Driver size",
+     "unit": "mm",
+     "better": "high",
+     "why": "Bigger drivers often mean more bass, but tuning matters more than size."
+    },
+    {
+     "key": "bluetooth",
+     "label": "Bluetooth",
+     "unit": "",
+     "better": "high",
+     "why": "Newer versions (5.3/5.4) connect faster and hold the link better in crowded places."
+    },
+    {
+     "key": "ip",
+     "label": "Water resistance",
+     "unit": "",
+     "better": "none",
+     "why": "IP54/IP55 survives sweat and light rain. IPX4 is splash-only."
+    }
+   ],
+   "usecases": [
+    {
+     "slug": "battery-life",
+     "title": "for Long Battery Life",
+     "weights": {
+      "battery_h": 3,
+      "price": 1
+     }
+    },
+    {
+     "slug": "noise-cancellation",
+     "title": "with ANC (Noise Cancellation)",
+     "weights": {
+      "anc_db": 3,
+      "price": 1
+     },
+     "require": {
+      "anc_db": 1
+     }
+    },
+    {
+     "slug": "bass",
+     "title": "for Bass Lovers",
+     "weights": {
+      "driver_mm": 2,
+      "anc_db": 1,
+      "price": 1
+     }
+    }
+   ],
+   "weights": {
+    "anc_db": 2,
+    "battery_h": 1.5,
+    "driver_mm": 0.5,
+    "bluetooth": 0.5,
+    "price": 2
+   },
+   "products": [
+    {
+     "id": "realme-buds-t310",
+     "name": "realme Buds T310",
+     "brand": "realme",
+     "price": 1999,
+     "specs": {
+      "anc_db": 46,
+      "battery_h": 40,
+      "driver_mm": 12.4,
+      "bluetooth": 5.4,
+      "ip": "IP55"
+     },
+     "best_for": "strong ANC on a tight budget"
+    },
+    {
+     "id": "realme-buds-t300",
+     "name": "realme Buds T300",
+     "brand": "realme",
+     "price": 1799,
+     "specs": {
+      "anc_db": 30,
+      "battery_h": 40,
+      "driver_mm": 12.4,
+      "bluetooth": 5.3,
+      "ip": "IP55"
+     },
+     "best_for": "a cheaper realme pair with basic ANC"
+    },
+    {
+     "id": "oneplus-nord-buds-3",
+     "name": "OnePlus Nord Buds 3",
+     "brand": "OnePlus",
+     "price": 2299,
+     "specs": {
+      "anc_db": 32,
+      "battery_h": 43,
+      "driver_mm": 12.4,
+      "bluetooth": 5.4,
+      "ip": "IP55"
+     },
+     "best_for": "OnePlus phone owners who want reliable pairing"
+    },
+    {
+     "id": "oneplus-nord-buds-3-pro",
+     "name": "OnePlus Nord Buds 3 Pro",
+     "brand": "OnePlus",
+     "price": 2999,
+     "specs": {
+      "anc_db": 49,
+      "battery_h": 44,
+      "driver_mm": 12.4,
+      "bluetooth": 5.4,
+      "ip": "IP55"
+     },
+     "best_for": "the strongest ANC under ₹3,000"
+    },
+    {
+     "id": "realme-buds-air-6",
+     "name": "realme Buds Air 6",
+     "brand": "realme",
+     "price": 3299,
+     "specs": {
+      "anc_db": 50,
+      "battery_h": 40,
+      "driver_mm": 12.4,
+      "bluetooth": 5.3,
+      "ip": "IP55"
+     },
+     "best_for": "people who can stretch the budget for premium ANC"
+    },
+    {
+     "id": "cmf-buds-2",
+     "name": "CMF by Nothing Buds 2",
+     "brand": "CMF",
+     "price": 2499,
+     "specs": {
+      "anc_db": 48,
+      "battery_h": 55,
+      "driver_mm": 11,
+      "bluetooth": 5.4,
+      "ip": "IP55"
+     },
+     "best_for": "ANC plus very long battery"
+    },
+    {
+     "id": "cmf-buds",
+     "name": "CMF by Nothing Buds",
+     "brand": "CMF",
+     "price": 1999,
+     "specs": {
+      "anc_db": 42,
+      "battery_h": 35.5,
+      "driver_mm": 12.4,
+      "bluetooth": 5.3,
+      "ip": "IP54"
+     },
+     "best_for": "stylish design with solid ANC"
+    },
+    {
+     "id": "redmi-buds-5",
+     "name": "Redmi Buds 5",
+     "brand": "Xiaomi",
+     "price": 2499,
+     "specs": {
+      "anc_db": 46,
+      "battery_h": 38,
+      "driver_mm": 12.4,
+      "bluetooth": 5.3,
+      "ip": "IP54"
+     },
+     "best_for": "Xiaomi/Redmi phone users"
+    },
+    {
+     "id": "boat-airdopes-141",
+     "name": "boAt Airdopes 141",
+     "brand": "boAt",
+     "price": 1099,
+     "specs": {
+      "anc_db": 0,
+      "battery_h": 42,
+      "driver_mm": 8,
+      "bluetooth": 5.1,
+      "ip": "IPX4"
+     },
+     "best_for": "first-time buyers who want the lowest price"
+    },
+    {
+     "id": "boult-z40",
+     "name": "Boult Z40",
+     "brand": "Boult",
+     "price": 999,
+     "specs": {
+      "anc_db": 0,
+      "battery_h": 60,
+      "driver_mm": 10,
+      "bluetooth": 5.3,
+      "ip": "IPX5"
+     },
+     "best_for": "maximum battery for under ₹1,000"
+    },
+    {
+     "id": "soundcore-r50i",
+     "name": "Soundcore R50i (Anker)",
+     "brand": "Anker",
+     "price": 1299,
+     "specs": {
+      "anc_db": 0,
+      "battery_h": 30,
+      "driver_mm": 10,
+      "bluetooth": 5.3,
+      "ip": "IP54"
+     },
+     "best_for": "app EQ and a trusted brand at a low price"
+    },
+    {
+     "id": "jbl-wave-beam",
+     "name": "JBL Wave Beam",
+     "brand": "JBL",
+     "price": 2999,
+     "specs": {
+      "anc_db": 0,
+      "battery_h": 32,
+      "driver_mm": 8,
+      "bluetooth": 5.2,
+      "ip": "IP54"
+     },
+     "best_for": "JBL sound signature fans who don't need ANC"
+    }
+   ]
+  },
+  {
+   "slug": "smartwatches",
+   "name": "Smartwatches",
+   "singular": "smartwatch",
+   "tiers": [
+    2000,
+    3000,
+    4000,
+    5000
+   ],
+   "specs": [
+    {
+     "key": "display_in",
+     "label": "Display size",
+     "unit": "inch",
+     "better": "high",
+     "why": "Bigger screens are easier to read but chunkier on thin wrists."
+    },
+    {
+     "key": "display_type",
+     "label": "Display type",
+     "unit": "",
+     "better": "none",
+     "why": "AMOLED gives deeper blacks and better outdoor visibility than LCD/HD panels."
+    },
+    {
+     "key": "battery_days",
+     "label": "Battery (typical use)",
+     "unit": "days",
+     "better": "high",
+     "why": "Brand-claimed typical use. Always-on display and calling cut it heavily."
+    },
+    {
+     "key": "gps",
+     "label": "Built-in GPS",
+     "unit": "",
+     "better": "yes",
+     "why": "Built-in GPS tracks runs and rides accurately without carrying your phone."
+    },
+    {
+     "key": "bt_calling",
+     "label": "Bluetooth calling",
+     "unit": "",
+     "better": "yes",
+     "why": "Take calls on the watch's mic and speaker while the phone stays in your pocket."
+    },
+    {
+     "key": "water",
+     "label": "Water resistance",
+     "unit": "",
+     "better": "none",
+     "why": "5ATM handles swimming. IP68 is fine for rain, sweat and hand-washing."
+    }
+   ],
+   "usecases": [
+    {
+     "slug": "running-gps",
+     "title": "with GPS for Running",
+     "weights": {
+      "gps": 3,
+      "battery_days": 1,
+      "price": 1
+     },
+     "require": {
+      "gps": 1
+     }
+    },
+    {
+     "slug": "battery-life",
+     "title": "for Long Battery Life",
+     "weights": {
+      "battery_days": 3,
+      "price": 1
+     }
+    },
+    {
+     "slug": "calling",
+     "title": "with Bluetooth Calling",
+     "weights": {
+      "bt_calling": 2,
+      "display_in": 1,
+      "price": 1
+     },
+     "require": {
+      "bt_calling": 1
+     }
+    }
+   ],
+   "weights": {
+    "display_in": 0.5,
+    "battery_days": 1.5,
+    "gps": 1.5,
+    "bt_calling": 1,
+    "price": 2
+   },
+   "products": [
+    {
+     "id": "redmi-watch-5-lite",
+     "name": "Redmi Watch 5 Lite",
+     "brand": "Xiaomi",
+     "price": 3999,
+     "specs": {
+      "display_in": 1.96,
+      "display_type": "AMOLED",
+      "battery_days": 18,
+      "gps": "Yes",
+      "bt_calling": "Yes",
+      "water": "5ATM"
+     },
+     "best_for": "the best all-rounder under ₹4,000"
+    },
+    {
+     "id": "redmi-watch-move",
+     "name": "Redmi Watch Move",
+     "brand": "Xiaomi",
+     "price": 1999,
+     "specs": {
+      "display_in": 1.85,
+      "display_type": "AMOLED",
+      "battery_days": 14,
+      "gps": "No",
+      "bt_calling": "Yes",
+      "water": "5ATM"
+     },
+     "best_for": "an AMOLED watch at an entry price"
+    },
+    {
+     "id": "noise-colorfit-pro-5",
+     "name": "Noise ColorFit Pro 5",
+     "brand": "Noise",
+     "price": 4499,
+     "specs": {
+      "display_in": 1.85,
+      "display_type": "AMOLED",
+      "battery_days": 7,
+      "gps": "No",
+      "bt_calling": "Yes",
+      "water": "IP68"
+     },
+     "best_for": "a bright screen and premium build"
+    },
+    {
+     "id": "cmf-watch-pro-2",
+     "name": "CMF by Nothing Watch Pro 2",
+     "brand": "CMF",
+     "price": 4999,
+     "specs": {
+      "display_in": 1.32,
+      "display_type": "AMOLED",
+      "battery_days": 11,
+      "gps": "Yes",
+      "bt_calling": "Yes",
+      "water": "IP68"
+     },
+     "best_for": "a round-dial look with GPS"
+    },
+    {
+     "id": "cmf-watch-pro",
+     "name": "CMF by Nothing Watch Pro",
+     "brand": "CMF",
+     "price": 2999,
+     "specs": {
+      "display_in": 1.96,
+      "display_type": "AMOLED",
+      "battery_days": 13,
+      "gps": "Yes",
+      "bt_calling": "Yes",
+      "water": "IP68"
+     },
+     "best_for": "GPS on a budget"
+    },
+    {
+     "id": "realme-watch-5",
+     "name": "realme Watch 5",
+     "brand": "realme",
+     "price": 4499,
+     "specs": {
+      "display_in": 1.97,
+      "display_type": "AMOLED",
+      "battery_days": null,
+      "gps": "Yes",
+      "bt_calling": "Yes",
+      "water": "IP68"
+     },
+     "best_for": "a big screen with GPS and NFC"
+    },
+    {
+     "id": "samsung-galaxy-fit3",
+     "name": "Samsung Galaxy Fit3",
+     "brand": "Samsung",
+     "price": 4999,
+     "specs": {
+      "display_in": 1.6,
+      "display_type": "AMOLED",
+      "battery_days": 13,
+      "gps": "No",
+      "bt_calling": "No",
+      "water": "5ATM"
+     },
+     "best_for": "Samsung phone owners who want a slim band"
+    },
+    {
+     "id": "fire-boltt-ninja-call-pro-plus",
+     "name": "Fire-Boltt Ninja Call Pro Plus",
+     "brand": "Fire-Boltt",
+     "price": 1199,
+     "specs": {
+      "display_in": 1.83,
+      "display_type": "LCD",
+      "battery_days": 5,
+      "gps": "No",
+      "bt_calling": "Yes",
+      "water": "IP67"
+     },
+     "best_for": "the cheapest calling watch from a known brand"
+    },
+    {
+     "id": "fire-boltt-invincible-plus",
+     "name": "Fire-Boltt Invincible Plus",
+     "brand": "Fire-Boltt",
+     "price": 2999,
+     "specs": {
+      "display_in": 1.43,
+      "display_type": "AMOLED",
+      "battery_days": null,
+      "gps": "No",
+      "bt_calling": "Yes",
+      "water": "IP67"
+     },
+     "best_for": "a rugged round-dial style"
+    }
+   ]
+  },
+  {
+   "slug": "smartphones",
+   "name": "Smartphones",
+   "singular": "phone",
+   "tiers": [
+    15000,
+    18000,
+    20000
+   ],
+   "specs": [
+    {
+     "key": "chipset",
+     "label": "Processor",
+     "unit": "",
+     "better": "none",
+     "why": "Decides speed, gaming and how long the phone stays smooth. Dimensity 7300 / Snapdragon 6 Gen 4 class chips are a big step above Dimensity 6100/6300."
+    },
+    {
+     "key": "display",
+     "label": "Display",
+     "unit": "",
+     "better": "none",
+     "why": "AMOLED panels have better contrast and outdoor brightness than LCD."
+    },
+    {
+     "key": "refresh_hz",
+     "label": "Refresh rate",
+     "unit": "Hz",
+     "better": "high",
+     "why": "120Hz makes scrolling and games feel smoother than 90Hz/60Hz."
+    },
+    {
+     "key": "battery_mah",
+     "label": "Battery",
+     "unit": "mAh",
+     "better": "high",
+     "why": "5000mAh+ is a full day for most people. 6000mAh+ easily lasts heavy users."
+    },
+    {
+     "key": "charging_w",
+     "label": "Charging speed",
+     "unit": "W",
+     "better": "high",
+     "why": "Higher wattage means less time plugged in. Check whether the charger is in the box."
+    },
+    {
+     "key": "main_cam_mp",
+     "label": "Main camera",
+     "unit": "MP",
+     "better": "none",
+     "why": "Megapixels matter less than sensor and processing. OIS helps more in low light and video."
+    }
+   ],
+   "usecases": [
+    {
+     "slug": "battery",
+     "title": "for Battery Life",
+     "weights": {
+      "battery_mah": 3,
+      "charging_w": 1,
+      "price": 1
+     }
+    },
+    {
+     "slug": "fast-charging",
+     "title": "with Fastest Charging",
+     "weights": {
+      "charging_w": 3,
+      "price": 1
+     }
+    },
+    {
+     "slug": "amoled-display",
+     "title": "with AMOLED Display",
+     "weights": {
+      "refresh_hz": 1,
+      "battery_mah": 1,
+      "price": 1
+     },
+     "require_text": {
+      "display": "OLED"
+     }
+    }
+   ],
+   "weights": {
+    "refresh_hz": 1,
+    "battery_mah": 1.5,
+    "charging_w": 1,
+    "price": 2
+   },
+   "products": [
+    {
+     "id": "poco-m7-pro-5g",
+     "name": "POCO M7 Pro 5G",
+     "brand": "POCO",
+     "price": 14999,
+     "specs": {
+      "chipset": "MediaTek Dimensity 7025-Ultra",
+      "display": "6.67\" AMOLED",
+      "refresh_hz": 120,
+      "battery_mah": 5110,
+      "charging_w": 45,
+      "main_cam_mp": 50
+     },
+     "best_for": "an AMOLED screen under ₹15,000"
+    },
+    {
+     "id": "infinix-note-50x-5g",
+     "name": "Infinix Note 50X 5G",
+     "brand": "Infinix",
+     "price": 13499,
+     "specs": {
+      "chipset": "MediaTek Dimensity 7300 Ultimate",
+      "display": "6.67\" LCD (HD+)",
+      "refresh_hz": 120,
+      "battery_mah": 5500,
+      "charging_w": 45,
+      "main_cam_mp": 50
+     },
+     "best_for": "gaming performance on a small budget"
+    },
+    {
+     "id": "samsung-galaxy-m15-5g",
+     "name": "Samsung Galaxy M15 5G",
+     "brand": "Samsung",
+     "price": 12999,
+     "specs": {
+      "chipset": "MediaTek Dimensity 6100+",
+      "display": "6.5\" Super AMOLED",
+      "refresh_hz": 90,
+      "battery_mah": 6000,
+      "charging_w": 25,
+      "main_cam_mp": 50
+     },
+     "best_for": "long software support and a big battery"
+    },
+    {
+     "id": "iqoo-z10r",
+     "name": "iQOO Z10R",
+     "brand": "iQOO",
+     "price": 18999,
+     "specs": {
+      "chipset": "MediaTek Dimensity 7400",
+      "display": "6.77\" AMOLED",
+      "refresh_hz": 120,
+      "battery_mah": 5700,
+      "charging_w": 44,
+      "main_cam_mp": 50
+     },
+     "best_for": "the best all-rounder near ₹19,000"
+    },
+    {
+     "id": "vivo-t4x",
+     "name": "vivo T4x 5G",
+     "brand": "vivo",
+     "price": 14999,
+     "specs": {
+      "chipset": "MediaTek Dimensity 7300",
+      "display": "6.72\" LCD",
+      "refresh_hz": 120,
+      "battery_mah": 6500,
+      "charging_w": 44,
+      "main_cam_mp": 50
+     },
+     "best_for": "huge battery life"
+    },
+    {
+     "id": "cmf-phone-2-pro",
+     "name": "CMF Phone 2 Pro",
+     "brand": "CMF",
+     "price": 18999,
+     "specs": {
+      "chipset": "MediaTek Dimensity 7300 Pro",
+      "display": "6.77\" AMOLED",
+      "refresh_hz": 120,
+      "battery_mah": 5000,
+      "charging_w": 33,
+      "main_cam_mp": 50
+     },
+     "best_for": "camera versatility (telephoto) and clean software"
+    },
+    {
+     "id": "realme-p3-5g",
+     "name": "realme P3 5G",
+     "brand": "realme",
+     "price": 15999,
+     "specs": {
+      "chipset": "Qualcomm Snapdragon 6 Gen 4",
+      "display": "6.67\" AMOLED",
+      "refresh_hz": 120,
+      "battery_mah": 6000,
+      "charging_w": 45,
+      "main_cam_mp": 50
+     },
+     "best_for": "a Snapdragon chip with a 6000mAh battery"
+    },
+    {
+     "id": "poco-x7-5g",
+     "name": "POCO X7 5G",
+     "brand": "POCO",
+     "price": 17999,
+     "specs": {
+      "chipset": "MediaTek Dimensity 7300 Ultra",
+      "display": "6.67\" AMOLED",
+      "refresh_hz": 120,
+      "battery_mah": 5500,
+      "charging_w": 45,
+      "main_cam_mp": 50
+     },
+     "best_for": "a premium-looking display"
+    },
+    {
+     "id": "motorola-g85-5g",
+     "name": "Motorola Moto G85 5G",
+     "brand": "Motorola",
+     "price": 16999,
+     "specs": {
+      "chipset": "Qualcomm Snapdragon 6s Gen 3",
+      "display": "6.67\" pOLED",
+      "refresh_hz": 120,
+      "battery_mah": 5000,
+      "charging_w": 33,
+      "main_cam_mp": 50
+     },
+     "best_for": "near-stock Android and a curved display"
+    },
+    {
+     "id": "redmi-note-14-5g",
+     "name": "Redmi Note 14 5G",
+     "brand": "Xiaomi",
+     "price": 16999,
+     "specs": {
+      "chipset": "MediaTek Dimensity 7025-Ultra",
+      "display": "6.67\" AMOLED",
+      "refresh_hz": 120,
+      "battery_mah": 5110,
+      "charging_w": 45,
+      "main_cam_mp": 50
+     },
+     "best_for": "Redmi fans who want a reliable mid-ranger"
+    },
+    {
+     "id": "lava-agni-3",
+     "name": "Lava Agni 3 5G",
+     "brand": "Lava",
+     "price": 19999,
+     "specs": {
+      "chipset": "MediaTek Dimensity 7300X",
+      "display": "6.78\" AMOLED",
+      "refresh_hz": 120,
+      "battery_mah": 5000,
+      "charging_w": 66,
+      "main_cam_mp": 50
+     },
+     "best_for": "an Indian brand with very fast charging"
+    },
+    {
+     "id": "oneplus-nord-ce4-lite",
+     "name": "OnePlus Nord CE4 Lite 5G",
+     "brand": "OnePlus",
+     "price": 16999,
+     "specs": {
+      "chipset": "Qualcomm Snapdragon 695",
+      "display": "6.67\" AMOLED",
+      "refresh_hz": 120,
+      "battery_mah": 5500,
+      "charging_w": 80,
+      "main_cam_mp": 50
+     },
+     "best_for": "80W charging and OxygenOS"
+    }
+   ]
+  },
+  {
+   "slug": "power-banks",
+   "name": "Power Banks",
+   "singular": "power bank",
+   "tiers": [
+    1000,
+    1500,
+    2000,
+    3500
+   ],
+   "specs": [
+    {
+     "key": "capacity_mah",
+     "label": "Capacity",
+     "unit": "mAh",
+     "better": "high",
+     "why": "Usable energy is ~60-65% of the rated mAh, so 20000mAh charges a 5000mAh phone about 2.5 times."
+    },
+    {
+     "key": "max_output_w",
+     "label": "Max output",
+     "unit": "W",
+     "better": "high",
+     "why": "Your phone only charges fast if it supports the same standard (PD/QC). 20W+ is fast for most phones."
+    },
+    {
+     "key": "builtin_cable",
+     "label": "Built-in cable",
+     "unit": "",
+     "better": "yes",
+     "why": "One less cable to forget when travelling."
+    },
+    {
+     "key": "laptop_charging",
+     "label": "Can charge laptops",
+     "unit": "",
+     "better": "yes",
+     "why": "Needs roughly 45W+ USB-C PD. Useful for students and travellers with USB-C laptops."
+    }
+   ],
+   "usecases": [
+    {
+     "slug": "fast-charging",
+     "title": "with Fast Charging",
+     "weights": {
+      "max_output_w": 3,
+      "price": 1
+     }
+    },
+    {
+     "slug": "travel",
+     "title": "for Travel",
+     "weights": {
+      "capacity_mah": 2,
+      "builtin_cable": 1,
+      "price": 1
+     }
+    }
+   ],
+   "weights": {
+    "capacity_mah": 1.5,
+    "max_output_w": 1.5,
+    "builtin_cable": 0.5,
+    "laptop_charging": 0.5,
+    "price": 2
+   },
+   "products": [
+    {
+     "id": "xiaomi-power-bank-4i-20000",
+     "name": "Xiaomi Power Bank 4i 20000mAh 33W",
+     "brand": "Xiaomi",
+     "price": 1999,
+     "specs": {
+      "capacity_mah": 20000,
+      "max_output_w": 33,
+      "builtin_cable": "No",
+      "laptop_charging": "No"
+     },
+     "best_for": "the safest value pick"
+    },
+    {
+     "id": "xiaomi-power-bank-5i-20000-67w",
+     "name": "Xiaomi Power Bank 5i 20000mAh 67W",
+     "brand": "Xiaomi",
+     "price": 3499,
+     "specs": {
+      "capacity_mah": 20000,
+      "max_output_w": 67,
+      "builtin_cable": "Yes",
+      "laptop_charging": "Yes"
+     },
+     "best_for": "charging laptops and phones at top speed"
+    },
+    {
+     "id": "boat-pb401-20000",
+     "name": "boAt EnergyShroom PB401 20000mAh",
+     "brand": "boAt",
+     "price": 1399,
+     "specs": {
+      "capacity_mah": 20000,
+      "max_output_w": 22.5,
+      "builtin_cable": "No",
+      "laptop_charging": "No"
+     },
+     "best_for": "a light 20000mAh pack with many ports"
+    },
+    {
+     "id": "ambrane-stylo-20k",
+     "name": "Ambrane Stylo 20000mAh 20W",
+     "brand": "Ambrane",
+     "price": 1199,
+     "specs": {
+      "capacity_mah": 20000,
+      "max_output_w": 20,
+      "builtin_cable": "No",
+      "laptop_charging": "No"
+     },
+     "best_for": "the cheapest 20000mAh from a known Indian brand"
+    },
+    {
+     "id": "anker-335-20000",
+     "name": "Anker 335 PowerCore 20000mAh 22.5W",
+     "brand": "Anker",
+     "price": 2999,
+     "specs": {
+      "capacity_mah": 20000,
+      "max_output_w": 22.5,
+      "builtin_cable": "No",
+      "laptop_charging": "No"
+     },
+     "best_for": "buyers who value brand reliability"
+    },
+    {
+     "id": "urbn-20000-22-5w",
+     "name": "URBN 20000mAh 22.5W Ultra Compact",
+     "brand": "URBN",
+     "price": 1399,
+     "specs": {
+      "capacity_mah": 20000,
+      "max_output_w": 22.5,
+      "builtin_cable": "No",
+      "laptop_charging": "No"
+     },
+     "best_for": "a compact 20000mAh body"
+    },
+    {
+     "id": "mi-power-bank-3i-20000",
+     "name": "Mi Power Bank 3i 20000mAh 18W",
+     "brand": "Xiaomi",
+     "price": 1699,
+     "specs": {
+      "capacity_mah": 20000,
+      "max_output_w": 18,
+      "builtin_cable": "No",
+      "laptop_charging": "No"
+     },
+     "best_for": "older phones that top out at 18W"
+    },
+    {
+     "id": "anker-nano-10k-30w",
+     "name": "Anker Nano Power Bank 10000mAh 30W",
+     "brand": "Anker",
+     "price": 3499,
+     "specs": {
+      "capacity_mah": 10000,
+      "max_output_w": 30,
+      "builtin_cable": "Yes",
+      "laptop_charging": "No"
+     },
+     "best_for": "a pocketable pack with built-in USB-C"
+    },
+    {
+     "id": "ambrane-10000-20w",
+     "name": "Ambrane 10000mAh 20W Slim",
+     "brand": "Ambrane",
+     "price": 899,
+     "specs": {
+      "capacity_mah": 10000,
+      "max_output_w": 20,
+      "builtin_cable": "No",
+      "laptop_charging": "No"
+     },
+     "best_for": "a daily-carry pack under ₹1,000"
+    },
+    {
+     "id": "amazon-basics-20000-22-5w",
+     "name": "Amazon Basics 20000mAh 22.5W",
+     "brand": "Amazon Basics",
+     "price": 1299,
+     "specs": {
+      "capacity_mah": 20000,
+      "max_output_w": 22.5,
+      "builtin_cable": "No",
+      "laptop_charging": "No"
+     },
+     "best_for": "no-frills value with easy returns"
+    }
+   ]
+  },
+  {
+   "slug": "laptops",
+   "name": "Laptops",
+   "singular": "laptop",
+   "tiers": [
+    35000,
+    40000,
+    50000,
+    55000
+   ],
+   "specs": [
+    {
+     "key": "cpu",
+     "label": "Processor",
+     "unit": "",
+     "better": "none",
+     "why": "H-series Intel chips (e.g. i5-13420H) are faster for coding and light editing. U-series chips run cooler and last longer on battery."
+    },
+    {
+     "key": "ram_gb",
+     "label": "RAM",
+     "unit": "GB",
+     "better": "high",
+     "why": "16GB is the sensible minimum in 2026 for Chrome tabs, coding tools and Office together."
+    },
+    {
+     "key": "storage_gb",
+     "label": "SSD storage",
+     "unit": "GB",
+     "better": "high",
+     "why": "512GB SSD is enough for most students. Avoid HDD-only laptops."
+    },
+    {
+     "key": "display",
+     "label": "Display",
+     "unit": "",
+     "better": "none",
+     "why": "Look for Full HD (1920x1080) at minimum. IPS panels have better viewing angles."
+    },
+    {
+     "key": "weight_kg",
+     "label": "Weight",
+     "unit": "kg",
+     "better": "low",
+     "why": "Under 1.5 kg is comfortable to carry to class every day."
+    }
+   ],
+   "usecases": [
+    {
+     "slug": "coding",
+     "title": "for Coding and Engineering",
+     "weights": {
+      "ram_gb": 2,
+      "storage_gb": 1,
+      "price": 1
+     }
+    },
+    {
+     "slug": "lightweight",
+     "title": "that are Lightweight",
+     "weights": {
+      "weight_kg": 3,
+      "price": 1
+     }
+    }
+   ],
+   "weights": {
+    "ram_gb": 1.5,
+    "storage_gb": 0.5,
+    "weight_kg": 1,
+    "price": 2
+   },
+   "products": [
+    {
+     "id": "lenovo-v14-gen4-i5-13420h",
+     "name": "Lenovo V14 Gen 4 (i5-13420H, 16GB)",
+     "brand": "Lenovo",
+     "price": 47990,
+     "specs": {
+      "cpu": "Intel Core i5-13420H",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "display": "14\" Full HD",
+      "weight_kg": 1.43
+     },
+     "best_for": "engineering students who need H-series power"
+    },
+    {
+     "id": "acer-aspire-lite-al15-41",
+     "name": "Acer Aspire Lite AL15-41 (Ryzen 5 5625U, 16GB)",
+     "brand": "Acer",
+     "price": 34990,
+     "specs": {
+      "cpu": "AMD Ryzen 5 5625U",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "display": "15.6\" Full HD",
+      "weight_kg": 1.59
+     },
+     "best_for": "the cheapest 16GB laptop worth buying"
+    },
+    {
+     "id": "lenovo-ideapad-slim-3-r5-7530u",
+     "name": "Lenovo IdeaPad Slim 3 (Ryzen 5 7530U, 16GB)",
+     "brand": "Lenovo",
+     "price": 46990,
+     "specs": {
+      "cpu": "AMD Ryzen 5 7530U",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "display": "15.6\" Full HD",
+      "weight_kg": 1.62
+     },
+     "best_for": "a balanced all-rounder (check that the variant has 16GB)"
+    },
+    {
+     "id": "hp-15s-i5-1335u",
+     "name": "HP 15s (i5-1335U, 16GB)",
+     "brand": "HP",
+     "price": 48990,
+     "specs": {
+      "cpu": "Intel Core i5-1335U",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "display": "15.6\" Full HD",
+      "weight_kg": 1.69
+     },
+     "best_for": "HP's service network and an Intel chip"
+    },
+    {
+     "id": "asus-vivobook-15-i5-1335u",
+     "name": "ASUS Vivobook 15 (i5-1335U, 16GB)",
+     "brand": "ASUS",
+     "price": 45990,
+     "specs": {
+      "cpu": "Intel Core i5-1335U",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "display": "15.6\" Full HD",
+      "weight_kg": 1.7
+     },
+     "best_for": "office work and study with a full-size keyboard"
+    },
+    {
+     "id": "hp-15-ryzen-7-7730u",
+     "name": "HP 15 (Ryzen 7 7730U, 16GB)",
+     "brand": "HP",
+     "price": 54990,
+     "specs": {
+      "cpu": "AMD Ryzen 7 7730U",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "display": "15.6\" Full HD",
+      "weight_kg": 1.59
+     },
+     "best_for": "running VMs and heavier multitasking"
+    },
+    {
+     "id": "dell-inspiron-3530-i5",
+     "name": "Dell Inspiron 3530 (i5-1334U, 16GB)",
+     "brand": "Dell",
+     "price": 54990,
+     "specs": {
+      "cpu": "Intel Core i5-1334U",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "display": "15.6\" Full HD 120Hz",
+      "weight_kg": 1.62
+     },
+     "best_for": "a 120Hz screen and Dell's onsite warranty"
+    },
+    {
+     "id": "asus-vivobook-go-15-r5-7520u",
+     "name": "ASUS Vivobook Go 15 (Ryzen 5 7520U, 16GB)",
+     "brand": "ASUS",
+     "price": 39990,
+     "specs": {
+      "cpu": "AMD Ryzen 5 7520U",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "display": "15.6\" Full HD",
+      "weight_kg": 1.63
+     },
+     "best_for": "light study and browsing on a budget"
+    },
+    {
+     "id": "lenovo-ideapad-slim-1-r5-7520u",
+     "name": "Lenovo IdeaPad Slim 1 (Ryzen 5 7520U, 8GB)",
+     "brand": "Lenovo",
+     "price": 33990,
+     "specs": {
+      "cpu": "AMD Ryzen 5 7520U",
+      "ram_gb": 8,
+      "storage_gb": 512,
+      "display": "15.6\" Full HD",
+      "weight_kg": 1.58
+     },
+     "best_for": "basic school work (RAM may be soldered, so check)"
+    },
+    {
+     "id": "msi-modern-14-i5-1235u",
+     "name": "MSI Modern 14 (i5-1235U, 16GB)",
+     "brand": "MSI",
+     "price": 40990,
+     "specs": {
+      "cpu": "Intel Core i5-1235U",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "display": "14\" Full HD",
+      "weight_kg": 1.4
+     },
+     "best_for": "the lightest 16GB option here"
+    }
+   ]
+  },
+  {
+   "slug": "bluetooth-speakers",
+   "name": "Bluetooth Speakers",
+   "singular": "speaker",
+   "tiers": [
+    1500,
+    2000,
+    3000,
+    4000
+   ],
+   "specs": [
+    {
+     "key": "output_w",
+     "label": "Output power",
+     "unit": "W",
+     "better": "high",
+     "why": "More watts usually means louder, but driver quality and tuning matter as much."
+    },
+    {
+     "key": "battery_h",
+     "label": "Battery",
+     "unit": "h",
+     "better": "high",
+     "why": "Claimed at medium volume. At full volume expect about half."
+    },
+    {
+     "key": "ip",
+     "label": "Water/dust rating",
+     "unit": "",
+     "better": "none",
+     "why": "IPX7/IP67 survives a drop in the pool. IPX5 is splash-proof."
+    }
+   ],
+   "usecases": [
+    {
+     "slug": "loud",
+     "title": "that are Loudest",
+     "weights": {
+      "output_w": 3,
+      "price": 1
+     }
+    },
+    {
+     "slug": "battery-life",
+     "title": "for Long Battery Life",
+     "weights": {
+      "battery_h": 3,
+      "price": 1
+     }
+    }
+   ],
+   "weights": {
+    "output_w": 1.5,
+    "battery_h": 1.5,
+    "price": 2
+   },
+   "products": [
+    {
+     "id": "tribit-xsound-go",
+     "name": "Tribit XSound Go",
+     "brand": "Tribit",
+     "price": 2846,
+     "specs": {
+      "output_w": 16,
+      "battery_h": 24,
+      "ip": "IPX7"
+     },
+     "best_for": "the best overall balance under ₹3,000"
+    },
+    {
+     "id": "sony-srs-xb100",
+     "name": "Sony SRS-XB100",
+     "brand": "Sony",
+     "price": 3990,
+     "specs": {
+      "output_w": null,
+      "battery_h": 16,
+      "ip": "IP67"
+     },
+     "best_for": "a tough, compact speaker with Sony tuning"
+    },
+    {
+     "id": "boat-stone-350",
+     "name": "boAt Stone 350",
+     "brand": "boAt",
+     "price": 1499,
+     "specs": {
+      "output_w": 10,
+      "battery_h": 12,
+      "ip": "IPX7"
+     },
+     "best_for": "a waterproof speaker under ₹1,500"
+    },
+    {
+     "id": "boat-stone-358-pro",
+     "name": "boAt Stone 358 Pro",
+     "brand": "boAt",
+     "price": 1499,
+     "specs": {
+      "output_w": 14,
+      "battery_h": 12,
+      "ip": "IPX5"
+     },
+     "best_for": "more volume for the same money"
+    },
+    {
+     "id": "portronics-sounddrum-p",
+     "name": "Portronics SoundDrum P",
+     "brand": "Portronics",
+     "price": 1599,
+     "specs": {
+      "output_w": 20,
+      "battery_h": 7,
+      "ip": null
+     },
+     "best_for": "indoor parties where loudness matters most"
+    },
+    {
+     "id": "xiaomi-sound-outdoor-30w",
+     "name": "Xiaomi Sound Outdoor 30W",
+     "brand": "Xiaomi",
+     "price": 3299,
+     "specs": {
+      "output_w": 30,
+      "battery_h": 12,
+      "ip": "IP67"
+     },
+     "best_for": "outdoor use and the loudest here"
+    },
+    {
+     "id": "jbl-go-3",
+     "name": "JBL Go 3",
+     "brand": "JBL",
+     "price": 2999,
+     "specs": {
+      "output_w": 4.2,
+      "battery_h": 5,
+      "ip": "IP67"
+     },
+     "best_for": "the tiniest brand-name speaker"
+    },
+    {
+     "id": "soundcore-select-4-go",
+     "name": "Soundcore Select 4 Go (Anker)",
+     "brand": "Anker",
+     "price": 1999,
+     "specs": {
+      "output_w": 5,
+      "battery_h": 20,
+      "ip": "IP67"
+     },
+     "best_for": "very long battery in a tiny body"
+    },
+    {
+     "id": "mivi-roam-2",
+     "name": "Mivi Roam 2",
+     "brand": "Mivi",
+     "price": 1199,
+     "specs": {
+      "output_w": 5,
+      "battery_h": 24,
+      "ip": "IP67"
+     },
+     "best_for": "made-in-India value with great battery"
+    }
+   ]
+  },
+  {
+   "slug": "air-fryers",
+   "name": "Air Fryers",
+   "singular": "air fryer",
+   "tiers": [
+    3500,
+    5000,
+    6000,
+    7000
+   ],
+   "specs": [
+    {
+     "key": "capacity_l",
+     "label": "Capacity",
+     "unit": "L",
+     "better": "high",
+     "why": "About 4L suits 2-3 people. 5.5-6.5L is better for a family of 4-5."
+    },
+    {
+     "key": "power_w",
+     "label": "Power",
+     "unit": "W",
+     "better": "none",
+     "why": "1400-1700W heats up quickly for 4-6L baskets. Higher wattage also means higher electricity draw."
+    },
+    {
+     "key": "controls",
+     "label": "Controls",
+     "unit": "",
+     "better": "none",
+     "why": "Digital panels have presets. Manual dials are simpler and have fewer parts to fail."
+    }
+   ],
+   "usecases": [
+    {
+     "slug": "family",
+     "title": "for Families",
+     "weights": {
+      "capacity_l": 3,
+      "price": 1
+     }
+    }
+   ],
+   "weights": {
+    "capacity_l": 2,
+    "price": 2
+   },
+   "products": [
+    {
+     "id": "philips-na120-00",
+     "name": "Philips NA120/00 4.2L",
+     "brand": "Philips",
+     "price": 4672,
+     "specs": {
+      "capacity_l": 4.2,
+      "power_w": 1500,
+      "controls": "Manual dial"
+     },
+     "best_for": "a trusted brand for 2-3 people"
+    },
+    {
+     "id": "philips-na130-00",
+     "name": "Philips NA130/00 6.2L",
+     "brand": "Philips",
+     "price": 6499,
+     "specs": {
+      "capacity_l": 6.2,
+      "power_w": 1700,
+      "controls": null
+     },
+     "best_for": "larger families who prefer Philips"
+    },
+    {
+     "id": "inalsa-tasty-fry",
+     "name": "INALSA Tasty Fry 5.5L",
+     "brand": "INALSA",
+     "price": 5199,
+     "specs": {
+      "capacity_l": 5.5,
+      "power_w": 1600,
+      "controls": null
+     },
+     "best_for": "a big basket at a mid price"
+    },
+    {
+     "id": "inalsa-sous-chef-lx",
+     "name": "INALSA Sous Chef LX 6.5L",
+     "brand": "INALSA",
+     "price": 5999,
+     "specs": {
+      "capacity_l": 6.5,
+      "power_w": 1600,
+      "controls": null
+     },
+     "best_for": "the largest basket under ₹6,000"
+    },
+    {
+     "id": "faber-digital-6l",
+     "name": "Faber Digital Air Fryer 6L",
+     "brand": "Faber",
+     "price": 4999,
+     "specs": {
+      "capacity_l": 6,
+      "power_w": 1500,
+      "controls": "Digital"
+     },
+     "best_for": "a digital 6L fryer with a viewing window"
+    },
+    {
+     "id": "pigeon-healthifry-4-2l",
+     "name": "Pigeon Healthifry 4.2L",
+     "brand": "Pigeon",
+     "price": 2930,
+     "specs": {
+      "capacity_l": 4.2,
+      "power_w": 1200,
+      "controls": "Manual dial"
+     },
+     "best_for": "the lowest-cost way to try air frying"
+    },
+    {
+     "id": "havells-prolife-digi",
+     "name": "Havells Prolife Digi 4L",
+     "brand": "Havells",
+     "price": 6499,
+     "specs": {
+      "capacity_l": 4,
+      "power_w": 1230,
+      "controls": "Digital"
+     },
+     "best_for": "Havells service network and digital presets"
+    }
+   ]
+  },
+  {
+   "slug": "mixer-grinders",
+   "name": "Mixer Grinders",
+   "singular": "mixer grinder",
+   "tiers": [
+    2500,
+    4000,
+    6500,
+    10000
+   ],
+   "specs": [
+    {
+     "key": "power_w",
+     "label": "Motor power",
+     "unit": "W",
+     "better": "high",
+     "why": "750W handles daily chutneys and masalas. 900-1000W is better for weekly idli/dosa batter."
+    },
+    {
+     "key": "jars",
+     "label": "Jars",
+     "unit": "",
+     "better": "high",
+     "why": "3 jars cover most kitchens. 4-5 jars add a juicer or food-processor attachment."
+    },
+    {
+     "key": "motor_warranty_yrs",
+     "label": "Motor warranty",
+     "unit": "years",
+     "better": "high",
+     "why": "The motor is the costly part, so a longer warranty signals the brand's confidence."
+    }
+   ],
+   "usecases": [
+    {
+     "slug": "wet-grinding",
+     "title": "for Idli and Dosa Batter",
+     "weights": {
+      "power_w": 3,
+      "price": 1
+     }
+    }
+   ],
+   "weights": {
+    "power_w": 2,
+    "jars": 1,
+    "price": 2
+   },
+   "products": [
+    {
+     "id": "philips-hl7756",
+     "name": "Philips HL7756/01 750W",
+     "brand": "Philips",
+     "price": 3999,
+     "specs": {
+      "power_w": 750,
+      "jars": 3,
+      "motor_warranty_yrs": 5
+     },
+     "best_for": "the best all-rounder for most homes"
+    },
+    {
+     "id": "sujata-dynamix-900w",
+     "name": "Sujata Dynamix 900W",
+     "brand": "Sujata",
+     "price": 6199,
+     "specs": {
+      "power_w": 900,
+      "jars": 3,
+      "motor_warranty_yrs": null
+     },
+     "best_for": "heavy wet grinding every week"
+    },
+    {
+     "id": "bajaj-rex-500w",
+     "name": "Bajaj Rex 500W",
+     "brand": "Bajaj",
+     "price": 1799,
+     "specs": {
+      "power_w": 500,
+      "jars": 3,
+      "motor_warranty_yrs": null
+     },
+     "best_for": "small families on a tight budget"
+    },
+    {
+     "id": "butterfly-smart-750w",
+     "name": "Butterfly Smart 750W (4 jars)",
+     "brand": "Butterfly",
+     "price": 3189,
+     "specs": {
+      "power_w": 750,
+      "jars": 4,
+      "motor_warranty_yrs": null
+     },
+     "best_for": "an extra jar at a low price"
+    },
+    {
+     "id": "preethi-zodiac-mg218",
+     "name": "Preethi Zodiac MG-218 750W",
+     "brand": "Preethi",
+     "price": 9499,
+     "specs": {
+      "power_w": 750,
+      "jars": 5,
+      "motor_warranty_yrs": null
+     },
+     "best_for": "a mixer, juicer and food processor in one"
+    },
+    {
+     "id": "prestige-iris-750w",
+     "name": "Prestige Iris 750W",
+     "brand": "Prestige",
+     "price": 3299,
+     "specs": {
+      "power_w": 750,
+      "jars": 4,
+      "motor_warranty_yrs": null
+     },
+     "best_for": "a juicer jar included at a mid price"
+    }
+   ]
+  },
+  {
+   "slug": "action-cameras",
+   "name": "Action & Vlogging Cameras",
+   "singular": "camera",
+   "tiers": [
+    25000,
+    30000,
+    40000,
+    50000
+   ],
+   "specs": [
+    {
+     "key": "max_video",
+     "label": "Max video",
+     "unit": "",
+     "better": "none",
+     "why": "4K60 is plenty for YouTube. 4K120 lets you make smooth slow-motion."
+    },
+    {
+     "key": "sensor",
+     "label": "Sensor size",
+     "unit": "",
+     "better": "none",
+     "why": "Bigger sensors (1/1.3\" and up) give cleaner low-light footage, which matters for evening vlogs and night rides."
+    },
+    {
+     "key": "waterproof_m",
+     "label": "Waterproof (no case)",
+     "unit": "m",
+     "better": "high",
+     "why": "Depth the camera survives without an extra housing."
+    }
+   ],
+   "usecases": [
+    {
+     "slug": "motovlogging",
+     "title": "for Motovlogging",
+     "weights": {
+      "waterproof_m": 1,
+      "price": 2
+     }
+    }
+   ],
+   "weights": {
+    "waterproof_m": 1,
+    "price": 2
+   },
+   "products": [
+    {
+     "id": "dji-osmo-action-5-pro",
+     "name": "DJI Osmo Action 5 Pro",
+     "brand": "DJI",
+     "price": 35990,
+     "specs": {
+      "max_video": "4K 120fps",
+      "sensor": "1/1.3\"",
+      "waterproof_m": 20
+     },
+     "best_for": "the best low-light action footage"
+    },
+    {
+     "id": "dji-osmo-action-4",
+     "name": "DJI Osmo Action 4",
+     "brand": "DJI",
+     "price": 27990,
+     "specs": {
+      "max_video": "4K 120fps",
+      "sensor": "1/1.3\"",
+      "waterproof_m": 18
+     },
+     "best_for": "near-flagship quality under ₹30,000"
+    },
+    {
+     "id": "gopro-hero-2024",
+     "name": "GoPro HERO (2024)",
+     "brand": "GoPro",
+     "price": 24000,
+     "specs": {
+      "max_video": "4K 30fps",
+      "sensor": null,
+      "waterproof_m": 5
+     },
+     "best_for": "the smallest, lightest GoPro"
+    },
+    {
+     "id": "insta360-go-3",
+     "name": "Insta360 GO 3",
+     "brand": "Insta360",
+     "price": 29999,
+     "specs": {
+      "max_video": "2.7K 30fps",
+      "sensor": null,
+      "waterproof_m": 5
+     },
+     "best_for": "hands-free POV clips with a magnetic mount"
+    },
+    {
+     "id": "insta360-ace-pro-2",
+     "name": "Insta360 Ace Pro 2",
+     "brand": "Insta360",
+     "price": 39999,
+     "specs": {
+      "max_video": "8K 30fps",
+      "sensor": "1/1.3\"",
+      "waterproof_m": 12
+     },
+     "best_for": "the highest resolution and a flip screen"
+    },
+    {
+     "id": "dji-osmo-action-3",
+     "name": "DJI Osmo Action 3",
+     "brand": "DJI",
+     "price": 22990,
+     "specs": {
+      "max_video": "4K 120fps",
+      "sensor": "1/1.7\"",
+      "waterproof_m": 16
+     },
+     "best_for": "a budget DJI action cam"
+    },
+    {
+     "id": "akaso-v50-elite",
+     "name": "AKASO V50 Elite",
+     "brand": "AKASO",
+     "price": 17999,
+     "specs": {
+      "max_video": "4K 60fps",
+      "sensor": null,
+      "waterproof_m": null
+     },
+     "best_for": "beginners testing action video cheaply"
+    },
+    {
+     "id": "dji-osmo-pocket-3",
+     "name": "DJI Osmo Pocket 3",
+     "brand": "DJI",
+     "price": 49990,
+     "specs": {
+      "max_video": "4K 120fps",
+      "sensor": "1\"",
+      "waterproof_m": null
+     },
+     "best_for": "YouTube vlogging with a gimbal and 1-inch sensor"
+    }
+   ]
+  },
+  {
+   "slug": "headphones",
+   "name": "Wireless Headphones",
+   "singular": "headphones",
+   "tiers": [
+    2000,
+    4000,
+    6000,
+    9000
+   ],
+   "specs": [
+    {
+     "key": "anc",
+     "label": "Active noise cancellation",
+     "unit": "",
+     "better": "yes",
+     "why": "ANC removes engine and fan drone, which makes it great for flights, trains and offices."
+    },
+    {
+     "key": "battery_h",
+     "label": "Battery",
+     "unit": "h",
+     "better": "high",
+     "why": "Brand-claimed playtime. ANC-on figures are lower."
+    },
+    {
+     "key": "driver_mm",
+     "label": "Driver size",
+     "unit": "mm",
+     "better": "high",
+     "why": "40mm drivers are typical for full bass on over-ear headphones."
+    }
+   ],
+   "usecases": [
+    {
+     "slug": "noise-cancelling",
+     "title": "with Noise Cancellation",
+     "weights": {
+      "anc": 2,
+      "battery_h": 1,
+      "price": 1
+     },
+     "require": {
+      "anc": 1
+     }
+    },
+    {
+     "slug": "battery-life",
+     "title": "for Long Battery Life",
+     "weights": {
+      "battery_h": 3,
+      "price": 1
+     }
+    }
+   ],
+   "weights": {
+    "anc": 1.5,
+    "battery_h": 1.5,
+    "driver_mm": 0.5,
+    "price": 2
+   },
+   "products": [
+    {
+     "id": "sony-wh-ch520",
+     "name": "Sony WH-CH520",
+     "brand": "Sony",
+     "price": 3990,
+     "specs": {
+      "anc": "No",
+      "battery_h": 50,
+      "driver_mm": 30
+     },
+     "best_for": "a light, comfortable everyday pair"
+    },
+    {
+     "id": "jbl-tune-520bt",
+     "name": "JBL Tune 520BT",
+     "brand": "JBL",
+     "price": 3499,
+     "specs": {
+      "anc": "No",
+      "battery_h": 57,
+      "driver_mm": 33
+     },
+     "best_for": "JBL bass and long battery"
+    },
+    {
+     "id": "jbl-tune-720bt",
+     "name": "JBL Tune 720BT",
+     "brand": "JBL",
+     "price": 4999,
+     "specs": {
+      "anc": "No",
+      "battery_h": 76,
+      "driver_mm": 40
+     },
+     "best_for": "the longest battery here"
+    },
+    {
+     "id": "soundcore-q20i",
+     "name": "Soundcore Life Q20i (Anker)",
+     "brand": "Anker",
+     "price": 3999,
+     "specs": {
+      "anc": "Yes",
+      "battery_h": 40,
+      "driver_mm": 40
+     },
+     "best_for": "the cheapest good ANC headphones"
+    },
+    {
+     "id": "soundcore-life-q30",
+     "name": "Soundcore Life Q30 (Anker)",
+     "brand": "Anker",
+     "price": 5999,
+     "specs": {
+      "anc": "Yes",
+      "battery_h": 40,
+      "driver_mm": 40
+     },
+     "best_for": "strong ANC with app EQ"
+    },
+    {
+     "id": "sony-wh-ch720n",
+     "name": "Sony WH-CH720N",
+     "brand": "Sony",
+     "price": 8990,
+     "specs": {
+      "anc": "Yes",
+      "battery_h": 35,
+      "driver_mm": 30
+     },
+     "best_for": "Sony ANC at a mid-range price"
+    },
+    {
+     "id": "jbl-tune-770nc",
+     "name": "JBL Tune 770NC",
+     "brand": "JBL",
+     "price": 6999,
+     "specs": {
+      "anc": "Yes",
+      "battery_h": 44,
+      "driver_mm": 40
+     },
+     "best_for": "ANC plus JBL bass"
+    },
+    {
+     "id": "boat-rockerz-450",
+     "name": "boAt Rockerz 450",
+     "brand": "boAt",
+     "price": 1499,
+     "specs": {
+      "anc": "No",
+      "battery_h": 15,
+      "driver_mm": 40
+     },
+     "best_for": "the lowest-cost over-ear pair"
+    },
+    {
+     "id": "boat-nirvana-751-anc",
+     "name": "boAt Nirvana 751 ANC",
+     "brand": "boAt",
+     "price": 3999,
+     "specs": {
+      "anc": "Yes",
+      "battery_h": 65,
+      "driver_mm": 40
+     },
+     "best_for": "ANC with very long claimed battery"
+    }
+   ]
+  }
+ ]
+}
