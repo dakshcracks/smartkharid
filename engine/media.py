@@ -60,6 +60,7 @@ def pin(job):
         y += 26
     d.rounded_rectangle((60, H - 200, W - 60, H - 90), 28, fill=acc)
     d.text((W // 2, H - 145), "Full comparison: link in bio", font=F(40, "s"), fill=(17, 17, 17), anchor="mm")
+    im = im.resize((1200, 1800), Image.LANCZOS)  # Google Discover needs images >= 1200px wide for large previews
     im.save(out, quality=82, optimize=True)
 
 def make_pins():

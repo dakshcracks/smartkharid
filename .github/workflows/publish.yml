@@ -33,9 +33,41 @@ jobs:
         with: { path: public }
       - id: deploy
         uses: actions/deploy-pages@v4
+      # --- distribution: each step skips itself when its secrets are missing, and one failure never blocks the others
+      - name: Ping search engines (IndexNow)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        env: { SITE_URL: "${{ vars.SITE_URL || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}", TZ: Asia/Kolkata }
+        run: python engine/traffic.py indexnow
       - name: Post today's articles to Telegram
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python engine/social.py telegram
+      - name: Post to Bluesky
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        env: { BLUESKY_HANDLE: "${{ secrets.BLUESKY_HANDLE }}", BLUESKY_APP_PASSWORD: "${{ secrets.BLUESKY_APP_PASSWORD }}" }
+        run: python engine/traffic.py bluesky
+      - name: Post to Mastodon
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        env: { MASTODON_INSTANCE: "${{ secrets.MASTODON_INSTANCE }}", MASTODON_TOKEN: "${{ secrets.MASTODON_TOKEN }}" }
+        run: python engine/traffic.py mastodon
+      - name: Post to Threads
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        env: { THREADS_TOKEN: "${{ secrets.THREADS_TOKEN }}" }
+        run: python engine/traffic.py threads
+      - name: Publish today's reels to Instagram / Facebook
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        env:
+          SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          TZ: Asia/Kolkata
+        run: python engine/traffic.py reels

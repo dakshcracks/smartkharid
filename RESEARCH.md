@@ -20,3 +20,19 @@ Ten budget categories with heavy Indian search demand and lots of "X vs Y" / "be
 - Cameras: [Cyphon](https://cyphon.in/blogs/guides/best-action-camera-for-motovlogging-india), [360TechGuide](https://360techguide.com/action-cameras/best-action-cameras/)
 
 Sources disagreed on some figures. Where they conflicted or were unclear, the catalog leaves the field empty ("Not listed") instead of guessing.
+
+## Traffic channels (researched Nov 2026)
+
+| Channel | Automated? | Why |
+|---|---|---|
+| IndexNow (Bing, Yandex, Seznam, Naver) | Yes, no account | One POST with a key file hosted on the site. Google doesn't take part. https://www.indexnow.org/en_gb/faq |
+| Google Discover large images | Yes | `max-image-preview:large` plus images ≥1200px wide. Google's case study: +332% clicks. https://developers.google.com/search/case-studies/large-images-case-study |
+| Google Web Stories | Yes | Still shown in Search and Discover. Dropped from image search and the Discover carousel in 2024. https://developers.google.com/search/docs/guides/enable-web-stories , https://searchengineland.com/google-drops-web-stories-from-image-results-google-discover-carousel-view-and-more-437374 |
+| Bluesky | Yes, app password | AT Protocol `createRecord` with an external link-card embed. https://docs.bsky.app/docs/tutorials/creating-a-post |
+| Mastodon | Yes, token | `POST /api/v1/statuses`. https://docs.joinmastodon.org/client/authorized/ |
+| Threads | Yes, 60-day token | Container, then `threads_publish`. Long-lived tokens last 60 days. https://developers.facebook.com/docs/threads/get-started/long-lived-tokens/ |
+| Instagram Reels | Yes, Page token | `media_type=REELS` + public `video_url`. About 100 API posts per 24 h. https://developers.facebook.com/docs/instagram-platform/content-publishing/ |
+| Facebook Page Reels | Yes, Page token | Reels Publishing API (start / upload by `file_url` / finish). https://developers.facebook.com/docs/video-api/guides/reels-publishing |
+| YouTube Shorts | No | Uploads via the API from unaudited projects are locked to private. https://developers.google.com/youtube/v3/docs/videos/insert |
+| X / Twitter | No | Pay-per-use API. Third-party reports put a post with a link at around $0.20. https://docs.x.com/x-api/getting-started/pricing |
+| Reddit / Quora | No, on purpose | Self-promotion rules. Manual, genuine answers only. |

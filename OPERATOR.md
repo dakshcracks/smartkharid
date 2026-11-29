@@ -13,7 +13,8 @@ The business is built. This file lists **the only things you have to do**: a one
 | Animated vertical reels (1080×1920 MP4) with hook, on-screen text, caption, hashtags, voice-over script | **150** | `reels/NNN-*/` + `reels/schedule.csv` (2/day) |
 | Medium drafts with canonical links (1/day) | 43 | `medium/` + `medium/queue.csv` |
 | X / Threads / Facebook post queue | 695 | `social/posts.csv` |
-| Daily build + deploy + Telegram auto-post | – | `.github/workflows/publish.yml` |
+| Google Web Stories (tap-through story for every list page, shown in Google Search / Discover) | 85 | built into `public/stories/` by `engine/traffic.py` |
+| Daily build + deploy + IndexNow ping + auto-posting (Telegram, Bluesky, Mastodon, Threads, Instagram Reels, Facebook Reels) | – | `.github/workflows/publish.yml`, `engine/traffic.py` |
 
 ## One-time setup (do these in order)
 
@@ -46,6 +47,8 @@ Commit and push. (The website itself already detects its URL. This only fixes th
 ### 4. Get found on Google and Bing (10 min). This is the main source of free traffic
 - Google Search Console: add the site URL, verify, then submit `sitemap.xml`.
 - Bing Webmaster Tools: import from Google Search Console.
+- **Already automatic, no account needed:** every morning the workflow pings **IndexNow**, so Bing, Yandex, Seznam and Naver see the day's new pages within minutes. (Google doesn't use IndexNow; it reads `sitemap.xml`.) Bing also feeds DuckDuckGo, Yahoo and ChatGPT search.
+- Every page asks Google for **large image previews** (`max-image-preview:large`), which Google's own case study links to much higher click-through from **Discover**. Each list page also gets a **Web Story** (`/stories/<page>/`), listed in the sitemap. Stories can show up as tap-through cards in Google Search and Discover. Check them in Search Console under **Enhancements → Web Stories**.
 
 ### 5. Pinterest auto-pinning (10 min)
 Create a free **Pinterest Business** account. Go to **Settings → Bulk create Pins → Auto-publish** and add `https://<you>.github.io/smartkharid/rss.xml`. Every new article becomes a pin automatically, using the images in `social/images`.
@@ -56,10 +59,27 @@ Create a free **Pinterest Business** account. Go to **Settings → Bulk create P
 3. In GitHub, go to **Settings → Secrets → Actions** and add `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` (your channel handle, like `@smartkharid`).
 Each morning's 10 new articles are posted to the channel automatically.
 
-### 7. Instagram Reels + YouTube Shorts (one sitting of ~30 min per month)
-- Create an Instagram **professional** account and a YouTube channel (same name). Put your site link in bio.
-- **Instagram/Facebook:** in **Meta Business Suite → Planner**, bulk-upload the reels from `reels/` and paste each `caption.txt`. Schedule them on the dates in `reels/schedule.csv` (2/day). You can schedule up to ~29 days ahead.
-- **YouTube Shorts:** upload the same MP4s in YouTube Studio and schedule them.
+### 7. Instagram + Facebook Reels on autopilot (~30 min, once)
+The workflow publishes the 2 reels due each day (`reels/schedule.csv`) to Instagram and your Facebook Page by itself. The site hosts the MP4s so Meta can fetch them.
+1. Create a **Facebook Page** and an Instagram **professional** account (same name), and link them in Instagram's settings. Put your site link in the Instagram bio.
+2. At https://developers.facebook.com create an app (type **Business**). Add the Instagram and Facebook Login products.
+3. In **Graph API Explorer**, select your app and request these permissions: `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`, `instagram_basic`, `instagram_content_publish`. Then generate a user token.
+4. Exchange it for a **long-lived** token with the Access Token Debugger's "Extend" button. Then call `GET /me/accounts`. The Page `access_token` it returns has no expiry date when it comes from a long-lived user token.
+5. Call `GET /<page-id>?fields=instagram_business_account` to get your Instagram user ID.
+6. In GitHub, go to **Settings → Secrets → Actions** and add `META_PAGE_TOKEN`, `META_PAGE_ID` and `IG_USER_ID`. Leave out `META_PAGE_ID` if you only want Instagram.
+
+If you'd rather not set up an app, the manual route still works: bulk-schedule the reels in **Meta Business Suite → Planner** with each `caption.txt`.
+
+### 8. YouTube Shorts (~20 min a month, manual on purpose)
+Upload the same MP4s in YouTube Studio and schedule them on the dates in `reels/schedule.csv`. This isn't automated because YouTube locks API uploads from new, unaudited apps to **private**, so they'd get no views.
+
+### 9. Bluesky, Mastodon and Threads auto-posting (5 min each, all optional)
+Each one posts the day's top 3 pages (guides and lists first), with a link preview card. Three a day keeps the accounts from looking like spam.
+- **Bluesky:** create an account, then go to **Settings → Privacy and security → App passwords** and create one. Add the secrets `BLUESKY_HANDLE` (e.g. `smartkharid.bsky.social`) and `BLUESKY_APP_PASSWORD`. Never use your main password.
+- **Mastodon:** pick an instance that allows commercial/affiliate posts (read its rules first). Go to **Preferences → Development → New application** with the `write:statuses` scope, and copy the access token. Add the secrets `MASTODON_INSTANCE` (e.g. `mastodon.social`) and `MASTODON_TOKEN`.
+- **Threads:** in the same Meta app, add the **Threads API** use case. Generate a token with `threads_basic` and `threads_content_publish`, then exchange it for a long-lived token (lasts 60 days). Add it as `THREADS_TOKEN`. **Renew it every ~2 months.** If it expires, only the Threads step fails; nothing else is affected.
+
+X (Twitter) isn't automated because its API now charges per post (roughly $0.20 per post containing a link). If you want X, post a few rows from `social/posts.csv` by hand.
 - Reels are silent on purpose. Adding a **trending audio** inside the Instagram app before posting noticeably boosts reach.
 - Want a voice-over? Each reel folder has `script.txt` to record over it.
 
@@ -67,13 +87,21 @@ Each morning's 10 new articles are posted to the channel automatically.
 
 1. **Medium (2 min):** open `medium/queue.csv` and find today's row. Go to https://medium.com/p/import, paste the `canonical_url` and import. Add 1–2 sentences of your own opinion at the top, then publish. Import sets the canonical link to your site automatically, so Google credits your site. Don't put these behind the paywall, since Medium doesn't pay for AI-assisted writing.
 2. **Reply to comments/DMs** on Instagram with your link (comment-to-DM is a strong growth loop).
-3. Optional: post the day's rows from `social/posts.csv` to X/Threads.
+3. **Answer 1–2 questions where buyers ask (5 min):** Quora questions and Reddit threads such as "best earbuds under 2000?" Answer properly in 3–4 lines and link the matching list page only where it genuinely answers the question. Disclose that it's your site. Most subreddits ban self-promotion, so read each subreddit's rules first. Never automate this, because bots get banned and the domain gets blocked.
+4. Optional: post a few rows from `social/posts.csv` to X.
 
 ## Weekly (~15 min)
 
 - Spot-check prices on the top 5 pages, update `price` values in `data/catalog.json` and push. All pages rebuild automatically.
 - Add new products to `data/catalog.json`. **Each new product automatically creates ~10–15 new pages** (comparisons with every rival, a product page and an alternatives page) and they join the daily queue. Ten more products take you past 1,000 pages.
 - Check Search Console for pages getting impressions, and make reels about those topics.
+
+## Other free traffic channels (set up once, no code needed)
+
+- **WhatsApp Channel:** create one and forward the day's top post from your Telegram channel. WhatsApp has no posting API for channels, so it takes 30 seconds a day by hand.
+- **Flipboard:** create a magazine and add your RSS feed (`/rss.xml`). Flipboard can pull new posts in.
+- **Email list:** any "RSS-to-email" newsletter service can email your RSS feed to subscribers every week automatically. Add its signup link to the About page.
+- **Bing Webmaster Tools** and IndexNow (above) also feed AI answer engines such as ChatGPT search and Copilot, which increasingly send "best X under ₹N" traffic.
 
 ## Revenue streams (in the order they'll start paying)
 
@@ -109,3 +137,8 @@ Regenerates pin images for new pages.
 python engine/media.py reels 150
 ```
 Renders reels (skips ones that already exist).
+
+```bash
+python engine/traffic.py bluesky
+```
+Runs one distribution step by hand. The other steps are `indexnow`, `mastodon`, `threads` and `reels`. Each reads its secrets from environment variables and skips itself if they're missing.
