@@ -29,7 +29,7 @@ Controls | Digital | Not listed | Manual dial | Not listed | Not listed | Manual
 
 - No major spec weakness against this group. Check reviews for build and sound/feel
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Faber+Digital+Air+Fryer+6L) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Faber+Digital+Air+Fryer+6L&tag=smartkhari01c-21) Full specs →
 
 ### 2. INALSA Sous Chef LX 6.5L ~₹5,999
 
@@ -44,7 +44,7 @@ Controls | Digital | Not listed | Manual dial | Not listed | Not listed | Manual
 - Pricier than most alternatives (around ₹5,999)
 - The brand doesn't clearly list: Controls
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=INALSA+Sous+Chef+LX+6.5L) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=INALSA+Sous+Chef+LX+6.5L&tag=smartkhari01c-21) Full specs →
 
 ### 3. Pigeon Healthifry 4.2L ~₹2,930
 
@@ -58,7 +58,7 @@ Controls | Digital | Not listed | Manual dial | Not listed | Not listed | Manual
 
 - Capacity: 4.2 L, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Pigeon+Healthifry+4.2L) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Pigeon+Healthifry+4.2L&tag=smartkhari01c-21) Full specs →
 
 ### 4. INALSA Tasty Fry 5.5L ~₹5,199
 
@@ -72,7 +72,7 @@ Controls | Digital | Not listed | Manual dial | Not listed | Not listed | Manual
 
 - The brand doesn't clearly list: Controls
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=INALSA+Tasty+Fry+5.5L) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=INALSA+Tasty+Fry+5.5L&tag=smartkhari01c-21) Full specs →
 
 ### 5. Philips NA130/00 6.2L ~₹6,499
 
@@ -87,7 +87,7 @@ Controls | Digital | Not listed | Manual dial | Not listed | Not listed | Manual
 - Pricier than most alternatives (around ₹6,499)
 - The brand doesn't clearly list: Controls
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Philips+NA130%2F00+6.2L) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Philips+NA130%2F00+6.2L&tag=smartkhari01c-21) Full specs →
 
 ### 6. Philips NA120/00 4.2L ~₹4,672
 
@@ -101,7 +101,7 @@ Controls | Digital | Not listed | Manual dial | Not listed | Not listed | Manual
 
 - Capacity: 4.2 L, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Philips+NA120%2F00+4.2L) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Philips+NA120%2F00+4.2L&tag=smartkhari01c-21) Full specs →
 
 ### 7. Havells Prolife Digi 4L ~₹6,499
 
@@ -116,7 +116,7 @@ Controls | Digital | Not listed | Manual dial | Not listed | Not listed | Manual
 - Capacity: 4 L, weaker than most rivals
 - Pricier than most alternatives (around ₹6,499)
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Havells+Prolife+Digi+4L) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Havells+Prolife+Digi+4L&tag=smartkhari01c-21) Full specs →
 
 ## Head-to-head comparisons
 
@@ -139,4 +139,4 @@ The **Pigeon Healthifry 4.2L** was the most affordable pick at the last check.
 
 ---
 
-*Originally published at [SmartKharid](https://example.github.io/smartkharid/best-air-fryers-under-7000/), where the comparison tables stay updated.*
+*Originally published at [SmartKharid](https://dakshcracks.github.io/smartkharid/best-air-fryers-under-7000/), where the comparison tables stay updated.*

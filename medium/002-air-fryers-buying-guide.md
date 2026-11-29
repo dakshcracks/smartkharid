@@ -49,4 +49,4 @@ Full ranking: best air fryers under ₹6,000.
 
 ---
 
-*Originally published at [SmartKharid](https://example.github.io/smartkharid/air-fryers-buying-guide/), where the comparison tables stay updated.*
+*Originally published at [SmartKharid](https://dakshcracks.github.io/smartkharid/air-fryers-buying-guide/), where the comparison tables stay updated.*

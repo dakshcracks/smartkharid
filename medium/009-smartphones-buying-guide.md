@@ -52,4 +52,4 @@ See the full list: best phones under ₹20,000.
 
 ---
 
-*Originally published at [SmartKharid](https://example.github.io/smartkharid/smartphones-buying-guide/), where the comparison tables stay updated.*
+*Originally published at [SmartKharid](https://dakshcracks.github.io/smartkharid/smartphones-buying-guide/), where the comparison tables stay updated.*

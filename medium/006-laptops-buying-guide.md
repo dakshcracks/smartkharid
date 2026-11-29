@@ -46,4 +46,4 @@ Full ranking: best laptops under ₹50,000.
 
 ---
 
-*Originally published at [SmartKharid](https://example.github.io/smartkharid/laptops-buying-guide/), where the comparison tables stay updated.*
+*Originally published at [SmartKharid](https://dakshcracks.github.io/smartkharid/laptops-buying-guide/), where the comparison tables stay updated.*

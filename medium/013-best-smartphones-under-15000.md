@@ -34,7 +34,7 @@ Main camera | 50 MP | 50 MP | 50 MP | 50 MP
 
 - No major spec weakness against this group. Check reviews for build and sound/feel
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=vivo+T4x+5G) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=vivo+T4x+5G&tag=smartkhari01c-21) Full specs →
 
 ### 2. Infinix Note 50X 5G ~₹13,499
 
@@ -49,7 +49,7 @@ Main camera | 50 MP | 50 MP | 50 MP | 50 MP
 
 - No major spec weakness against this group. Check reviews for build and sound/feel
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Infinix+Note+50X+5G) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Infinix+Note+50X+5G&tag=smartkhari01c-21) Full specs →
 
 ### 3. Samsung Galaxy M15 5G ~₹12,999
 
@@ -64,7 +64,7 @@ Main camera | 50 MP | 50 MP | 50 MP | 50 MP
 - Refresh rate: 90 Hz, weaker than most rivals
 - Charging speed: 25 W, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Samsung+Galaxy+M15+5G) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Samsung+Galaxy+M15+5G&tag=smartkhari01c-21) Full specs →
 
 ### 4. POCO M7 Pro 5G ~₹14,999
 
@@ -79,7 +79,7 @@ Main camera | 50 MP | 50 MP | 50 MP | 50 MP
 
 - Battery: 5,110 mAh, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=POCO+M7+Pro+5G) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=POCO+M7+Pro+5G&tag=smartkhari01c-21) Full specs →
 
 ## Head-to-head comparisons
 
@@ -102,4 +102,4 @@ The **Samsung Galaxy M15 5G** was the most affordable pick at the last check.
 
 ---
 
-*Originally published at [SmartKharid](https://example.github.io/smartkharid/best-smartphones-under-15000/), where the comparison tables stay updated.*
+*Originally published at [SmartKharid](https://dakshcracks.github.io/smartkharid/best-smartphones-under-15000/), where the comparison tables stay updated.*

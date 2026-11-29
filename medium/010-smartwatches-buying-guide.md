@@ -48,4 +48,4 @@ Full ranking: best smartwatches under ₹5,000.
 
 ---
 
-*Originally published at [SmartKharid](https://example.github.io/smartkharid/smartwatches-buying-guide/), where the comparison tables stay updated.*
+*Originally published at [SmartKharid](https://dakshcracks.github.io/smartkharid/smartwatches-buying-guide/), where the comparison tables stay updated.*

@@ -32,7 +32,7 @@ Weight | 1.4 kg | 1.59 kg | 1.63 kg | 1.43 kg | 1.62 kg | 1.58 kg
 
 - SSD storage: 512 GB, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=MSI+Modern+14+%28i5-1235U%2C+16GB%29) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=MSI+Modern+14+%28i5-1235U%2C+16GB%29&tag=smartkhari01c-21) Full specs →
 
 ### 2. Acer Aspire Lite AL15-41 (Ryzen 5 5625U, 16GB) ~₹34,990
 
@@ -47,7 +47,7 @@ Weight | 1.4 kg | 1.59 kg | 1.63 kg | 1.43 kg | 1.62 kg | 1.58 kg
 
 - SSD storage: 512 GB, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Acer+Aspire+Lite+AL15-41+%28Ryzen+5+5625U%2C+16GB%29) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Acer+Aspire+Lite+AL15-41+%28Ryzen+5+5625U%2C+16GB%29&tag=smartkhari01c-21) Full specs →
 
 ### 3. ASUS Vivobook Go 15 (Ryzen 5 7520U, 16GB) ~₹39,990
 
@@ -62,7 +62,7 @@ Weight | 1.4 kg | 1.59 kg | 1.63 kg | 1.43 kg | 1.62 kg | 1.58 kg
 
 - SSD storage: 512 GB, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=ASUS+Vivobook+Go+15+%28Ryzen+5+7520U%2C+16GB%29) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=ASUS+Vivobook+Go+15+%28Ryzen+5+7520U%2C+16GB%29&tag=smartkhari01c-21) Full specs →
 
 ### 4. Lenovo V14 Gen 4 (i5-13420H, 16GB) ~₹47,990
 
@@ -77,7 +77,7 @@ Weight | 1.4 kg | 1.59 kg | 1.63 kg | 1.43 kg | 1.62 kg | 1.58 kg
 
 - SSD storage: 512 GB, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Lenovo+V14+Gen+4+%28i5-13420H%2C+16GB%29) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Lenovo+V14+Gen+4+%28i5-13420H%2C+16GB%29&tag=smartkhari01c-21) Full specs →
 
 ### 5. Lenovo IdeaPad Slim 3 (Ryzen 5 7530U, 16GB) ~₹46,990
 
@@ -91,7 +91,7 @@ Weight | 1.4 kg | 1.59 kg | 1.63 kg | 1.43 kg | 1.62 kg | 1.58 kg
 
 - SSD storage: 512 GB, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Lenovo+IdeaPad+Slim+3+%28Ryzen+5+7530U%2C+16GB%29) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Lenovo+IdeaPad+Slim+3+%28Ryzen+5+7530U%2C+16GB%29&tag=smartkhari01c-21) Full specs →
 
 ### 6. Lenovo IdeaPad Slim 1 (Ryzen 5 7520U, 8GB) ~₹33,990
 
@@ -106,7 +106,7 @@ Weight | 1.4 kg | 1.59 kg | 1.63 kg | 1.43 kg | 1.62 kg | 1.58 kg
 - RAM: 8 GB, weaker than most rivals
 - SSD storage: 512 GB, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Lenovo+IdeaPad+Slim+1+%28Ryzen+5+7520U%2C+8GB%29) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Lenovo+IdeaPad+Slim+1+%28Ryzen+5+7520U%2C+8GB%29&tag=smartkhari01c-21) Full specs →
 
 ### 7. ASUS Vivobook 15 (i5-1335U, 16GB) ~₹45,990
 
@@ -121,7 +121,7 @@ Weight | 1.4 kg | 1.59 kg | 1.63 kg | 1.43 kg | 1.62 kg | 1.58 kg
 - SSD storage: 512 GB, weaker than most rivals
 - Weight: 1.7 kg, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=ASUS+Vivobook+15+%28i5-1335U%2C+16GB%29) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=ASUS+Vivobook+15+%28i5-1335U%2C+16GB%29&tag=smartkhari01c-21) Full specs →
 
 ### 8. HP 15s (i5-1335U, 16GB) ~₹48,990
 
@@ -136,7 +136,7 @@ Weight | 1.4 kg | 1.59 kg | 1.63 kg | 1.43 kg | 1.62 kg | 1.58 kg
 - SSD storage: 512 GB, weaker than most rivals
 - Weight: 1.69 kg, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=HP+15s+%28i5-1335U%2C+16GB%29) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=HP+15s+%28i5-1335U%2C+16GB%29&tag=smartkhari01c-21) Full specs →
 
 ### 9. HP 15 (Ryzen 7 7730U, 16GB) ~₹54,990
 
@@ -151,7 +151,7 @@ Weight | 1.4 kg | 1.59 kg | 1.63 kg | 1.43 kg | 1.62 kg | 1.58 kg
 - SSD storage: 512 GB, weaker than most rivals
 - Pricier than most alternatives (around ₹54,990)
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=HP+15+%28Ryzen+7+7730U%2C+16GB%29) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=HP+15+%28Ryzen+7+7730U%2C+16GB%29&tag=smartkhari01c-21) Full specs →
 
 ### 10. Dell Inspiron 3530 (i5-1334U, 16GB) ~₹54,990
 
@@ -166,7 +166,7 @@ Weight | 1.4 kg | 1.59 kg | 1.63 kg | 1.43 kg | 1.62 kg | 1.58 kg
 - SSD storage: 512 GB, weaker than most rivals
 - Pricier than most alternatives (around ₹54,990)
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Dell+Inspiron+3530+%28i5-1334U%2C+16GB%29) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Dell+Inspiron+3530+%28i5-1334U%2C+16GB%29&tag=smartkhari01c-21) Full specs →
 
 ## Head-to-head comparisons
 
@@ -189,4 +189,4 @@ The **Lenovo IdeaPad Slim 1 (Ryzen 5 7520U, 8GB)** was the most affordable pick 
 
 ---
 
-*Originally published at [SmartKharid](https://example.github.io/smartkharid/best-laptops-under-55000/), where the comparison tables stay updated.*
+*Originally published at [SmartKharid](https://dakshcracks.github.io/smartkharid/best-laptops-under-55000/), where the comparison tables stay updated.*

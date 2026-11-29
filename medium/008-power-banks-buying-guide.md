@@ -52,4 +52,4 @@ Full ranking: best power banks under ₹2,000.
 
 ---
 
-*Originally published at [SmartKharid](https://example.github.io/smartkharid/power-banks-buying-guide/), where the comparison tables stay updated.*
+*Originally published at [SmartKharid](https://dakshcracks.github.io/smartkharid/power-banks-buying-guide/), where the comparison tables stay updated.*

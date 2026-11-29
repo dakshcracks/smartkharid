@@ -29,7 +29,7 @@ Motor warranty | Not listed | Not listed | Not listed | 5 years | Not listed
 
 - The brand doesn't clearly list: Motor warranty
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Butterfly+Smart+750W+%284+jars%29) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Butterfly+Smart+750W+%284+jars%29&tag=smartkhari01c-21) Full specs →
 
 ### 2. Prestige Iris 750W ~₹3,299
 
@@ -43,7 +43,7 @@ Motor warranty | Not listed | Not listed | Not listed | 5 years | Not listed
 
 - The brand doesn't clearly list: Motor warranty
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Prestige+Iris+750W) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Prestige+Iris+750W&tag=smartkhari01c-21) Full specs →
 
 ### 3. Sujata Dynamix 900W ~₹6,199
 
@@ -58,7 +58,7 @@ Motor warranty | Not listed | Not listed | Not listed | 5 years | Not listed
 - Jars: 3, weaker than most rivals
 - The brand doesn't clearly list: Motor warranty
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Sujata+Dynamix+900W) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Sujata+Dynamix+900W&tag=smartkhari01c-21) Full specs →
 
 ### 4. Philips HL7756/01 750W ~₹3,999
 
@@ -73,7 +73,7 @@ Motor warranty | Not listed | Not listed | Not listed | 5 years | Not listed
 - Jars: 3, weaker than most rivals
 - Motor warranty: 5 years, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Philips+HL7756%2F01+750W) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Philips+HL7756%2F01+750W&tag=smartkhari01c-21) Full specs →
 
 ### 5. Bajaj Rex 500W ~₹1,799
 
@@ -89,7 +89,7 @@ Motor warranty | Not listed | Not listed | Not listed | 5 years | Not listed
 - Jars: 3, weaker than most rivals
 - The brand doesn't clearly list: Motor warranty
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Bajaj+Rex+500W) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Bajaj+Rex+500W&tag=smartkhari01c-21) Full specs →
 
 ## Head-to-head comparisons
 
@@ -112,4 +112,4 @@ The **Bajaj Rex 500W** was the most affordable pick at the last check.
 
 ---
 
-*Originally published at [SmartKharid](https://example.github.io/smartkharid/best-mixer-grinders-under-6500/), where the comparison tables stay updated.*
+*Originally published at [SmartKharid](https://dakshcracks.github.io/smartkharid/best-mixer-grinders-under-6500/), where the comparison tables stay updated.*

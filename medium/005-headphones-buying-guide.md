@@ -46,4 +46,4 @@ Full ranking: best headphones under ₹6,000.
 
 ---
 
-*Originally published at [SmartKharid](https://example.github.io/smartkharid/headphones-buying-guide/), where the comparison tables stay updated.*
+*Originally published at [SmartKharid](https://dakshcracks.github.io/smartkharid/headphones-buying-guide/), where the comparison tables stay updated.*

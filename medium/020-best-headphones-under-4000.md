@@ -31,7 +31,7 @@ Driver size | 40 mm | 40 mm | 33 mm | 40 mm | 30 mm
 
 - No major spec weakness against this group. Check reviews for build and sound/feel
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=boAt+Nirvana+751+ANC) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=boAt+Nirvana+751+ANC&tag=smartkhari01c-21) Full specs →
 
 ### 2. Soundcore Life Q20i (Anker) ~₹3,999
 
@@ -46,7 +46,7 @@ Driver size | 40 mm | 40 mm | 33 mm | 40 mm | 30 mm
 
 - No major spec weakness against this group. Check reviews for build and sound/feel
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Soundcore+Life+Q20i+%28Anker%29) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Soundcore+Life+Q20i+%28Anker%29&tag=smartkhari01c-21) Full specs →
 
 ### 3. JBL Tune 520BT ~₹3,499
 
@@ -60,7 +60,7 @@ Driver size | 40 mm | 40 mm | 33 mm | 40 mm | 30 mm
 
 - Active noise cancellation: No, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=JBL+Tune+520BT) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=JBL+Tune+520BT&tag=smartkhari01c-21) Full specs →
 
 ### 4. boAt Rockerz 450 ~₹1,499
 
@@ -76,7 +76,7 @@ Driver size | 40 mm | 40 mm | 33 mm | 40 mm | 30 mm
 - Active noise cancellation: No, weaker than most rivals
 - Battery: 15 h, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=boAt+Rockerz+450) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=boAt+Rockerz+450&tag=smartkhari01c-21) Full specs →
 
 ### 5. Sony WH-CH520 ~₹3,990
 
@@ -91,7 +91,7 @@ Driver size | 40 mm | 40 mm | 33 mm | 40 mm | 30 mm
 - Active noise cancellation: No, weaker than most rivals
 - Driver size: 30 mm, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Sony+WH-CH520) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Sony+WH-CH520&tag=smartkhari01c-21) Full specs →
 
 ## Head-to-head comparisons
 
@@ -114,4 +114,4 @@ The **boAt Rockerz 450** was the most affordable pick at the last check.
 
 ---
 
-*Originally published at [SmartKharid](https://example.github.io/smartkharid/best-headphones-under-4000/), where the comparison tables stay updated.*
+*Originally published at [SmartKharid](https://dakshcracks.github.io/smartkharid/best-headphones-under-4000/), where the comparison tables stay updated.*

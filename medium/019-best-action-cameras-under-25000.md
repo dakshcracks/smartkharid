@@ -29,7 +29,7 @@ Waterproof (no case) | 16 m | Not listed | 5 m
 
 - No major spec weakness against this group. Check reviews for build and sound/feel
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=DJI+Osmo+Action+3) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=DJI+Osmo+Action+3&tag=smartkhari01c-21) Full specs →
 
 ### 2. AKASO V50 Elite ~₹17,999
 
@@ -43,7 +43,7 @@ Waterproof (no case) | 16 m | Not listed | 5 m
 
 - The brand doesn't clearly list: Sensor size, Waterproof (no case)
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=AKASO+V50+Elite) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=AKASO+V50+Elite&tag=smartkhari01c-21) Full specs →
 
 ### 3. GoPro HERO (2024) ~₹24,000
 
@@ -58,7 +58,7 @@ Waterproof (no case) | 16 m | Not listed | 5 m
 - Waterproof (no case): 5 m, weaker than most rivals
 - The brand doesn't clearly list: Sensor size
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=GoPro+HERO+%282024%29) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=GoPro+HERO+%282024%29&tag=smartkhari01c-21) Full specs →
 
 ## Head-to-head comparisons
 
@@ -80,4 +80,4 @@ The **AKASO V50 Elite** was the most affordable pick at the last check.
 
 ---
 
-*Originally published at [SmartKharid](https://example.github.io/smartkharid/best-action-cameras-under-25000/), where the comparison tables stay updated.*
+*Originally published at [SmartKharid](https://dakshcracks.github.io/smartkharid/best-action-cameras-under-25000/), where the comparison tables stay updated.*

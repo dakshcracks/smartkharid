@@ -45,4 +45,4 @@ Full ranking: best Bluetooth speakers under ₹3,000.
 
 ---
 
-*Originally published at [SmartKharid](https://example.github.io/smartkharid/bluetooth-speakers-buying-guide/), where the comparison tables stay updated.*
+*Originally published at [SmartKharid](https://dakshcracks.github.io/smartkharid/bluetooth-speakers-buying-guide/), where the comparison tables stay updated.*

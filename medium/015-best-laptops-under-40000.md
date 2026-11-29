@@ -32,7 +32,7 @@ Weight | 1.59 kg | 1.63 kg | 1.58 kg
 
 - SSD storage: 512 GB, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Acer+Aspire+Lite+AL15-41+%28Ryzen+5+5625U%2C+16GB%29) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Acer+Aspire+Lite+AL15-41+%28Ryzen+5+5625U%2C+16GB%29&tag=smartkhari01c-21) Full specs →
 
 ### 2. ASUS Vivobook Go 15 (Ryzen 5 7520U, 16GB) ~₹39,990
 
@@ -47,7 +47,7 @@ Weight | 1.59 kg | 1.63 kg | 1.58 kg
 
 - SSD storage: 512 GB, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=ASUS+Vivobook+Go+15+%28Ryzen+5+7520U%2C+16GB%29) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=ASUS+Vivobook+Go+15+%28Ryzen+5+7520U%2C+16GB%29&tag=smartkhari01c-21) Full specs →
 
 ### 3. Lenovo IdeaPad Slim 1 (Ryzen 5 7520U, 8GB) ~₹33,990
 
@@ -62,7 +62,7 @@ Weight | 1.59 kg | 1.63 kg | 1.58 kg
 - RAM: 8 GB, weaker than most rivals
 - SSD storage: 512 GB, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Lenovo+IdeaPad+Slim+1+%28Ryzen+5+7520U%2C+8GB%29) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Lenovo+IdeaPad+Slim+1+%28Ryzen+5+7520U%2C+8GB%29&tag=smartkhari01c-21) Full specs →
 
 ## Head-to-head comparisons
 
@@ -84,4 +84,4 @@ The **Lenovo IdeaPad Slim 1 (Ryzen 5 7520U, 8GB)** was the most affordable pick 
 
 ---
 
-*Originally published at [SmartKharid](https://example.github.io/smartkharid/best-laptops-under-40000/), where the comparison tables stay updated.*
+*Originally published at [SmartKharid](https://dakshcracks.github.io/smartkharid/best-laptops-under-40000/), where the comparison tables stay updated.*

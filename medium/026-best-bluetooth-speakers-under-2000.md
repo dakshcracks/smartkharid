@@ -30,7 +30,7 @@ Water/dust rating | IP67 | IPX5 | Not listed | IPX7 | IP67
 
 - Output power: 5 W, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Mivi+Roam+2) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Mivi+Roam+2&tag=smartkhari01c-21) Full specs →
 
 ### 2. boAt Stone 358 Pro ~₹1,499
 
@@ -44,7 +44,7 @@ Water/dust rating | IP67 | IPX5 | Not listed | IPX7 | IP67
 
 - No major spec weakness against this group. Check reviews for build and sound/feel
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=boAt+Stone+358+Pro) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=boAt+Stone+358+Pro&tag=smartkhari01c-21) Full specs →
 
 ### 3. Portronics SoundDrum P ~₹1,599
 
@@ -59,7 +59,7 @@ Water/dust rating | IP67 | IPX5 | Not listed | IPX7 | IP67
 - Battery: 7 h, weaker than most rivals
 - The brand doesn't clearly list: Water/dust rating
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Portronics+SoundDrum+P) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Portronics+SoundDrum+P&tag=smartkhari01c-21) Full specs →
 
 ### 4. boAt Stone 350 ~₹1,499
 
@@ -73,7 +73,7 @@ Water/dust rating | IP67 | IPX5 | Not listed | IPX7 | IP67
 
 - No major spec weakness against this group. Check reviews for build and sound/feel
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=boAt+Stone+350) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=boAt+Stone+350&tag=smartkhari01c-21) Full specs →
 
 ### 5. Soundcore Select 4 Go (Anker) ~₹1,999
 
@@ -88,7 +88,7 @@ Water/dust rating | IP67 | IPX5 | Not listed | IPX7 | IP67
 
 - Output power: 5 W, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Soundcore+Select+4+Go+%28Anker%29) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Soundcore+Select+4+Go+%28Anker%29&tag=smartkhari01c-21) Full specs →
 
 ## Head-to-head comparisons
 
@@ -111,4 +111,4 @@ The **Mivi Roam 2** was the most affordable pick at the last check.
 
 ---
 
-*Originally published at [SmartKharid](https://example.github.io/smartkharid/best-bluetooth-speakers-under-2000/), where the comparison tables stay updated.*
+*Originally published at [SmartKharid](https://dakshcracks.github.io/smartkharid/best-bluetooth-speakers-under-2000/), where the comparison tables stay updated.*

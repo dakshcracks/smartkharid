@@ -50,4 +50,4 @@ Full ranking: best action cameras under ₹30,000.
 
 ---
 
-*Originally published at [SmartKharid](https://example.github.io/smartkharid/action-cameras-buying-guide/), where the comparison tables stay updated.*
+*Originally published at [SmartKharid](https://dakshcracks.github.io/smartkharid/action-cameras-buying-guide/), where the comparison tables stay updated.*

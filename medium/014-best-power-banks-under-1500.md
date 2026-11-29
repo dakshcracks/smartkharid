@@ -33,7 +33,7 @@ Can charge laptops | No | No | No | No | No
 - Built-in cable: No, weaker than most rivals
 - Can charge laptops: No, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Ambrane+Stylo+20000mAh+20W) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Ambrane+Stylo+20000mAh+20W&tag=smartkhari01c-21) Full specs →
 
 ### 2. Amazon Basics 20000mAh 22.5W ~₹1,299
 
@@ -50,7 +50,7 @@ Can charge laptops | No | No | No | No | No
 - Built-in cable: No, weaker than most rivals
 - Can charge laptops: No, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Amazon+Basics+20000mAh+22.5W) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Amazon+Basics+20000mAh+22.5W&tag=smartkhari01c-21) Full specs →
 
 ### 3. boAt EnergyShroom PB401 20000mAh ~₹1,399
 
@@ -67,7 +67,7 @@ Can charge laptops | No | No | No | No | No
 - Built-in cable: No, weaker than most rivals
 - Can charge laptops: No, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=boAt+EnergyShroom+PB401+20000mAh) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=boAt+EnergyShroom+PB401+20000mAh&tag=smartkhari01c-21) Full specs →
 
 ### 4. URBN 20000mAh 22.5W Ultra Compact ~₹1,399
 
@@ -84,7 +84,7 @@ Can charge laptops | No | No | No | No | No
 - Built-in cable: No, weaker than most rivals
 - Can charge laptops: No, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=URBN+20000mAh+22.5W+Ultra+Compact) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=URBN+20000mAh+22.5W+Ultra+Compact&tag=smartkhari01c-21) Full specs →
 
 ### 5. Ambrane 10000mAh 20W Slim ~₹899
 
@@ -101,7 +101,7 @@ Can charge laptops | No | No | No | No | No
 - Built-in cable: No, weaker than most rivals
 - Can charge laptops: No, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Ambrane+10000mAh+20W+Slim) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Ambrane+10000mAh+20W+Slim&tag=smartkhari01c-21) Full specs →
 
 ## Head-to-head comparisons
 
@@ -124,4 +124,4 @@ The **Ambrane 10000mAh 20W Slim** was the most affordable pick at the last check
 
 ---
 
-*Originally published at [SmartKharid](https://example.github.io/smartkharid/best-power-banks-under-1500/), where the comparison tables stay updated.*
+*Originally published at [SmartKharid](https://dakshcracks.github.io/smartkharid/best-power-banks-under-1500/), where the comparison tables stay updated.*

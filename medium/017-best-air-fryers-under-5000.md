@@ -29,7 +29,7 @@ Controls | Digital | Manual dial | Manual dial
 
 - No major spec weakness against this group. Check reviews for build and sound/feel
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Faber+Digital+Air+Fryer+6L) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Faber+Digital+Air+Fryer+6L&tag=smartkhari01c-21) Full specs →
 
 ### 2. Pigeon Healthifry 4.2L ~₹2,930
 
@@ -43,7 +43,7 @@ Controls | Digital | Manual dial | Manual dial
 
 - Capacity: 4.2 L, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Pigeon+Healthifry+4.2L) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Pigeon+Healthifry+4.2L&tag=smartkhari01c-21) Full specs →
 
 ### 3. Philips NA120/00 4.2L ~₹4,672
 
@@ -57,7 +57,7 @@ Controls | Digital | Manual dial | Manual dial
 
 - Capacity: 4.2 L, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Philips+NA120%2F00+4.2L) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Philips+NA120%2F00+4.2L&tag=smartkhari01c-21) Full specs →
 
 ## Head-to-head comparisons
 
@@ -79,4 +79,4 @@ The **Pigeon Healthifry 4.2L** was the most affordable pick at the last check.
 
 ---
 
-*Originally published at [SmartKharid](https://example.github.io/smartkharid/best-air-fryers-under-5000/), where the comparison tables stay updated.*
+*Originally published at [SmartKharid](https://dakshcracks.github.io/smartkharid/best-air-fryers-under-5000/), where the comparison tables stay updated.*

@@ -64,4 +64,4 @@ See our ranked lists for exact picks: best earbuds under ₹2,000 and best earbu
 
 ---
 
-*Originally published at [SmartKharid](https://example.github.io/smartkharid/earbuds-buying-guide/), where the comparison tables stay updated.*
+*Originally published at [SmartKharid](https://dakshcracks.github.io/smartkharid/earbuds-buying-guide/), where the comparison tables stay updated.*

@@ -48,4 +48,4 @@ Full ranking: best mixer grinders under ₹4,000.
 
 ---
 
-*Originally published at [SmartKharid](https://example.github.io/smartkharid/mixer-grinders-buying-guide/), where the comparison tables stay updated.*
+*Originally published at [SmartKharid](https://dakshcracks.github.io/smartkharid/mixer-grinders-buying-guide/), where the comparison tables stay updated.*

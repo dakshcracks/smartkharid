@@ -29,7 +29,7 @@ Waterproof (no case) | 16 m | Not listed | 18 m | 20 m | 5 m | 5 m
 
 - No major spec weakness against this group. Check reviews for build and sound/feel
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=DJI+Osmo+Action+3) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=DJI+Osmo+Action+3&tag=smartkhari01c-21) Full specs →
 
 ### 2. AKASO V50 Elite ~₹17,999
 
@@ -43,7 +43,7 @@ Waterproof (no case) | 16 m | Not listed | 18 m | 20 m | 5 m | 5 m
 
 - The brand doesn't clearly list: Sensor size, Waterproof (no case)
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=AKASO+V50+Elite) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=AKASO+V50+Elite&tag=smartkhari01c-21) Full specs →
 
 ### 3. DJI Osmo Action 4 ~₹27,990
 
@@ -57,7 +57,7 @@ Waterproof (no case) | 16 m | Not listed | 18 m | 20 m | 5 m | 5 m
 
 - No major spec weakness against this group. Check reviews for build and sound/feel
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=DJI+Osmo+Action+4) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=DJI+Osmo+Action+4&tag=smartkhari01c-21) Full specs →
 
 ### 4. DJI Osmo Action 5 Pro ~₹35,990
 
@@ -71,7 +71,7 @@ Waterproof (no case) | 16 m | Not listed | 18 m | 20 m | 5 m | 5 m
 
 - No major spec weakness against this group. Check reviews for build and sound/feel
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=DJI+Osmo+Action+5+Pro) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=DJI+Osmo+Action+5+Pro&tag=smartkhari01c-21) Full specs →
 
 ### 5. GoPro HERO (2024) ~₹24,000
 
@@ -86,7 +86,7 @@ Waterproof (no case) | 16 m | Not listed | 18 m | 20 m | 5 m | 5 m
 - Waterproof (no case): 5 m, weaker than most rivals
 - The brand doesn't clearly list: Sensor size
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=GoPro+HERO+%282024%29) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=GoPro+HERO+%282024%29&tag=smartkhari01c-21) Full specs →
 
 ### 6. Insta360 GO 3 ~₹29,999
 
@@ -101,7 +101,7 @@ Waterproof (no case) | 16 m | Not listed | 18 m | 20 m | 5 m | 5 m
 - Waterproof (no case): 5 m, weaker than most rivals
 - The brand doesn't clearly list: Sensor size
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Insta360+GO+3) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Insta360+GO+3&tag=smartkhari01c-21) Full specs →
 
 ### 7. Insta360 Ace Pro 2 ~₹39,999
 
@@ -115,7 +115,7 @@ Waterproof (no case) | 16 m | Not listed | 18 m | 20 m | 5 m | 5 m
 
 - No major spec weakness against this group. Check reviews for build and sound/feel
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Insta360+Ace+Pro+2) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Insta360+Ace+Pro+2&tag=smartkhari01c-21) Full specs →
 
 ### 8. DJI Osmo Pocket 3 ~₹49,990
 
@@ -130,7 +130,7 @@ Waterproof (no case) | 16 m | Not listed | 18 m | 20 m | 5 m | 5 m
 - Pricier than most alternatives (around ₹49,990)
 - The brand doesn't clearly list: Waterproof (no case)
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=DJI+Osmo+Pocket+3) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=DJI+Osmo+Pocket+3&tag=smartkhari01c-21) Full specs →
 
 ## Head-to-head comparisons
 
@@ -153,4 +153,4 @@ The **AKASO V50 Elite** was the most affordable pick at the last check.
 
 ---
 
-*Originally published at [SmartKharid](https://example.github.io/smartkharid/best-action-cameras-under-50000/), where the comparison tables stay updated.*
+*Originally published at [SmartKharid](https://dakshcracks.github.io/smartkharid/best-action-cameras-under-50000/), where the comparison tables stay updated.*

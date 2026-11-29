@@ -33,7 +33,7 @@ Water resistance | IP55 | IP55 | IPX5 | IP55 | IP54 | IP55
 
 - No major spec weakness against this group. Check reviews for build and sound/feel
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=CMF+by+Nothing+Buds+2) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=CMF+by+Nothing+Buds+2&tag=smartkhari01c-21) Full specs →
 
 ### 2. realme Buds T310 ~₹1,999
 
@@ -49,7 +49,7 @@ Water resistance | IP55 | IP55 | IPX5 | IP55 | IP54 | IP55
 
 - No major spec weakness against this group. Check reviews for build and sound/feel
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=realme+Buds+T310) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=realme+Buds+T310&tag=smartkhari01c-21) Full specs →
 
 ### 3. Boult Z40 ~₹999
 
@@ -64,7 +64,7 @@ Water resistance | IP55 | IP55 | IPX5 | IP55 | IP54 | IP55
 
 - Noise cancellation: No ANC, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Boult+Z40) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Boult+Z40&tag=smartkhari01c-21) Full specs →
 
 ### 4. OnePlus Nord Buds 3 Pro ~₹2,999
 
@@ -80,7 +80,7 @@ Water resistance | IP55 | IP55 | IPX5 | IP55 | IP54 | IP55
 
 - Pricier than most alternatives (around ₹2,999)
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=OnePlus+Nord+Buds+3+Pro) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=OnePlus+Nord+Buds+3+Pro&tag=smartkhari01c-21) Full specs →
 
 ### 5. CMF by Nothing Buds ~₹1,999
 
@@ -95,7 +95,7 @@ Water resistance | IP55 | IP55 | IPX5 | IP55 | IP54 | IP55
 
 - Total battery (with case): 35.5 h, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=CMF+by+Nothing+Buds) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=CMF+by+Nothing+Buds&tag=smartkhari01c-21) Full specs →
 
 ### 6. realme Buds T300 ~₹1,799
 
@@ -109,7 +109,7 @@ Water resistance | IP55 | IP55 | IPX5 | IP55 | IP54 | IP55
 
 - No major spec weakness against this group. Check reviews for build and sound/feel
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=realme+Buds+T300) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=realme+Buds+T300&tag=smartkhari01c-21) Full specs →
 
 ### 7. OnePlus Nord Buds 3 ~₹2,299
 
@@ -124,7 +124,7 @@ Water resistance | IP55 | IP55 | IPX5 | IP55 | IP54 | IP55
 
 - No major spec weakness against this group. Check reviews for build and sound/feel
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=OnePlus+Nord+Buds+3) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=OnePlus+Nord+Buds+3&tag=smartkhari01c-21) Full specs →
 
 ### 8. Redmi Buds 5 ~₹2,499
 
@@ -139,7 +139,7 @@ Water resistance | IP55 | IP55 | IPX5 | IP55 | IP54 | IP55
 
 - No major spec weakness against this group. Check reviews for build and sound/feel
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Redmi+Buds+5) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Redmi+Buds+5&tag=smartkhari01c-21) Full specs →
 
 ### 9. realme Buds Air 6 ~₹3,299
 
@@ -154,7 +154,7 @@ Water resistance | IP55 | IP55 | IPX5 | IP55 | IP54 | IP55
 
 - Pricier than most alternatives (around ₹3,299)
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=realme+Buds+Air+6) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=realme+Buds+Air+6&tag=smartkhari01c-21) Full specs →
 
 ### 10. boAt Airdopes 141 ~₹1,099
 
@@ -170,7 +170,7 @@ Water resistance | IP55 | IP55 | IPX5 | IP55 | IP54 | IP55
 - Driver size: 8 mm, weaker than most rivals
 - Bluetooth: 5.1, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=boAt+Airdopes+141) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=boAt+Airdopes+141&tag=smartkhari01c-21) Full specs →
 
 ## Head-to-head comparisons
 
@@ -193,4 +193,4 @@ The **Boult Z40** was the most affordable pick at the last check.
 
 ---
 
-*Originally published at [SmartKharid](https://example.github.io/smartkharid/best-earbuds-under-3500/), where the comparison tables stay updated.*
+*Originally published at [SmartKharid](https://dakshcracks.github.io/smartkharid/best-earbuds-under-3500/), where the comparison tables stay updated.*

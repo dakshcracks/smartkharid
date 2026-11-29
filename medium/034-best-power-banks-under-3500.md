@@ -33,7 +33,7 @@ Can charge laptops | Yes | No | No | No | No | No
 
 - Pricier than most alternatives (around ₹3,499)
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Xiaomi+Power+Bank+5i+20000mAh+67W) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Xiaomi+Power+Bank+5i+20000mAh+67W&tag=smartkhari01c-21) Full specs →
 
 ### 2. Ambrane Stylo 20000mAh 20W ~₹1,199
 
@@ -50,7 +50,7 @@ Can charge laptops | Yes | No | No | No | No | No
 - Built-in cable: No, weaker than most rivals
 - Can charge laptops: No, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Ambrane+Stylo+20000mAh+20W) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Ambrane+Stylo+20000mAh+20W&tag=smartkhari01c-21) Full specs →
 
 ### 3. Amazon Basics 20000mAh 22.5W ~₹1,299
 
@@ -67,7 +67,7 @@ Can charge laptops | Yes | No | No | No | No | No
 - Built-in cable: No, weaker than most rivals
 - Can charge laptops: No, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Amazon+Basics+20000mAh+22.5W) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Amazon+Basics+20000mAh+22.5W&tag=smartkhari01c-21) Full specs →
 
 ### 4. boAt EnergyShroom PB401 20000mAh ~₹1,399
 
@@ -84,7 +84,7 @@ Can charge laptops | Yes | No | No | No | No | No
 - Built-in cable: No, weaker than most rivals
 - Can charge laptops: No, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=boAt+EnergyShroom+PB401+20000mAh) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=boAt+EnergyShroom+PB401+20000mAh&tag=smartkhari01c-21) Full specs →
 
 ### 5. URBN 20000mAh 22.5W Ultra Compact ~₹1,399
 
@@ -101,7 +101,7 @@ Can charge laptops | Yes | No | No | No | No | No
 - Built-in cable: No, weaker than most rivals
 - Can charge laptops: No, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=URBN+20000mAh+22.5W+Ultra+Compact) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=URBN+20000mAh+22.5W+Ultra+Compact&tag=smartkhari01c-21) Full specs →
 
 ### 6. Xiaomi Power Bank 4i 20000mAh 33W ~₹1,999
 
@@ -116,7 +116,7 @@ Can charge laptops | Yes | No | No | No | No | No
 - Built-in cable: No, weaker than most rivals
 - Can charge laptops: No, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Xiaomi+Power+Bank+4i+20000mAh+33W) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Xiaomi+Power+Bank+4i+20000mAh+33W&tag=smartkhari01c-21) Full specs →
 
 ### 7. Mi Power Bank 3i 20000mAh 18W ~₹1,699
 
@@ -132,7 +132,7 @@ Can charge laptops | Yes | No | No | No | No | No
 - Built-in cable: No, weaker than most rivals
 - Can charge laptops: No, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Mi+Power+Bank+3i+20000mAh+18W) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Mi+Power+Bank+3i+20000mAh+18W&tag=smartkhari01c-21) Full specs →
 
 ### 8. Ambrane 10000mAh 20W Slim ~₹899
 
@@ -149,7 +149,7 @@ Can charge laptops | Yes | No | No | No | No | No
 - Built-in cable: No, weaker than most rivals
 - Can charge laptops: No, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Ambrane+10000mAh+20W+Slim) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Ambrane+10000mAh+20W+Slim&tag=smartkhari01c-21) Full specs →
 
 ### 9. Anker 335 PowerCore 20000mAh 22.5W ~₹2,999
 
@@ -166,7 +166,7 @@ Can charge laptops | Yes | No | No | No | No | No
 - Can charge laptops: No, weaker than most rivals
 - Pricier than most alternatives (around ₹2,999)
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Anker+335+PowerCore+20000mAh+22.5W) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Anker+335+PowerCore+20000mAh+22.5W&tag=smartkhari01c-21) Full specs →
 
 ### 10. Anker Nano Power Bank 10000mAh 30W ~₹3,499
 
@@ -182,7 +182,7 @@ Can charge laptops | Yes | No | No | No | No | No
 - Can charge laptops: No, weaker than most rivals
 - Pricier than most alternatives (around ₹3,499)
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Anker+Nano+Power+Bank+10000mAh+30W) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Anker+Nano+Power+Bank+10000mAh+30W&tag=smartkhari01c-21) Full specs →
 
 ## Head-to-head comparisons
 
@@ -205,4 +205,4 @@ The **Ambrane 10000mAh 20W Slim** was the most affordable pick at the last check
 
 ---
 
-*Originally published at [SmartKharid](https://example.github.io/smartkharid/best-power-banks-under-3500/), where the comparison tables stay updated.*
+*Originally published at [SmartKharid](https://dakshcracks.github.io/smartkharid/best-power-banks-under-3500/), where the comparison tables stay updated.*

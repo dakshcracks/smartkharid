@@ -35,7 +35,7 @@ Water resistance | 5ATM | IP68 | 5ATM | IP67 | IP67
 
 - No major spec weakness against this group. Check reviews for build and sound/feel
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Redmi+Watch+5+Lite) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Redmi+Watch+5+Lite&tag=smartkhari01c-21) Full specs →
 
 ### 2. CMF by Nothing Watch Pro ~₹2,999
 
@@ -51,7 +51,7 @@ Water resistance | 5ATM | IP68 | 5ATM | IP67 | IP67
 
 - No major spec weakness against this group. Check reviews for build and sound/feel
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=CMF+by+Nothing+Watch+Pro) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=CMF+by+Nothing+Watch+Pro&tag=smartkhari01c-21) Full specs →
 
 ### 3. Redmi Watch Move ~₹1,999
 
@@ -67,7 +67,7 @@ Water resistance | 5ATM | IP68 | 5ATM | IP67 | IP67
 
 - Built-in GPS: No, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Redmi+Watch+Move) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Redmi+Watch+Move&tag=smartkhari01c-21) Full specs →
 
 ### 4. Fire-Boltt Ninja Call Pro Plus ~₹1,199
 
@@ -84,7 +84,7 @@ Water resistance | 5ATM | IP68 | 5ATM | IP67 | IP67
 - Battery (typical use): 5 days, weaker than most rivals
 - Built-in GPS: No, weaker than most rivals
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Fire-Boltt+Ninja+Call+Pro+Plus) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Fire-Boltt+Ninja+Call+Pro+Plus&tag=smartkhari01c-21) Full specs →
 
 ### 5. Fire-Boltt Invincible Plus ~₹2,999
 
@@ -100,7 +100,7 @@ Water resistance | 5ATM | IP68 | 5ATM | IP67 | IP67
 - Built-in GPS: No, weaker than most rivals
 - The brand doesn't clearly list: Battery (typical use)
 
-[Check today’s price on Amazon](https://www.amazon.in/s?k=Fire-Boltt+Invincible+Plus) Full specs →
+[Check today’s price on Amazon](https://www.amazon.in/s?k=Fire-Boltt+Invincible+Plus&tag=smartkhari01c-21) Full specs →
 
 ## Head-to-head comparisons
 
@@ -123,4 +123,4 @@ The **Fire-Boltt Ninja Call Pro Plus** was the most affordable pick at the last 
 
 ---
 
-*Originally published at [SmartKharid](https://example.github.io/smartkharid/best-smartwatches-under-4000/), where the comparison tables stay updated.*
+*Originally published at [SmartKharid](https://dakshcracks.github.io/smartkharid/best-smartwatches-under-4000/), where the comparison tables stay updated.*
