@@ -71,14 +71,29 @@ a:hover{color:var(--red)}
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .wrap{max-width:var(--w);margin:0 auto;padding:0 16px}
 /* masthead */
-.mast{border-bottom:2px solid var(--rule)}
+.mast{border-top:4px solid var(--red);border-bottom:2px solid var(--rule)}
 .mast .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 16px;min-height:56px;padding-top:8px;padding-bottom:8px}
 .wm{font:900 clamp(16px,4.8vw,19px)/1 var(--f);letter-spacing:.06em;text-decoration:none;color:var(--ink)}
 .wm b{color:var(--red);font-weight:900}
 .mast nav{display:flex;gap:16px}.mast nav a{font-weight:600;font-size:15px;text-decoration:none}
 /* opener: the construction grid, the figure, the title */
 .opener{background-color:var(--ground);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:var(--g) var(--g);background-position:calc(max(0px,(100vw - var(--w)) / 2) + 16px) 0;border-bottom:2px solid var(--rule)}
-.opener .wrap{padding-top:24px;padding-bottom:24px}
+.opener .wrap{padding-top:24px;padding-bottom:24px;position:relative}
+.opener{overflow:hidden}.opener .wrap>*:not(.shapes){position:relative;z-index:1}
+/* opener geometry: phone = a corner emblem beside the breadcrumb; desktop = a full composition right of the figure */
+.shapes{position:absolute;top:0;right:0;width:104px;height:60px;pointer-events:none}
+.shapes i{position:absolute;display:block}
+.s1{width:60px;height:60px;right:0;top:0;border-radius:0 0 0 100%;background:var(--red)}
+.s2{width:30px;height:30px;right:68px;top:14px;border-radius:50%;border:2px solid var(--ink)}
+.s3,.s4{display:none}
+@media(max-width:899px){.opener.home .s2{display:none}.opener.home .s1{width:40px;height:40px}}
+@media(min-width:900px){
+.shapes{top:24px;right:16px;bottom:24px;width:320px;height:auto}
+.s1{width:auto;height:min(224px,100%);aspect-ratio:1;border-radius:50%}
+.s2{width:148px;height:148px;right:164px;top:6px}
+.s3{display:block;width:188px;height:94px;right:112px;bottom:0;border-radius:94px 94px 0 0;background:var(--ink)}
+.s4{display:block;width:26px;height:26px;right:0;bottom:0;background:var(--red)}
+.opener.home .budgets{max-width:calc(100% - 340px);font-size:48px}}
 .crumb{font-size:14px;line-height:24px;font-weight:600;margin:0 0 12px;color:var(--mut)}.crumb a{color:var(--mut);text-decoration:none}.crumb a:hover{color:var(--red)}
 .fig{display:block;font:900 clamp(64px,23vw,168px)/.86 var(--f);letter-spacing:-.04em;color:var(--red);margin:0 0 12px;white-space:nowrap}
 .fig.long{font-size:clamp(44px,13vw,104px);white-space:normal;line-height:.9}
@@ -90,34 +105,46 @@ h1{font:900 clamp(27px,6.4vw,46px)/1.08 var(--f);letter-spacing:-.02em;margin:0;
 /* reading column */
 main .col{padding-top:8px;padding-bottom:40px}
 .col>p,.col>ul,.col>ol,.col li,.say p{max-width:68ch}
-h2{font:900 clamp(23px,4.6vw,30px)/1.15 var(--f);letter-spacing:-.015em;margin:44px 0 12px;padding-top:12px;border-top:2px solid var(--rule)}
+h2{font:900 clamp(23px,4.6vw,30px)/1.15 var(--f);letter-spacing:-.015em;margin:44px 0 12px;padding-top:12px;border-top:2px solid var(--rule);position:relative}
+h2::before{content:"";position:absolute;left:0;top:-7px;width:12px;height:12px;border-radius:50%;background:var(--red)}
 h3{font:800 20px/1.25 var(--f);margin:28px 0 6px}
 ul{padding-left:20px}li{margin:4px 0}li::marker{color:var(--red)}
 /* #1 verdict slab */
-.verdict{display:grid;grid-template-columns:auto 1fr;gap:0 18px;background:var(--slab);color:var(--slab-ink);padding:18px 18px 20px;margin:20px 0 8px}
-.v-rank{font:900 clamp(64px,18vw,112px)/.8 var(--f);color:var(--slab-red);letter-spacing:-.04em}
-.v-name{font:900 clamp(22px,5vw,30px)/1.12 var(--f);margin:0;padding:0;border:0;color:var(--slab-ink)}
+.verdict{display:grid;grid-template-columns:auto 1fr;gap:0 22px;background:var(--slab);color:var(--slab-ink);padding:22px 22px 24px;margin:20px 0 8px;position:relative;overflow:hidden;
+outline:1px solid color-mix(in srgb,var(--slab-ink) 20%,transparent);outline-offset:-9px;box-shadow:0 24px 48px -26px rgba(11,11,13,.6)}
+.verdict::after{content:"";position:absolute;width:260px;height:260px;right:-110px;bottom:-140px;border-radius:50%;border:2px solid color-mix(in srgb,var(--slab-red) 70%,transparent);pointer-events:none}
+.verdict>*{position:relative;z-index:1}
+.v-rank{display:grid;place-items:center;width:1.5em;height:1.5em;border-radius:50%;background:var(--slab-red);color:#fff;font:900 clamp(34px,8vw,62px)/1 var(--f);letter-spacing:-.03em}
+.v-name{font:900 clamp(22px,5vw,30px)/1.12 var(--f);margin:0;padding:0;border:0;color:var(--slab-ink)}.v-name::before{display:none}
 .v-price{font:900 24px/1 var(--f);margin:8px 0 0}.v-price span{font:600 12px var(--f);color:var(--slab-mut);margin-left:6px;letter-spacing:.04em}
 .v-why{font-size:15.5px;line-height:1.5;color:var(--slab-mut);margin:10px 0 0}
-.verdict .buy{margin-top:14px}@media(max-width:620px){.verdict{grid-template-columns:1fr;gap:6px}.verdict .buy{display:flex;width:100%;margin-right:0}}
+.verdict .buy{margin-top:16px}@media(max-width:620px){.verdict{grid-template-columns:1fr;padding:20px 18px}.verdict .v-rank{position:absolute;top:18px;right:18px;font-size:24px}.v-name{padding-right:52px}.verdict .buy{display:flex;width:100%;margin-right:0}}
 /* buttons */
-.buy{display:inline-flex;align-items:center;justify-content:space-between;gap:14px;background:var(--btn);color:#fff;font:800 16px/1 var(--f);padding:14px 16px;text-decoration:none;min-height:48px;margin:6px 8px 6px 0;transition:background .15s ease-out}
-.buy:hover{background:var(--btn-h);color:#fff}.buy svg{flex:none}
+.buy{display:inline-flex;align-items:center;justify-content:space-between;gap:16px;background:var(--btn);color:#fff;font:800 16px/1 var(--f);letter-spacing:.01em;padding:9px 9px 9px 18px;text-decoration:none;min-height:50px;margin:6px 8px 6px 0;transition:background .15s ease-out}
+.buy:hover{background:var(--btn-h);color:#fff}
+.buy svg{flex:none;width:32px;height:32px;padding:7px;border-radius:50%;background:#fff;color:var(--btn);transition:transform .2s cubic-bezier(.16,1,.3,1)}
+.buy:hover svg{transform:translateX(3px)}
 .ctas{display:flex;flex-wrap:wrap}
 .ranks{list-style:none;padding:0;margin:0 0 8px;max-width:none!important}.ranks li{max-width:none!important;margin:0;border-bottom:1px solid var(--hair)}
-.ranks a{display:grid;grid-template-columns:2.2ch 1fr auto;gap:12px;align-items:baseline;padding:10px 0;text-decoration:none}
-.r-n{font:900 22px/1 var(--f);color:var(--red)}.r-name{font-weight:600}.r-p{font-weight:900;white-space:nowrap}
+.ranks a{display:grid;grid-template-columns:34px 1fr auto;gap:14px;align-items:center;padding:10px 0;text-decoration:none}
+.r-n{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:2px solid var(--red);font:900 16px/1 var(--f);color:var(--red)}.r-name{font-weight:600}.r-p{font-weight:900;white-space:nowrap}
+.ranks a:hover .r-n{background:var(--btn);border-color:var(--btn);color:#fff}
 .budgets{list-style:none;padding:0;margin:0 0 12px;display:grid;font-size:clamp(34px,9vw,56px);grid-template-columns:repeat(auto-fill,minmax(4.4em,1fr));gap:0 24px}
 .budgets li{margin:0;line-height:1}.budgets a{display:block;text-decoration:none;padding:6px 0 12px}
 .budgets .b-fig{display:block;font:900 1em/1 var(--f);letter-spacing:-.03em;color:var(--red)}
-.budgets .b-cat{display:inline-block;font-weight:600;font-size:15px;line-height:24px;margin-top:4px;background:var(--ground);padding-right:6px}
+.budgets .b-cat{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;line-height:24px;margin-top:6px;background:var(--ground);padding-right:6px}
+.budgets .b-cat::before{content:"";flex:none;width:12px;height:12px;border-radius:50%;background:var(--red)}
+.budgets li:nth-child(4n+2) .b-cat::before{background:var(--ink);height:6px;border-radius:12px 12px 0 0;margin-top:6px}
+.budgets li:nth-child(4n+3) .b-cat::before{border-radius:0}
+.budgets li:nth-child(4n+4) .b-cat::before{background:none;border:2px solid var(--ink)}
 .budgets a:hover .b-cat{color:var(--red)}
 /* vs quick verdict */
 .say{border-top:6px solid var(--red);padding:14px 0 2px;margin:20px 0 0}.say p{margin:0 0 10px}
 /* ranked picks */
 .pick{border-top:2px solid var(--rule);padding:14px 0 18px;margin:0}
 .pk-head{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:baseline}
-.pk-n{font:900 44px/.8 var(--f);color:var(--red);letter-spacing:-.04em;min-width:1.1ch}
+.pk-head{align-items:center}.pk-n{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:2px solid var(--red);font:900 22px/1 var(--f);color:var(--red);letter-spacing:-.02em}
+.pick:first-of-type .pk-n{background:var(--btn);border-color:var(--btn);color:#fff}
 .pk-head h3{margin:0}.price{font:900 19px var(--f);white-space:nowrap}
 .pc{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}.pc b{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-top:10px}
 .pc ul{margin:4px 0 0}
@@ -144,8 +171,19 @@ details[open] summary::after{-webkit-mask-image:var(--minus);mask-image:var(--mi
 .cat-n{color:var(--red);margin-right:10px}
 .note{font-size:13.5px;color:var(--mut);margin-top:36px;max-width:68ch}
 /* footer */
-footer{background:var(--slab);color:var(--slab-mut);font-size:14px}
-footer .wrap{padding-top:22px;padding-bottom:40px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline}
+footer{background:var(--slab);color:var(--slab-mut);font-size:14px;position:relative;overflow:hidden}
+footer::before{content:"";position:absolute;right:-56px;bottom:-96px;width:180px;height:180px;border-radius:50%;background:var(--slab-red)}
+footer::after{content:"";position:absolute;right:96px;bottom:-44px;width:88px;height:88px;border-radius:50%;border:2px solid color-mix(in srgb,var(--slab-ink) 35%,transparent)}
+footer .wrap{padding-top:26px;padding-bottom:64px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;position:relative;z-index:1}
+/* link-in-bio */
+.rl{list-style:none;padding:0;margin:18px 0 8px;max-width:none!important}
+.rl li{margin:0;border-top:1px solid var(--hair);max-width:none!important}.rl li:last-child{border-bottom:1px solid var(--hair)}
+.rl a{display:grid;grid-template-columns:60px 1fr 34px;gap:16px;align-items:center;padding:14px 0;text-decoration:none}
+.rl-n{display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:var(--btn);color:#fff;font:900 26px/1 var(--f);letter-spacing:-.02em}
+.rl li:nth-child(even) .rl-n{background:var(--ink);color:var(--ground)}
+.rl-t{display:flex;flex-direction:column;gap:2px;font-weight:600;font-size:15px;line-height:1.35;color:var(--mut)}.rl-t b{font:900 20px/1.2 var(--f);color:var(--ink)}
+.rl a::after{content:"";width:34px;height:34px;border-radius:50%;border:2px solid var(--red);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M3 9h11M10 4.5 14.5 9 10 13.5' fill='none' stroke='%23e4002b' stroke-width='2.4'/%3E%3C/svg%3E") center/16px no-repeat;transition:transform .2s cubic-bezier(.16,1,.3,1)}
+.rl a:hover .rl-t b{color:var(--red)}.rl a:hover::after{transform:translateX(3px)}
 footer a{color:var(--slab-ink)}footer .wm{color:var(--slab-ink);margin-right:auto}footer .wm b{color:var(--slab-red)}
 """
 
@@ -175,7 +213,7 @@ def layout(cfg, title, desc, body, url, depth, image=None, date=None, crumbs="",
 <meta name="twitter:card" content="summary_large_image"><link rel="alternate" type="application/rss+xml" href="{root}rss.xml">
 <link rel="preload" href="{root}fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="{root}fonts/archivo-latin-ext.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{root}style.css"></head><body>
 <header class="mast"><div class="wrap"><a class="wm" href="{root}">{wm.upper().replace("<B>", "<b>").replace("</B>", "</b>")}</a><nav><a href="{root}categories/">Categories</a><a href="{root}about/">About</a></nav></div></header>
-<main><section class="opener"><div class="wrap">{crumbs}{figh}{board}<h1>{e(h1 or title)}</h1>
+<main><section class="opener{" home" if board else ""}"><div class="wrap"><div class="shapes" aria-hidden="true"><i class="s1"></i><i class="s2"></i><i class="s3"></i><i class="s4"></i></div>{crumbs}{figh}{board}<h1>{e(h1 or title)}</h1>
 {f'<p class=meta>Updated {e(dt.date.fromisoformat(date).strftime("%d %b %Y").lstrip("0"))} · Specs checked {e(cfg["month_label"])}</p>' if date else (f'<p class=meta>{e(meta)}</p>' if meta else '')}<p class="disc">We may earn a commission when you buy through our links, at no extra cost to you. Rankings never change for it. <a href="{root}disclosure/">How we compare</a></p></div></section>
 <div class="wrap col">{body}
 <p class="note">*Prices are approximate street prices from our last check and change often. Specs are as listed by the brand. Always confirm on the product page before buying.</p></div></main>
@@ -233,6 +271,18 @@ def build(include_all=False):
     for slug, (t, b) in STATIC.items():
         d = OUT / slug; d.mkdir()
         (d / "index.html").write_text(layout(cfg, t, t, b, f"{cfg['site_url']}/{slug}/", 1), encoding="utf-8")
+    # link-in-bio page: one row per reel, newest first, pointing at the first of its pages that is live
+    rl_file = ROOT / "data/reel_links.json"
+    if rl_file.exists():
+        by_slug = {p["slug"]: p for p in live}; rows = []
+        for r in sorted(json.loads(rl_file.read_text(encoding="utf-8")), key=lambda r: -r["n"]):
+            p = next((by_slug[s] for s in r["pages"] if s in by_slug), None)
+            if p: rows.append(f'<li><a href="../{p["slug"]}/"><span class=rl-n>{r["n"]}</span><span class=rl-t><b>{e(r["name"])}</b>{e(p["title"])}</span></a></li>')
+        d = OUT / "links"; d.mkdir()
+        body = ('<p>Saw a reel? Tap its number. Each list ranks the products on official specs and price, and links to the live Amazon price.</p>'
+                f'<ul class=rl aria-label="Reels, newest first">{"".join(rows)}</ul>')
+        (d / "index.html").write_text(layout(cfg, "Links from our reels", "Every product list from SmartKharid reels, by reel number.", body, f"{cfg['site_url']}/links/", 1,
+            fig="Reels", h1="Tap your reel's number.", crumbs='<p class=crumb><a href="../">Home</a></p>'), encoding="utf-8")
     # categories hub
     hub = []
     for c in cats:

@@ -5,3 +5,5 @@ __pycache__/
 .impeccable/tmp/
 .impeccable/mocks/
 .impeccable/questions/
+
+.env

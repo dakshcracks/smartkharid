@@ -67,6 +67,7 @@ typography:
     letterSpacing: "0.06em"
 rounded:
   none: "0px"
+  disc: "50%"
 spacing:
   xxs: "4px"
   xs: "8px"
@@ -121,7 +122,7 @@ components:
 
 Every page is a type specimen pinned to a construction grid, in the line of Crouwel's grid-built posters. The defining number of the page (the budget, the price, "VS") is set huge in red on a visible 24px grid, the title sits under it, and the #1 verdict follows directly in a solid black slab. The reader sees their budget, the pick, its price and the reason inside one phone screen, then finds every spec ruled into tables below.
 
-The system is flat, square and typographic. There are no photographs, no shadows, no rounded corners and no card borders: structure comes from 2px black rules, 1px hairlines, one red, and one heavy grotesque at two extremes of weight. Density is that of a printed price list: tight vertical rhythm, tabular figures everywhere, reading lines capped at 68ch. The world refuses the review-site template of rounded white cards, star badges and blue pill buttons.
+The system is square and typographic, set against a Crouwel-style geometry of perfect circles: red discs, ink half-discs, 2px rings and one red square. Rectangles stay square; circles are the only curves and they are always whole geometric figures, never rounded corners. Structure still comes from 2px black rules, 1px hairlines, one red, and one heavy grotesque at two extremes of weight. Density is that of a printed price list: tight vertical rhythm, tabular figures everywhere, reading lines capped at 68ch. The world refuses the review-site template of rounded white cards, star badges and blue pill buttons.
 
 Dark mode follows the OS setting. The ground goes near-black, the grid dims to a blue-black, and the #1 slab inverts to a light panel so it still reads as the one solid block on the page.
 
@@ -190,14 +191,22 @@ Responsive changes are few and explicit. At 620px and below the verdict slab dro
 
 ## Elevation & Depth
 
-There is no elevation. No shadows exist anywhere in the system. Depth is replaced by contrast of mass: the one solid ink slab (the #1 verdict) and the ink footer are the only filled surfaces, and they read as heavier, not higher. Hierarchy otherwise comes from rule weight (2px ink for structure, 1px hairline for rows, 6px red for a VS quick-verdict top rule).
+There is one elevation: the #1 verdict slab carries a soft drop shadow (0 24px 48px -26px, ink at 60%) and a 1px inner hairline frame inset 9px, like a certificate. Nothing else casts a shadow. Elsewhere depth is replaced by contrast of mass: the one solid ink slab (the #1 verdict) and the ink footer are the only filled surfaces, and they read as heavier, not higher. Hierarchy otherwise comes from rule weight (2px ink for structure, 1px hairline for rows, 6px red for a VS quick-verdict top rule).
 
 ### Named Rules
-**The Flat Sheet Rule.** Nothing floats. No box-shadow, no blur, no layered cards; if something needs emphasis it gets ink mass or a heavier rule.
+**The One Lifted Slab Rule.** Only the #1 verdict slab floats. No other box-shadow, no blur, no layered cards; anything else that needs emphasis gets ink mass, a heavier rule, or a red disc.
 
 ## Shapes
 
-Square corners everywhere (`rounded.none`). Containers are not outlined; they are opened and closed by horizontal rules. The only drawn shapes are small and geometric: the red square winner mark (0.62em) in table cells, the plus/minus FAQ toggle and the right arrow on index rows and buttons, all drawn as 2.4-stroke SVG masks tinted red.
+Rectangles keep square corners (`rounded.none`); circles (`rounded.disc`) are whole figures. Containers are not outlined; they are opened and closed by horizontal rules.
+
+- **Opener composition:** on desktop (900px+) a 224px red disc, a 148px 2px ink ring overlapping it, a 188x94 ink half-disc and a 26px red square sit right of the figure. On phones it shrinks to a corner emblem: a 60px red quarter-disc in the top-right corner and a 30px ring beside the breadcrumb (home page: a 40px quarter-disc only, so the budget board stays clear).
+- **Rank marks:** the #1 rank is a solid red disc seal with a white numeral (top-right corner of the slab on phones); other ranks sit in 2px red rings (34px in the rank list, 48px on picks; pick #1 filled). Filled discs with white text use the button red for contrast.
+- **Section heads:** every H2 rule starts with a 12px red dot.
+- **Budget board:** each category label is led by a 12px marker cycling red disc, ink half-disc, red square, ink ring.
+- **Buttons and links-in-bio rows:** the arrow sits in a white 32px disc on the red button; reel numbers on /links/ are 60px discs alternating red and ink.
+- **Slab and footer:** a 2px red ring arcs out of the slab's bottom-right corner; the footer carries a red disc and a ring in its bottom-right corner.
+- **Small marks:** the red square winner mark (0.62em) in table cells, the plus/minus FAQ toggle and the right arrow on index rows, drawn as 2.4-stroke SVG masks tinted red.
 
 ## Components
 
@@ -230,7 +239,7 @@ The home opener replaces the single figure with a grid of red budget figures, ea
 Details rows on hairline dividers; 800-weight question with a red plus that becomes a minus when open; answer capped at 68ch.
 
 ### Navigation
-Masthead: wordmark left (900, 0.06em tracking, "Kharid" in red), Categories and About right at 600/15px, no underlines. Wraps on narrow screens. Footer is an ink slab with the wordmark in ground color and links in ground color.
+Masthead: a 4px red line across the very top, then wordmark left (900, 0.06em tracking, "Kharid" in red), Categories and About right at 600/15px, no underlines. Wraps on narrow screens. Footer is an ink slab with the wordmark in ground color and links in ground color.
 
 ## Do's and Don'ts
 
@@ -240,10 +249,10 @@ Masthead: wordmark left (900, 0.06em tracking, "Kharid" in red), Categories and 
 - **Do** divide content with rules: 2px ink for structure, 1px hairline for rows.
 - **Do** mark table winners with the red square and 900 weight.
 - **Do** keep tabular lining figures on and label prices approximate with a "~".
-- **Do** keep every corner square and every button rectangular and red.
+- **Do** keep every rectangle square-cornered and every button rectangular and red, and draw shapes only from the disc, half-disc, ring and square set.
 
 ### Don't:
-- **Don't** use rounded corners, card borders, drop shadows or stacked white cards.
+- **Don't** round the corners of rectangles, outline cards, or add shadows to anything but the #1 slab; curves come only as whole circles and half-circles.
 - **Don't** add star ratings, badges or rating meters; the system shows numbers, not scores.
 - **Don't** introduce a second accent color or tint backgrounds to mark winners.
 - **Don't** let Construction Blue leave the opener grid.
