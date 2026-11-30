@@ -175,6 +175,7 @@ footer{background:var(--slab);color:var(--slab-mut);font-size:14px;position:rela
 footer::before{content:"";position:absolute;right:-56px;bottom:-96px;width:180px;height:180px;border-radius:50%;background:var(--slab-red)}
 footer::after{content:"";position:absolute;right:96px;bottom:-44px;width:88px;height:88px;border-radius:50%;border:2px solid color-mix(in srgb,var(--slab-ink) 35%,transparent)}
 footer .wrap{padding-top:26px;padding-bottom:64px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;position:relative;z-index:1}
+.iab{margin:0;padding:10px 16px;background:var(--ink);color:var(--ground);font-size:14px;line-height:1.45;font-weight:600}
 /* link-in-bio */
 .rl{list-style:none;padding:0;margin:18px 0 8px;max-width:none!important}
 .rl li{margin:0;border-top:1px solid var(--hair);max-width:none!important}.rl li:last-child{border-bottom:1px solid var(--hair)}
@@ -186,6 +187,15 @@ footer .wrap{padding-top:26px;padding-bottom:64px;display:flex;flex-wrap:wrap;ga
 .rl a:hover .rl-t b{color:var(--red)}.rl a:hover::after{transform:translateX(3px)}
 footer a{color:var(--slab-ink)}footer .wm{color:var(--slab-ink);margin-right:auto}footer .wm b{color:var(--slab-red)}
 """
+
+# Inside Instagram/Facebook's in-app browser nobody is logged in to Amazon, so buy buttons hand off
+# to the Amazon app (Android) or Safari (iOS 17+), with a hint banner on iOS as the fallback.
+IAB_SCRIPT = """<script>(function(){var u=navigator.userAgent||"";if(!/Instagram|FBAN|FBAV|FB_IAB/i.test(u))return;
+var A=/Android/i.test(u),I=/iPhone|iPad|iPod/i.test(u);
+document.querySelectorAll('a[href^="https://www.amazon.in/"]').forEach(function(a){var h=a.href;
+if(A)a.href="intent://"+h.slice(8)+"#Intent;scheme=https;package=in.amazon.mShop.android.shopping;S.browser_fallback_url="+encodeURIComponent(h)+";end";
+else if(I)a.href="x-safari-"+h;a.removeAttribute("target")});
+if(I){var b=document.createElement("p");b.className="iab";b.textContent="Instagram ke andar Amazon login nahi hota. Button se Amazon na khule toh upar \\u2022\\u2022\\u2022 dabao \\u2192 \\"Open in external browser\\".";document.body.insertBefore(b,document.body.firstChild)}})();</script>"""
 
 def figure(p, cats):
     """The opener's defining figure: the budget, the price, VS."""
@@ -217,7 +227,7 @@ def layout(cfg, title, desc, body, url, depth, image=None, date=None, crumbs="",
 {f'<p class=meta>Updated {e(dt.date.fromisoformat(date).strftime("%d %b %Y").lstrip("0"))} · Specs checked {e(cfg["month_label"])}</p>' if date else (f'<p class=meta>{e(meta)}</p>' if meta else '')}<p class="disc">We may earn a commission when you buy through our links, at no extra cost to you. Rankings never change for it. <a href="{root}disclosure/">How we compare</a></p></div></section>
 <div class="wrap col">{body}
 <p class="note">*Prices are approximate street prices from our last check and change often. Specs are as listed by the brand. Always confirm on the product page before buying.</p></div></main>
-<footer><div class="wrap"><span class="wm">{wm.upper().replace("<B>", "<b>").replace("</B>", "</b>")}</span><span>{e(cfg['tagline'])} · © {cfg['year']}</span><a href="{root}disclosure/">Affiliate disclosure</a><a href="{root}privacy/">Privacy</a><a href="{root}rss.xml">RSS</a></div></footer></body></html>"""
+<footer><div class="wrap"><span class="wm">{wm.upper().replace("<B>", "<b>").replace("</B>", "</b>")}</span><span>{e(cfg['tagline'])} · © {cfg['year']}</span><a href="{root}disclosure/">Affiliate disclosure</a><a href="{root}privacy/">Privacy</a><a href="{root}rss.xml">RSS</a></div></footer>{IAB_SCRIPT}</body></html>"""
 
 STATIC = {
  "about": ("About SmartKharid", "<p>SmartKharid helps Indian shoppers compare gadgets and home appliances on their <b>official specifications</b>, side by side, without the hype. Every comparison shows the exact spec values we used, so you can check our reasoning.</p><p>We don't claim hands-on testing of every product. Our rankings weigh the listed specs against price, and our buying guides explain which specs actually matter. Always read user reviews for build quality and real-world experience.</p>"),
