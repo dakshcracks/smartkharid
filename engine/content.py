@@ -117,7 +117,11 @@ def ordinal(n):
 
 def aff(cfg, p):
     from urllib.parse import quote_plus
-    url = "https://www.amazon.in/s?k=" + quote_plus(p["name"])
+    import re
+    # plain words only: brackets, commas and slashes become %28/%2C/%2F, which break the Android
+    # Amazon-app handoff from Instagram's in-app browser; Amazon search ignores them anyway
+    q = " ".join(re.sub(r"[^\w.+\- ]+", " ", p["name"]).split())
+    url = "https://www.amazon.in/s?k=" + quote_plus(q)
     if cfg.get("amazon_tag"): url += "&tag=" + cfg["amazon_tag"]
     return url
 
