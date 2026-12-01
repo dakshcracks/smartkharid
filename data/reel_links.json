@@ -1,8 +1,115 @@
 [
- {"n": 1, "name": "Noise cancellation earbuds", "pages": ["best-earbuds-under-2000", "best-earbuds-under-1500"]},
- {"n": 2, "name": "Power bank", "pages": ["best-power-banks-under-1500"]},
- {"n": 3, "name": "Smartwatch", "pages": ["best-smartwatches-under-3000"]},
- {"n": 4, "name": "Air fryer", "pages": ["best-air-fryers-under-5000"]},
- {"n": 5, "name": "120Hz phone", "pages": ["best-smartphones-under-15000"]},
- {"n": 6, "name": "Mixer grinder", "pages": ["best-mixer-grinders-under-4000"]}
+ {
+  "n": 1,
+  "name": "Noise cancellation earbuds",
+  "pages": [
+   "best-earbuds-under-2000",
+   "best-earbuds-under-1500"
+  ]
+ },
+ {
+  "n": 2,
+  "name": "Power bank",
+  "pages": [
+   "best-power-banks-under-1500"
+  ]
+ },
+ {
+  "n": 3,
+  "name": "Smartwatch",
+  "pages": [
+   "best-smartwatches-under-3000"
+  ]
+ },
+ {
+  "n": 4,
+  "name": "Air fryer",
+  "pages": [
+   "best-air-fryers-under-5000"
+  ]
+ },
+ {
+  "n": 5,
+  "name": "120Hz phone",
+  "pages": [
+   "best-smartphones-under-15000"
+  ]
+ },
+ {
+  "n": 6,
+  "name": "Mixer grinder",
+  "pages": [
+   "best-mixer-grinders-under-4000"
+  ]
+ },
+ {
+  "n": 7,
+  "name": "Laptop",
+  "pages": [
+   "best-laptops-under-40000"
+  ]
+ },
+ {
+  "n": 8,
+  "name": "Speaker",
+  "pages": [
+   "best-bluetooth-speakers-under-1500"
+  ]
+ },
+ {
+  "n": 9,
+  "name": "Headphones",
+  "pages": [
+   "best-headphones-under-4000"
+  ]
+ },
+ {
+  "n": 10,
+  "name": "Action camera",
+  "pages": [
+   "best-action-cameras-under-25000"
+  ]
+ },
+ {
+  "n": 11,
+  "name": "Earbuds battery",
+  "pages": [
+   "best-earbuds-battery-life"
+  ]
+ },
+ {
+  "n": 12,
+  "name": "Fast charging",
+  "pages": [
+   "best-smartphones-fast-charging"
+  ]
+ },
+ {
+  "n": 13,
+  "name": "GPS watch",
+  "pages": [
+   "best-smartwatches-running-gps"
+  ]
+ },
+ {
+  "n": 14,
+  "name": "Laptop power bank",
+  "pages": [
+   "best-power-banks-fast-charging"
+  ]
+ },
+ {
+  "n": 15,
+  "name": "AMOLED phone",
+  "pages": [
+   "best-smartphones-amoled-display"
+  ]
+ },
+ {
+  "n": 16,
+  "name": "Mixer for batter",
+  "pages": [
+   "best-mixer-grinders-wet-grinding"
+  ]
+ }
 ]
