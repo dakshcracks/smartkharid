@@ -189,14 +189,10 @@ footer .wrap{padding-top:26px;padding-bottom:64px;display:flex;flex-wrap:wrap;ga
 footer a{color:var(--slab-ink)}footer .wm{color:var(--slab-ink);margin-right:auto}footer .wm b{color:var(--slab-red)}
 """
 
-# Inside Instagram/Facebook's in-app browser nobody is logged in to Amazon, so buy buttons hand off
-# to the Amazon app (Android) or Safari (iOS 17+), with a hint banner on iOS as the fallback.
-IAB_SCRIPT = """<script>(function(){var u=navigator.userAgent||"";if(!/Instagram|FBAN|FBAV|FB_IAB/i.test(u))return;
-var A=/Android/i.test(u),I=/iPhone|iPad|iPod/i.test(u);
-document.querySelectorAll('a[href^="https://www.amazon.in/"]').forEach(function(a){var h=a.href;
-if(A)a.href="intent://"+h.slice(8)+"#Intent;scheme=https;package=in.amazon.mShop.android.shopping;S.browser_fallback_url="+encodeURIComponent(h)+";end";
-else if(I)a.href="x-safari-"+h;a.removeAttribute("target")});
-if(I){var b=document.createElement("p");b.className="iab";b.textContent="Instagram ke andar Amazon login nahi hota. Button se Amazon na khule toh upar \\u2022\\u2022\\u2022 dabao \\u2192 \\"Open in external browser\\".";document.body.insertBefore(b,document.body.firstChild)}})();</script>"""
+# Inside Instagram/Facebook's in-app browser people are often logged out of Amazon. Links stay plain https with the
+# tag: rewriting them to intent:// / x-safari- (30 Nov - 3 Dec) is the suspected, unproven cause of missing Associates clicks. Only a hint is shown.
+IAB_SCRIPT = """<script>(function(){if(!/Instagram|FBAN|FBAV|FB_IAB/i.test(navigator.userAgent||""))return;
+var b=document.createElement("p");b.className="iab";b.textContent="Amazon mein login nahi hai? Upar \u2022\u2022\u2022 dabao \u2192 browser mein kholo, phir button dabao.";document.body.insertBefore(b,document.body.firstChild)})();</script>"""
 
 def figure(p, cats):
     """The opener's defining figure: the budget, the price, VS."""
