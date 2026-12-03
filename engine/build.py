@@ -179,12 +179,13 @@ footer .wrap{padding-top:26px;padding-bottom:64px;display:flex;flex-wrap:wrap;ga
 /* link-in-bio */
 .rl{list-style:none;padding:0;margin:18px 0 8px;max-width:none!important}
 .rl li{margin:0;border-top:1px solid var(--hair);max-width:none!important}.rl li:last-child{border-bottom:1px solid var(--hair)}
-.rl a{display:grid;grid-template-columns:60px 1fr 34px;gap:16px;align-items:center;padding:14px 0;text-decoration:none}
+.rl .rl-l{display:grid;grid-template-columns:60px 1fr 34px;gap:16px;align-items:center;padding:14px 0;text-decoration:none}
 .rl-n{display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:var(--btn);color:#fff;font:900 26px/1 var(--f);letter-spacing:-.02em}
 .rl li:nth-child(even) .rl-n{background:var(--ink);color:var(--ground)}
 .rl-t{display:flex;flex-direction:column;gap:2px;font-weight:600;font-size:15px;line-height:1.35;color:var(--mut)}.rl-t b{font:900 20px/1.2 var(--f);color:var(--ink)}
-.rl a::after{content:"";width:34px;height:34px;border-radius:50%;border:2px solid var(--red);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M3 9h11M10 4.5 14.5 9 10 13.5' fill='none' stroke='%23e4002b' stroke-width='2.4'/%3E%3C/svg%3E") center/16px no-repeat;transition:transform .2s cubic-bezier(.16,1,.3,1)}
-.rl a:hover .rl-t b{color:var(--red)}.rl a:hover::after{transform:translateX(3px)}
+.rl .rl-l::after{content:"";width:34px;height:34px;border-radius:50%;border:2px solid var(--red);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M3 9h11M10 4.5 14.5 9 10 13.5' fill='none' stroke='%23e4002b' stroke-width='2.4'/%3E%3C/svg%3E") center/16px no-repeat;transition:transform .2s cubic-bezier(.16,1,.3,1)}
+.rl .rl-l:hover .rl-t b{color:var(--red)}.rl .rl-l:hover::after{transform:translateX(3px)}
+.rl .buy{display:flex;margin:0 0 16px}
 footer a{color:var(--slab-ink)}footer .wm{color:var(--slab-ink);margin-right:auto}footer .wm b{color:var(--slab-red)}
 """
 
@@ -287,7 +288,10 @@ def build(include_all=False):
         by_slug = {p["slug"]: p for p in live}; rows = []
         for r in sorted(json.loads(rl_file.read_text(encoding="utf-8")), key=lambda r: -r["n"]):
             p = next((by_slug[s] for s in r["pages"] if s in by_slug), None)
-            if p: rows.append(f'<li><a href="../{p["slug"]}/"><span class=rl-n>{r["n"]}</span><span class=rl-t><b>{e(r["name"])}</b>{e(p["title"])}</span></a></li>')
+            if not p: continue
+            top = next(c for c in cats if c.slug == p["category"]).by_id[p["products"][0]]  # #1 pick, one tap to Amazon
+            rows.append(f'<li><a class=rl-l href="../{p["slug"]}/"><span class=rl-n>{r["n"]}</span><span class=rl-t><b>{e(r["name"])}</b>{e(p["title"])}</span></a>'
+                        + content.btn(cfg, top, f'#1: {top["name"]}, ~{content.inr(top["price"])} on Amazon') + '</li>')
         d = OUT / "links"; d.mkdir()
         body = ('<p>Saw a reel? Tap its number. Each list ranks the products on official specs and price, and links to the live Amazon price.</p>'
                 f'<ul class=rl aria-label="Reels, newest first">{"".join(rows)}</ul>')
